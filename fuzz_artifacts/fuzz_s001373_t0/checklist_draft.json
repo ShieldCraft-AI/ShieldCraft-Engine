@@ -1,0 +1,210 @@
+{
+  "items": [
+    {
+      "action": "Ensure Pagination  be supported for all list endpoints. Build artifacts  be reproducible from the same inputs. CORS headers  only allow pre-approved origins. The system  shed load gracefully when throughput exceeds capacity.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Pagination must be supported for all list endpoints. Build artifacts must be reproducible from the same inputs. CORS headers must only allow pre-approved origins. The system must shed load gracefully ",
+        "source": {
+          "line": 2255,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "76349dc5ea3a"
+      },
+      "id": "ae0f09a26285",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Pagination must be supported for all list endpoints. Build artifacts must be reproducible from the same inputs. CORS headers must only allow pre-approved origins. The system must shed load gracefully when throughput exceeds capacity.",
+      "value": "Pagination must be supported for all list endpoints. Build artifacts must be reproducible from the same inputs. CORS headers must only allow pre-approved origins. The system must shed load gracefully when throughput exceeds capacity."
+    },
+    {
+      "action": "Ensure Pagination  be supported for all list endpoints.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Pagination must be supported for all list endpoints.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "4b2557e9c967"
+      },
+      "id": "5d93f320c0f5",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Pagination must be supported for all list endpoints.",
+      "value": "Pagination must be supported for all list endpoints."
+    },
+    {
+      "action": "Build artifacts must be reproducible from the same inputs.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Build artifacts must be reproducible from the same inputs.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "bae26c6d7adc"
+      },
+      "id": "fef9eeab7ba4",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Build artifacts must be reproducible from the same inputs.",
+      "value": "Build artifacts must be reproducible from the same inputs."
+    },
+    {
+      "action": "Ensure CORS headers  only allow pre-approved origins.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "CORS headers must only allow pre-approved origins.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "e43055e1ef62"
+      },
+      "id": "4ce230e113f8",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "CORS headers must only allow pre-approved origins.",
+      "value": "CORS headers must only allow pre-approved origins."
+    },
+    {
+      "action": "Ensure The system  shed load gracefully when throughput exceeds capacity.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must shed load gracefully when throughput exceeds capacity.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "e6cdc66ce0b6"
+      },
+      "id": "d90f35b1eabe",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must shed load gracefully when throughput exceeds capacity.",
+      "value": "The system must shed load gracefully when throughput exceeds capacity."
+    }
+  ],
+  "status": "draft"
+}

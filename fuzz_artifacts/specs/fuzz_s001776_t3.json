@@ -1,0 +1,113 @@
+{
+  "agents": [
+    {
+      "id": "agent.reviewer",
+      "mandatory": true,
+      "role": "code_reviewer"
+    },
+    {
+      "id": "agent.tester",
+      "mandatory": true,
+      "role": "test_runner"
+    }
+  ],
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": false,
+        "id": "gap_report.json",
+        "provenance": "engine"
+      },
+      {
+        "canonical_hash": true,
+        "id": "manifest.json",
+        "provenance": "engine"
+      },
+      {
+        "canonical_hash": true,
+        "id": "sbom.json",
+        "provenance": "security"
+      }
+    ]
+  },
+  "codegen_targets": [
+    {
+      "language": "python",
+      "name": "default"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 3
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "mypy src/",
+        "id": "step.typecheck"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.scan_instr",
+      "steps": [
+        "trivy fs ."
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.test_instr",
+      "steps": [
+        "pytest tests/"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.no_plaintext_secrets",
+      "rule": "config[*].secret_plaintext == false"
+    },
+    {
+      "id": "inv.encryption_at_rest",
+      "rule": "storage[*].encrypted == true"
+    },
+    {
+      "id": "inv.rate_limit_active",
+      "rule": "api.rate_limit_enabled == true"
+    },
+    {
+      "id": "inv.no_empty_sections",
+      "rule": "sections[*].tasks > 0"
+    },
+    {
+      "id": "inv.determinism",
+      "rule": "output.hash == replay.hash"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s001776_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.7"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "The API must follow the versioning contract.",
+      "id": "section_1",
+      "name": "data validation",
+      "tasks": [
+        "data validation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "agents": [
+    {
+      "id": "agent.governance",
+      "mandatory": true,
+      "role": "governance_enforcer"
+    },
+    {
+      "id": "agent.security",
+      "mandatory": true,
+      "role": "security_scanner"
+    }
+  ],
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": true,
+        "id": "sbom.json",
+        "provenance": "security"
+      },
+      {
+        "canonical_hash": true,
+        "id": "compliance_report.json",
+        "provenance": "governance"
+      },
+      {
+        "canonical_hash": true,
+        "id": "manifest.json",
+        "provenance": "engine"
+      }
+    ]
+  },
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 3
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "mypy src/",
+        "id": "step.typecheck"
+      },
+      {
+        "command": "trivy fs .",
+        "id": "step.scan"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.scan_instr",
+      "steps": [
+        "trivy fs ."
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.build_instr",
+      "steps": [
+        "python -m build"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.no_empty_sections",
+      "rule": "sections[*].tasks > 0"
+    },
+    {
+      "id": "inv.rate_limit_active",
+      "rule": "api.rate_limit_enabled == true"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s001072_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.7"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pipeline": {
+    "initial": "accepted",
+    "states": [
+      "accepted",
+      "validated",
+      "ready"
+    ],
+    "terminal": "ready"
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "Users may configure settings via the admin panel.",
+      "id": "section_1",
+      "name": "authorization",
+      "tasks": [
+        "authorization"
+      ]
+    },
+    {
+      "description": "Configuration values must never be hardcoded in source code.",
+      "id": "section_2",
+      "name": "configuration",
+      "tasks": [
+        "configuration"
+      ]
+    },
+    {
+      "description": "Deployments must be automated and repeatable.",
+      "id": "section_3",
+      "name": "error handling",
+      "tasks": [
+        "error handling"
+      ]
+    }
+  ]
+}

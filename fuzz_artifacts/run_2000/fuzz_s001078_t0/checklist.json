@@ -1,0 +1,292 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The system must emit a heartbeat signal every 60 seconds during long-running operations. The system must emit an alert when error rate exceeds 1% over a 5-minute window. Policy violations must trigger an automated alert to the governance team. Failed authentication attempts must be rate-limited to prevent brute-force attacks. The engine shall refuse to execute without a valid spec. SQL queries must use parameterised statements to prevent injection attacks.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must emit a heartbeat signal every 60 seconds during long-running operations. The system must emit an alert when error rate exceeds 1% over a 5-minute window. Policy violations must trigger",
+        "source": {
+          "line": 7142,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "f78a4f97dc5e"
+      },
+      "id": "95ba39e807aa",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must emit a heartbeat signal every 60 seconds during long-running operations. The system must emit an alert when error rate exceeds 1% over a 5-minute window. Policy violations must trigger an automated alert to the governance team. Failed authentication attempts must be rate-limited to prevent brute-force attacks. The engine shall refuse to execute without a valid spec. SQL queries must use parameterised statements to prevent injection attacks.",
+      "value": "The system must emit a heartbeat signal every 60 seconds during long-running operations. The system must emit an alert when error rate exceeds 1% over a 5-minute window. Policy violations must trigger an automated alert to the governance team. Failed authentication attempts must be rate-limited to prevent brute-force attacks. The engine shall refuse to execute without a valid spec. SQL queries must use parameterised statements to prevent injection attacks."
+    },
+    {
+      "action": "Ensure The system  emit a heartbeat signal every 60 seconds during long-running operations.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must emit a heartbeat signal every 60 seconds during long-running operations.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "c2cc41011631"
+      },
+      "id": "0b4e135e1b83",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must emit a heartbeat signal every 60 seconds during long-running operations.",
+      "value": "The system must emit a heartbeat signal every 60 seconds during long-running operations."
+    },
+    {
+      "action": "Ensure The system  emit an alert when error rate exceeds 1% over a 5-minute window.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must emit an alert when error rate exceeds 1% over a 5-minute window.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "8503ef5c97a2"
+      },
+      "id": "1d23d319071d",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must emit an alert when error rate exceeds 1% over a 5-minute window.",
+      "value": "The system must emit an alert when error rate exceeds 1% over a 5-minute window."
+    },
+    {
+      "action": "Ensure Policy violations  trigger an automated alert to the governance team.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Policy violations must trigger an automated alert to the governance team.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "d482102eb83a"
+      },
+      "id": "9541abdcb6a7",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Policy violations must trigger an automated alert to the governance team.",
+      "value": "Policy violations must trigger an automated alert to the governance team."
+    },
+    {
+      "action": "Ensure Failed authentication attempts  be rate-limited to prevent brute-force attacks.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Failed authentication attempts must be rate-limited to prevent brute-force attacks.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "a72e588a4a38"
+      },
+      "id": "7c0dfcb7b35b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Failed authentication attempts must be rate-limited to prevent brute-force attacks.",
+      "value": "Failed authentication attempts must be rate-limited to prevent brute-force attacks."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The engine shall refuse to execute without a valid spec.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The engine shall refuse to execute without a valid spec.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "f023d248a3c5"
+      },
+      "id": "701ab4e720c9",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The engine shall refuse to execute without a valid spec.",
+      "value": "The engine shall refuse to execute without a valid spec."
+    },
+    {
+      "action": "Ensure SQL queries  use parameterised statements to prevent injection attacks.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "SQL queries must use parameterised statements to prevent injection attacks.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "903600a9835a"
+      },
+      "id": "56b052d0afb2",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "SQL queries must use parameterised statements to prevent injection attacks.",
+      "value": "SQL queries must use parameterised statements to prevent injection attacks."
+    }
+  ],
+  "status": "draft"
+}

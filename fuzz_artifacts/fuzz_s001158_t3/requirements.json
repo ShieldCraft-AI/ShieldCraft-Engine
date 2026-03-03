@@ -1,0 +1,60 @@
+{
+  "requirements": [
+    {
+      "id": "b40c091a965a",
+      "text": "Service performance must be monitored continuously."
+    },
+    {
+      "id": "05cb3d975276",
+      "text": "invariant inv.auth_required: every_request.authenticated == true"
+    },
+    {
+      "id": "0a93ad57d6bc",
+      "text": "invariant inv.no_pii: output[*].pii == false"
+    },
+    {
+      "id": "c896be993a67",
+      "text": "agent agent.validator spec_validator"
+    },
+    {
+      "id": "26575362f605",
+      "text": "agent agent.tester test_runner"
+    },
+    {
+      "id": "74ecf21069f8",
+      "text": "agent agent.reviewer code_reviewer"
+    },
+    {
+      "id": "d43557e26254",
+      "text": "artifact coverage_report.json engine"
+    },
+    {
+      "id": "6bdb57167f75",
+      "text": "execute step step.release python scripts/cut_release.py"
+    },
+    {
+      "id": "56e4d3122df7",
+      "text": "execute step step.build python -m build"
+    },
+    {
+      "id": "0fb244ef0023",
+      "text": "instruction step.test_instr pytest tests/"
+    },
+    {
+      "id": "c8db07a0d10a",
+      "text": "instruction step.docs_instr mkdocs build"
+    },
+    {
+      "id": "51112a874bdc",
+      "text": "instruction step.scan_instr trivy fs ."
+    },
+    {
+      "id": "95b260ad7559",
+      "text": "codegen default rust"
+    },
+    {
+      "id": "86be9c592c7a",
+      "text": "determinism canonical json build"
+    }
+  ]
+}

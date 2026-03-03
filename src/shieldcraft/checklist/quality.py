@@ -36,29 +36,43 @@ def _content_hash(s: str) -> str:
 COMMON_IMPERATIVE_VERBS = {
     'add',
     'apply',
+    'assert',
     'attach',
     'audit',
     'build',
     'check',
+    'complete',
+    'confirm',
     'create',
     'deploy',
+    'detect',
+    'disable',
     'document',
+    'enable',
     'enforce',
     'ensure',
+    'execute',
     'fix',
+    'generate',
     'implement',
     'install',
     'integrate',
     'merge',
+    'prevent',
     'produce',
     'refuse',
     'register',
+    'reject',
     'remove',
     'replace',
     'run',
+    'set',
+    'test',
     'update',
     'validate',
-    'verify'}
+    'verify',
+    'write',
+}
 
 
 def evaluate_quality(items: List[Dict[str, Any]]) -> Tuple[List[ItemQuality], Dict[str, Any]]:
@@ -82,8 +96,15 @@ def evaluate_quality(items: List[Dict[str, Any]]) -> Tuple[List[ItemQuality], Di
             reasons.append('non_actionable')
         else:
             first = toks[0]
-            if first not in COMMON_IMPERATIVE_VERBS and not first.endswith('e'):
-                # lenient: accept ensure/create/implement or words ending with 'e' as likely verbs
+            # Accept: known imperative verb, word ending in 'e' (ensure/create/…),
+            # OR sentence that contains a strong normative keyword ("must", "shall",
+            # "never", "requires") — these are obligations that must be checked even
+            # when the sentence doesn't open with an imperative verb.
+            _NORMATIVE_KW = {"must", "shall", "never", "requires", "shall not", "must not"}
+            has_normative = any(k in norm for k in _NORMATIVE_KW)
+            if (first not in COMMON_IMPERATIVE_VERBS
+                    and not first.endswith('e')
+                    and not has_normative):
                 reasons.append('non_actionable')
 
         # Falsifiable: must be markable done/not-done — simple heuristic: presence of verb + object

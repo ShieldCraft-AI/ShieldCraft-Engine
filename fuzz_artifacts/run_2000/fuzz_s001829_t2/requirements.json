@@ -1,0 +1,16 @@
+{
+  "requirements": [
+    {
+      "id": "73efab0fbafa",
+      "text": "Deployments must be automated and repeatable."
+    },
+    {
+      "id": "3c8a8369a4b4",
+      "text": "invariant inv.encryption_at_rest: storage[*].encrypted == true"
+    },
+    {
+      "id": "a192bd9837c4",
+      "text": "instruction step.build_instr python -m build"
+    }
+  ]
+}

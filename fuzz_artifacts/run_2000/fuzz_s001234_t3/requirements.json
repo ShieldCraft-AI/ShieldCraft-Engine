@@ -1,0 +1,48 @@
+{
+  "requirements": [
+    {
+      "id": "638930a6a611",
+      "text": "The system should emit metrics for all observable operations."
+    },
+    {
+      "id": "289205615f4a",
+      "text": "Users must authenticate before accessing any protected resource."
+    },
+    {
+      "id": "8407abdd3901",
+      "text": "Retention schedules must be defined and enforced for all data classes."
+    },
+    {
+      "id": "fb2e351fd1d7",
+      "text": "execute step step.verify python scripts/verify_determinism.py"
+    },
+    {
+      "id": "56e4d3122df7",
+      "text": "execute step step.build python -m build"
+    },
+    {
+      "id": "5af3874f7cbd",
+      "text": "execute step step.lint ruff check src/"
+    },
+    {
+      "id": "a32ee4f805bf",
+      "text": "instruction step.release_instr python scripts/cut_release.py"
+    },
+    {
+      "id": "c8db07a0d10a",
+      "text": "instruction step.docs_instr mkdocs build"
+    },
+    {
+      "id": "b8c3172c953b",
+      "text": "instruction step.typecheck_instr mypy src/"
+    },
+    {
+      "id": "0e2f0a0c605c",
+      "text": "codegen default typescript"
+    },
+    {
+      "id": "86be9c592c7a",
+      "text": "determinism canonical json build"
+    }
+  ]
+}

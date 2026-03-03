@@ -1,0 +1,28 @@
+{
+  "requirements": [
+    {
+      "id": "a5a3d23355ab",
+      "text": "The system must support horizontal scaling without data loss."
+    },
+    {
+      "id": "a85d862ab26a",
+      "text": "The API must follow the versioning contract."
+    },
+    {
+      "id": "57bd89a30785",
+      "text": "All external communication must use encrypted channels."
+    },
+    {
+      "id": "a9060ad275e7",
+      "text": "All code changes must be covered by automated tests."
+    },
+    {
+      "id": "ac554668b737",
+      "text": "agent agent.governance governance_enforcer"
+    },
+    {
+      "id": "26575362f605",
+      "text": "agent agent.tester test_runner"
+    }
+  ]
+}

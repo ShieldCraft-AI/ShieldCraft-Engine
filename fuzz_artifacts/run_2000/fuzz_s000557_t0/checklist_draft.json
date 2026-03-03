@@ -1,0 +1,169 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The system must log the full error context including input values on validation failure. Memory usage must not exceed the configured limit under peak throughput. The system must expose a /metrics endpoint in Prometheus exposition format.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must log the full error context including input values on validation failure. Memory usage must not exceed the configured limit under peak throughput. The system must expose a /metrics endp",
+        "source": {
+          "line": 7142,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "30c66a32a376"
+      },
+      "id": "d4d2f66a6f23",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must log the full error context including input values on validation failure. Memory usage must not exceed the configured limit under peak throughput. The system must expose a /metrics endpoint in Prometheus exposition format.",
+      "value": "The system must log the full error context including input values on validation failure. Memory usage must not exceed the configured limit under peak throughput. The system must expose a /metrics endpoint in Prometheus exposition format."
+    },
+    {
+      "action": "Ensure The system  log the full error context including input values on validation failure.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must log the full error context including input values on validation failure.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "3b71f20422ab"
+      },
+      "id": "66b5724b0d72",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must log the full error context including input values on validation failure.",
+      "value": "The system must log the full error context including input values on validation failure."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Memory usage must not exceed the configured limit under peak throughput.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Memory usage must not exceed the configured limit under peak throughput.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "468656f1d62d"
+      },
+      "id": "a0a05d13503a",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Memory usage must not exceed the configured limit under peak throughput.",
+      "value": "Memory usage must not exceed the configured limit under peak throughput."
+    },
+    {
+      "action": "Ensure The system  expose a /metrics endpoint in Prometheus exposition format.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must expose a /metrics endpoint in Prometheus exposition format.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "180f5eaf19f2"
+      },
+      "id": "88254b83f2c3",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must expose a /metrics endpoint in Prometheus exposition format.",
+      "value": "The system must expose a /metrics endpoint in Prometheus exposition format."
+    }
+  ],
+  "status": "draft"
+}

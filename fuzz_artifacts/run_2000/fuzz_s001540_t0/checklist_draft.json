@@ -1,0 +1,333 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The system must pre-warm caches on startup to avoid cold-start latency. Session identifiers must be regenerated after privilege escalation. The system must reject payloads exceeding the configured size limit. All data written to disk must be encrypted at rest using AES-256. The system must never store plaintext passwords. The engine shall refuse to execute without a valid spec. All API calls must be logged with timestamp, caller identity, and response code.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must pre-warm caches on startup to avoid cold-start latency. Session identifiers must be regenerated after privilege escalation. The system must reject payloads exceeding the configured siz",
+        "source": {
+          "line": 7142,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "916d69ebaace"
+      },
+      "id": "b5f605192137",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must pre-warm caches on startup to avoid cold-start latency. Session identifiers must be regenerated after privilege escalation. The system must reject payloads exceeding the configured size limit. All data written to disk must be encrypted at rest using AES-256. The system must never store plaintext passwords. The engine shall refuse to execute without a valid spec. All API calls must be logged with timestamp, caller identity, and response code.",
+      "value": "The system must pre-warm caches on startup to avoid cold-start latency. Session identifiers must be regenerated after privilege escalation. The system must reject payloads exceeding the configured size limit. All data written to disk must be encrypted at rest using AES-256. The system must never store plaintext passwords. The engine shall refuse to execute without a valid spec. All API calls must be logged with timestamp, caller identity, and response code."
+    },
+    {
+      "action": "Ensure The system  pre-warm caches on startup to avoid cold-start latency.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must pre-warm caches on startup to avoid cold-start latency.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "42f55437c56c"
+      },
+      "id": "62474d6bfbd7",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must pre-warm caches on startup to avoid cold-start latency.",
+      "value": "The system must pre-warm caches on startup to avoid cold-start latency."
+    },
+    {
+      "action": "Ensure Session identifiers  be regenerated after privilege escalation.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Session identifiers must be regenerated after privilege escalation.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "a8f36f55ba7c"
+      },
+      "id": "f3619bb4a69a",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Session identifiers must be regenerated after privilege escalation.",
+      "value": "Session identifiers must be regenerated after privilege escalation."
+    },
+    {
+      "action": "Ensure The system  reject payloads exceeding the configured size limit.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must reject payloads exceeding the configured size limit.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "20a0857d908a"
+      },
+      "id": "2c2ab9e2c049",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must reject payloads exceeding the configured size limit.",
+      "value": "The system must reject payloads exceeding the configured size limit."
+    },
+    {
+      "action": "Ensure All data written to disk  be encrypted at rest using AES-256.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All data written to disk must be encrypted at rest using AES-256.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "7364fc22264d"
+      },
+      "id": "a1b0b974fd92",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All data written to disk must be encrypted at rest using AES-256.",
+      "value": "All data written to disk must be encrypted at rest using AES-256."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The system must never store plaintext passwords.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must never store plaintext passwords.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "58840f2f18ec"
+      },
+      "id": "e40190914232",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must never store plaintext passwords.",
+      "value": "The system must never store plaintext passwords."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The engine shall refuse to execute without a valid spec.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The engine shall refuse to execute without a valid spec.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "f023d248a3c5"
+      },
+      "id": "d4778f7d2ab2",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The engine shall refuse to execute without a valid spec.",
+      "value": "The engine shall refuse to execute without a valid spec."
+    },
+    {
+      "action": "Ensure All API calls  be logged with timestamp, caller identity, and response code.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All API calls must be logged with timestamp, caller identity, and response code.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "6d2b8822dc74"
+      },
+      "id": "e701c9bcbc5b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All API calls must be logged with timestamp, caller identity, and response code.",
+      "value": "All API calls must be logged with timestamp, caller identity, and response code."
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,292 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"API responses must include a request-id header for traceability. Spec changes must be accompanied by a version bump. Transient errors must be retried automatically; permanent errors must be surfaced immediately. Memory usage must not exceed the configured limit under peak throughput. The pipeline requires a passing sync before finalizing. SQL queries must use parameterised statements to prevent injection attacks.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "API responses must include a request-id header for traceability. Spec changes must be accompanied by a version bump. Transient errors must be retried automatically; permanent errors must be surfaced i",
+        "source": {
+          "line": 7142,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "1f3ceeb02f14"
+      },
+      "id": "dc1d9edb179b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "API responses must include a request-id header for traceability. Spec changes must be accompanied by a version bump. Transient errors must be retried automatically; permanent errors must be surfaced immediately. Memory usage must not exceed the configured limit under peak throughput. The pipeline requires a passing sync before finalizing. SQL queries must use parameterised statements to prevent injection attacks.",
+      "value": "API responses must include a request-id header for traceability. Spec changes must be accompanied by a version bump. Transient errors must be retried automatically; permanent errors must be surfaced immediately. Memory usage must not exceed the configured limit under peak throughput. The pipeline requires a passing sync before finalizing. SQL queries must use parameterised statements to prevent injection attacks."
+    },
+    {
+      "action": "Ensure API responses  include a request-id header for traceability.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "API responses must include a request-id header for traceability.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "a80ea2b8c58f"
+      },
+      "id": "a411db8b220b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "API responses must include a request-id header for traceability.",
+      "value": "API responses must include a request-id header for traceability."
+    },
+    {
+      "action": "Ensure Spec changes  be accompanied by a version bump.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Spec changes must be accompanied by a version bump.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "64c4046a148d"
+      },
+      "id": "13c12ef5e14b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Spec changes must be accompanied by a version bump.",
+      "value": "Spec changes must be accompanied by a version bump."
+    },
+    {
+      "action": "Ensure Transient errors  be retried automatically; permanent errors  be surfaced immediately.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Transient errors must be retried automatically; permanent errors must be surfaced immediately.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "649e14acfc32"
+      },
+      "id": "fe5023bec32b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Transient errors must be retried automatically; permanent errors must be surfaced immediately.",
+      "value": "Transient errors must be retried automatically; permanent errors must be surfaced immediately."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Memory usage must not exceed the configured limit under peak throughput.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Memory usage must not exceed the configured limit under peak throughput.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "468656f1d62d"
+      },
+      "id": "b81524bdae6f",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Memory usage must not exceed the configured limit under peak throughput.",
+      "value": "Memory usage must not exceed the configured limit under peak throughput."
+    },
+    {
+      "action": "Ensure The pipeline requires a passing sync before finalizing.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "low",
+      "confidence_meta": {
+        "justification": "heuristic_prose_keyword_match",
+        "source": "heuristic:prose"
+      },
+      "evidence": {
+        "quote": "The pipeline requires a passing sync before finalizing.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "2dfdcce09364"
+      },
+      "id": "6deb294c2ec4",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The pipeline requires a passing sync before finalizing.",
+      "value": "The pipeline requires a passing sync before finalizing."
+    },
+    {
+      "action": "Ensure SQL queries  use parameterised statements to prevent injection attacks.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "SQL queries must use parameterised statements to prevent injection attacks.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "903600a9835a"
+      },
+      "id": "56b052d0afb2",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "SQL queries must use parameterised statements to prevent injection attacks.",
+      "value": "SQL queries must use parameterised statements to prevent injection attacks."
+    }
+  ],
+  "status": "draft"
+}

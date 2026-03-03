@@ -1,0 +1,40 @@
+{
+  "requirements": [
+    {
+      "id": "7abbd280f6e3",
+      "text": "The pipeline must complete reliably under normal and degraded conditions."
+    },
+    {
+      "id": "6037b15fe7dd",
+      "text": "invariant inv.no_plaintext_secrets: config[*].secret_plaintext == false"
+    },
+    {
+      "id": "05cb3d975276",
+      "text": "invariant inv.auth_required: every_request.authenticated == true"
+    },
+    {
+      "id": "750897caee75",
+      "text": "agent agent.deployer deployment_manager"
+    },
+    {
+      "id": "e5c051349835",
+      "text": "agent agent.security security_scanner"
+    },
+    {
+      "id": "56e4d3122df7",
+      "text": "execute step step.build python -m build"
+    },
+    {
+      "id": "0fb244ef0023",
+      "text": "instruction step.test_instr pytest tests/"
+    },
+    {
+      "id": "a192bd9837c4",
+      "text": "instruction step.build_instr python -m build"
+    },
+    {
+      "id": "86be9c592c7a",
+      "text": "determinism canonical json build"
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "items": [
+    {
+      "action": "Audit logs must be retained for a minimum of 90 days. User consent must be recorded before collecting any personal data. All data written to disk must be encrypted at rest using AES-256. The system must provide a correlation ID that links logs, traces, and metrics for a single request. The system must provide a human-readable explanation for every error code.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Audit logs must be retained for a minimum of 90 days. User consent must be recorded before collecting any personal data. All data written to disk must be encrypted at rest using AES-256. The system mu",
+        "source": {
+          "line": 4558,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "058a65311c68"
+      },
+      "id": "363aa1e87082",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Audit logs must be retained for a minimum of 90 days. User consent must be recorded before collecting any personal data. All data written to disk must be encrypted at rest using AES-256. The system must provide a correlation ID that links logs, traces, and metrics for a single request. The system must provide a human-readable explanation for every error code.",
+      "value": "Audit logs must be retained for a minimum of 90 days. User consent must be recorded before collecting any personal data. All data written to disk must be encrypted at rest using AES-256. The system must provide a correlation ID that links logs, traces, and metrics for a single request. The system must provide a human-readable explanation for every error code."
+    },
+    {
+      "action": "Audit logs must be retained for a minimum of 90 days.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Audit logs must be retained for a minimum of 90 days.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "34e74f13450a"
+      },
+      "id": "ce4b7e0e12b3",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Audit logs must be retained for a minimum of 90 days.",
+      "value": "Audit logs must be retained for a minimum of 90 days."
+    },
+    {
+      "action": "Ensure User consent  be recorded before collecting any personal data.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "User consent must be recorded before collecting any personal data.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "c3d1726115e0"
+      },
+      "id": "0ff6df023310",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "User consent must be recorded before collecting any personal data.",
+      "value": "User consent must be recorded before collecting any personal data."
+    },
+    {
+      "action": "Ensure All data written to disk  be encrypted at rest using AES-256.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All data written to disk must be encrypted at rest using AES-256.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "7364fc22264d"
+      },
+      "id": "2d5c0e1902a8",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All data written to disk must be encrypted at rest using AES-256.",
+      "value": "All data written to disk must be encrypted at rest using AES-256."
+    },
+    {
+      "action": "Ensure The system  provide a correlation ID that links logs, traces, and metrics for a single request.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must provide a correlation ID that links logs, traces, and metrics for a single request.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "c2468bb1810d"
+      },
+      "id": "7064bc55b688",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must provide a correlation ID that links logs, traces, and metrics for a single request.",
+      "value": "The system must provide a correlation ID that links logs, traces, and metrics for a single request."
+    },
+    {
+      "action": "Ensure The system  provide a human-readable explanation for every error code.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must provide a human-readable explanation for every error code.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "36f8f8a573de"
+      },
+      "id": "f1e039ae4573",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must provide a human-readable explanation for every error code.",
+      "value": "The system must provide a human-readable explanation for every error code."
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,48 @@
+{
+  "requirements": [
+    {
+      "id": "638930a6a611",
+      "text": "The system should emit metrics for all observable operations."
+    },
+    {
+      "id": "289205615f4a",
+      "text": "Users must authenticate before accessing any protected resource."
+    },
+    {
+      "id": "83a5e5bbfc8c",
+      "text": "Users may configure settings via the admin panel."
+    },
+    {
+      "id": "6ee8778345b5",
+      "text": "Configuration values must never be hardcoded in source code."
+    },
+    {
+      "id": "86231b4e67b2",
+      "text": "Dependencies must be kept up to date and free of known vulnerabilities."
+    },
+    {
+      "id": "a9060ad275e7",
+      "text": "All code changes must be covered by automated tests."
+    },
+    {
+      "id": "9dd4f71cd948",
+      "text": "artifact sbom.json security"
+    },
+    {
+      "id": "529353818a64",
+      "text": "artifact manifest.json engine"
+    },
+    {
+      "id": "27bdf0755962",
+      "text": "artifact audit_log.json engine"
+    },
+    {
+      "id": "7f94f6a5a6e3",
+      "text": "instruction step.lint_instr ruff check src/"
+    },
+    {
+      "id": "b8c3172c953b",
+      "text": "instruction step.typecheck_instr mypy src/"
+    }
+  ]
+}

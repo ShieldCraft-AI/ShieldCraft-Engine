@@ -1,0 +1,88 @@
+{
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 1
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "mkdocs build",
+        "id": "step.docs"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.docs_instr",
+      "steps": [
+        "mkdocs build"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.lint_instr",
+      "steps": [
+        "ruff check src/"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.encryption_at_rest",
+      "rule": "storage[*].encrypted == true"
+    },
+    {
+      "id": "inv.schema_valid",
+      "rule": "spec.schema_version >= 1"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s001710_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.8"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "Incident response procedures must be documented and rehearsed.",
+      "id": "section_1",
+      "name": "incident response",
+      "tasks": [
+        "incident response"
+      ]
+    },
+    {
+      "description": "All code changes must be covered by automated tests.",
+      "id": "section_2",
+      "name": "dependency management",
+      "tasks": [
+        "dependency management"
+      ]
+    },
+    {
+      "description": "Users may configure settings via the admin panel.",
+      "id": "section_3",
+      "name": "data retention",
+      "tasks": [
+        "data retention"
+      ]
+    },
+    {
+      "description": "The pipeline must complete reliably under normal and degraded conditions.",
+      "id": "section_4",
+      "name": "data validation",
+      "tasks": [
+        "data validation"
+      ]
+    }
+  ]
+}

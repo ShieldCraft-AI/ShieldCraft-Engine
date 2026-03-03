@@ -1,0 +1,52 @@
+{
+  "requirements": [
+    {
+      "id": "73efab0fbafa",
+      "text": "Deployments must be automated and repeatable."
+    },
+    {
+      "id": "0804797dc5cc",
+      "text": "agent agent.observer observability_agent"
+    },
+    {
+      "id": "c896be993a67",
+      "text": "agent agent.validator spec_validator"
+    },
+    {
+      "id": "2db46738a512",
+      "text": "execute step step.scan trivy fs ."
+    },
+    {
+      "id": "6bdb57167f75",
+      "text": "execute step step.release python scripts/cut_release.py"
+    },
+    {
+      "id": "637b0bd74541",
+      "text": "execute step step.test pytest tests/"
+    },
+    {
+      "id": "56e4d3122df7",
+      "text": "execute step step.build python -m build"
+    },
+    {
+      "id": "a32ee4f805bf",
+      "text": "instruction step.release_instr python scripts/cut_release.py"
+    },
+    {
+      "id": "0fb244ef0023",
+      "text": "instruction step.test_instr pytest tests/"
+    },
+    {
+      "id": "2bb809fbdc39",
+      "text": "instruction step.verify_instr python scripts/verify_determinism.py"
+    },
+    {
+      "id": "95b260ad7559",
+      "text": "codegen default rust"
+    },
+    {
+      "id": "86be9c592c7a",
+      "text": "determinism canonical json build"
+    }
+  ]
+}

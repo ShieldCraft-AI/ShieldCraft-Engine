@@ -1,0 +1,40 @@
+{
+  "requirements": [
+    {
+      "id": "b40c091a965a",
+      "text": "Service performance must be monitored continuously."
+    },
+    {
+      "id": "edb7e5924d38",
+      "text": "Incident response procedures must be documented and rehearsed."
+    },
+    {
+      "id": "73efab0fbafa",
+      "text": "Deployments must be automated and repeatable."
+    },
+    {
+      "id": "3c8a8369a4b4",
+      "text": "invariant inv.encryption_at_rest: storage[*].encrypted == true"
+    },
+    {
+      "id": "c6d8ba8acee5",
+      "text": "invariant inv.test_pass: tests.exit_code == 0"
+    },
+    {
+      "id": "8ed18cfa501a",
+      "text": "invariant inv.rate_limit_active: api.rate_limit_enabled == true"
+    },
+    {
+      "id": "ac554668b737",
+      "text": "agent agent.governance governance_enforcer"
+    },
+    {
+      "id": "b8c3172c953b",
+      "text": "instruction step.typecheck_instr mypy src/"
+    },
+    {
+      "id": "c8db07a0d10a",
+      "text": "instruction step.docs_instr mkdocs build"
+    }
+  ]
+}

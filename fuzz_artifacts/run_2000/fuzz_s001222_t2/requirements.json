@@ -1,0 +1,32 @@
+{
+  "requirements": [
+    {
+      "id": "638930a6a611",
+      "text": "The system should emit metrics for all observable operations."
+    },
+    {
+      "id": "86231b4e67b2",
+      "text": "Dependencies must be kept up to date and free of known vulnerabilities."
+    },
+    {
+      "id": "c6d8ba8acee5",
+      "text": "invariant inv.test_pass: tests.exit_code == 0"
+    },
+    {
+      "id": "3c8a8369a4b4",
+      "text": "invariant inv.encryption_at_rest: storage[*].encrypted == true"
+    },
+    {
+      "id": "e5c051349835",
+      "text": "agent agent.security security_scanner"
+    },
+    {
+      "id": "040cf01c3134",
+      "text": "agent agent.auditor compliance_auditor"
+    },
+    {
+      "id": "7f94f6a5a6e3",
+      "text": "instruction step.lint_instr ruff check src/"
+    }
+  ]
+}

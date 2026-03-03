@@ -1,0 +1,20 @@
+{
+  "requirements": [
+    {
+      "id": "57bd89a30785",
+      "text": "All external communication must use encrypted channels."
+    },
+    {
+      "id": "638930a6a611",
+      "text": "The system should emit metrics for all observable operations."
+    },
+    {
+      "id": "0a93ad57d6bc",
+      "text": "invariant inv.no_pii: output[*].pii == false"
+    },
+    {
+      "id": "a32ee4f805bf",
+      "text": "instruction step.release_instr python scripts/cut_release.py"
+    }
+  ]
+}

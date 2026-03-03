@@ -1,0 +1,24 @@
+{
+  "requirements": [
+    {
+      "id": "6ee8778345b5",
+      "text": "Configuration values must never be hardcoded in source code."
+    },
+    {
+      "id": "74ecf21069f8",
+      "text": "agent agent.reviewer code_reviewer"
+    },
+    {
+      "id": "68405ed5ebfe",
+      "text": "artifact gap_report.json engine"
+    },
+    {
+      "id": "d43557e26254",
+      "text": "artifact coverage_report.json engine"
+    },
+    {
+      "id": "a192bd9837c4",
+      "text": "instruction step.build_instr python -m build"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "requirements": [
+    {
+      "id": "b40c091a965a",
+      "text": "Service performance must be monitored continuously."
+    },
+    {
+      "id": "6037b15fe7dd",
+      "text": "invariant inv.no_plaintext_secrets: config[*].secret_plaintext == false"
+    },
+    {
+      "id": "26575362f605",
+      "text": "agent agent.tester test_runner"
+    },
+    {
+      "id": "0804797dc5cc",
+      "text": "agent agent.observer observability_agent"
+    },
+    {
+      "id": "0fb244ef0023",
+      "text": "instruction step.test_instr pytest tests/"
+    },
+    {
+      "id": "51112a874bdc",
+      "text": "instruction step.scan_instr trivy fs ."
+    },
+    {
+      "id": "2bb809fbdc39",
+      "text": "instruction step.verify_instr python scripts/verify_determinism.py"
+    }
+  ]
+}

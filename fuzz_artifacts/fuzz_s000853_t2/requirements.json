@@ -1,0 +1,40 @@
+{
+  "requirements": [
+    {
+      "id": "a5a3d23355ab",
+      "text": "The system must support horizontal scaling without data loss."
+    },
+    {
+      "id": "a9060ad275e7",
+      "text": "All code changes must be covered by automated tests."
+    },
+    {
+      "id": "a85d862ab26a",
+      "text": "The API must follow the versioning contract."
+    },
+    {
+      "id": "86231b4e67b2",
+      "text": "Dependencies must be kept up to date and free of known vulnerabilities."
+    },
+    {
+      "id": "0a93ad57d6bc",
+      "text": "invariant inv.no_pii: output[*].pii == false"
+    },
+    {
+      "id": "c6d8ba8acee5",
+      "text": "invariant inv.test_pass: tests.exit_code == 0"
+    },
+    {
+      "id": "6037b15fe7dd",
+      "text": "invariant inv.no_plaintext_secrets: config[*].secret_plaintext == false"
+    },
+    {
+      "id": "040cf01c3134",
+      "text": "agent agent.auditor compliance_auditor"
+    },
+    {
+      "id": "a192bd9837c4",
+      "text": "instruction step.build_instr python -m build"
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "items": [
+    {
+      "action": "Ensure The system  scale horizontally to handle increased load without manual intervention. The engine  complete spec validation in under 2 seconds. All data written to disk  be encrypted at rest using AES-256. Authentication tokens  expire after 30 minutes of inactivity. Audit logs  be retained for a minimum of 90 days. All API calls  be logged with timestamp, caller identity, and response code. Data subjects  be able to request deletion of their data within 30 days.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must scale horizontally to handle increased load without manual intervention. The engine must complete spec validation in under 2 seconds. All data written to disk must be encrypted at rest",
+        "source": {
+          "line": 3156,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "42672624e86d"
+      },
+      "id": "b04deafe7377",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must scale horizontally to handle increased load without manual intervention. The engine must complete spec validation in under 2 seconds. All data written to disk must be encrypted at rest using AES-256. Authentication tokens must expire after 30 minutes of inactivity. Audit logs must be retained for a minimum of 90 days. All API calls must be logged with timestamp, caller identity, and response code. Data subjects must be able to request deletion of their data within 30 days.",
+      "value": "The system must scale horizontally to handle increased load without manual intervention. The engine must complete spec validation in under 2 seconds. All data written to disk must be encrypted at rest using AES-256. Authentication tokens must expire after 30 minutes of inactivity. Audit logs must be retained for a minimum of 90 days. All API calls must be logged with timestamp, caller identity, and response code. Data subjects must be able to request deletion of their data within 30 days."
+    },
+    {
+      "action": "Ensure The system  scale horizontally to handle increased load without manual intervention.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must scale horizontally to handle increased load without manual intervention.",
+        "source": {
+          "line": 1527,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "dd8178014d9c"
+      },
+      "id": "892fd21379ad",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must scale horizontally to handle increased load without manual intervention.",
+      "value": "The system must scale horizontally to handle increased load without manual intervention."
+    },
+    {
+      "action": "Ensure The engine  complete spec validation in under 2 seconds.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The engine must complete spec validation in under 2 seconds.",
+        "source": {
+          "line": 1527,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "7bd1d025e1ab"
+      },
+      "id": "e84fecb0f920",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The engine must complete spec validation in under 2 seconds.",
+      "value": "The engine must complete spec validation in under 2 seconds."
+    },
+    {
+      "action": "Ensure All data written to disk  be encrypted at rest using AES-256.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All data written to disk must be encrypted at rest using AES-256.",
+        "source": {
+          "line": 1527,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "7364fc22264d"
+      },
+      "id": "2d5c0e1902a8",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All data written to disk must be encrypted at rest using AES-256.",
+      "value": "All data written to disk must be encrypted at rest using AES-256."
+    },
+    {
+      "action": "Ensure Authentication tokens  expire after 30 minutes of inactivity.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Authentication tokens must expire after 30 minutes of inactivity.",
+        "source": {
+          "line": 1527,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "ea067bf07f5f"
+      },
+      "id": "e54173387d18",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Authentication tokens must expire after 30 minutes of inactivity.",
+      "value": "Authentication tokens must expire after 30 minutes of inactivity."
+    },
+    {
+      "action": "Audit logs must be retained for a minimum of 90 days.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Audit logs must be retained for a minimum of 90 days.",
+        "source": {
+          "line": 1527,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "34e74f13450a"
+      },
+      "id": "44cd57e7041d",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Audit logs must be retained for a minimum of 90 days.",
+      "value": "Audit logs must be retained for a minimum of 90 days."
+    },
+    {
+      "action": "Ensure All API calls  be logged with timestamp, caller identity, and response code.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All API calls must be logged with timestamp, caller identity, and response code.",
+        "source": {
+          "line": 1527,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "6d2b8822dc74"
+      },
+      "id": "94bf62140eb5",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All API calls must be logged with timestamp, caller identity, and response code.",
+      "value": "All API calls must be logged with timestamp, caller identity, and response code."
+    },
+    {
+      "action": "Ensure Data subjects  be able to request deletion of their data within 30 days.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Data subjects must be able to request deletion of their data within 30 days.",
+        "source": {
+          "line": 1527,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "baa48c7d4990"
+      },
+      "id": "bd635bace131",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Data subjects must be able to request deletion of their data within 30 days.",
+      "value": "Data subjects must be able to request deletion of their data within 30 days."
+    }
+  ],
+  "status": "draft"
+}

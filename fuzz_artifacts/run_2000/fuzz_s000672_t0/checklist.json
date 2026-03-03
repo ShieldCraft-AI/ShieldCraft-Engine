@@ -1,0 +1,210 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Error messages must not expose internal stack traces to end users. API responses must include a request-id header for traceability. The system must process 99% of requests within 500 ms under normal load. Cache hit rates must be monitored and must not fall below 80%.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Error messages must not expose internal stack traces to end users. API responses must include a request-id header for traceability. The system must process 99% of requests within 500 ms under normal l",
+        "source": {
+          "line": 7142,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "a8e086631423"
+      },
+      "id": "e06cea64f7b5",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Error messages must not expose internal stack traces to end users. API responses must include a request-id header for traceability. The system must process 99% of requests within 500 ms under normal load. Cache hit rates must be monitored and must not fall below 80%.",
+      "value": "Error messages must not expose internal stack traces to end users. API responses must include a request-id header for traceability. The system must process 99% of requests within 500 ms under normal load. Cache hit rates must be monitored and must not fall below 80%."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Error messages must not expose internal stack traces to end users.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Error messages must not expose internal stack traces to end users.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "0b99f6551e42"
+      },
+      "id": "b9293c62ad82",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Error messages must not expose internal stack traces to end users.",
+      "value": "Error messages must not expose internal stack traces to end users."
+    },
+    {
+      "action": "Ensure API responses  include a request-id header for traceability.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "API responses must include a request-id header for traceability.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "a80ea2b8c58f"
+      },
+      "id": "acf63e79b187",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "API responses must include a request-id header for traceability.",
+      "value": "API responses must include a request-id header for traceability."
+    },
+    {
+      "action": "Ensure The system  process 99% of requests within 500 ms under normal load.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must process 99% of requests within 500 ms under normal load.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "6d149afc76cb"
+      },
+      "id": "e7bbd6cd690a",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must process 99% of requests within 500 ms under normal load.",
+      "value": "The system must process 99% of requests within 500 ms under normal load."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Cache hit rates must be monitored and must not fall below 80%.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Cache hit rates must be monitored and must not fall below 80%.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "5487cd20a1b5"
+      },
+      "id": "8a12b7ed82b2",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Cache hit rates must be monitored and must not fall below 80%.",
+      "value": "Cache hit rates must be monitored and must not fall below 80%."
+    }
+  ],
+  "status": "draft"
+}

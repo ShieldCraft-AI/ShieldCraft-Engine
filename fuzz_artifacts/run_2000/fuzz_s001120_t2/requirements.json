@@ -1,0 +1,28 @@
+{
+  "requirements": [
+    {
+      "id": "1e9a6405d893",
+      "text": "Governance rules must be enforced on every build."
+    },
+    {
+      "id": "26575362f605",
+      "text": "agent agent.tester test_runner"
+    },
+    {
+      "id": "040cf01c3134",
+      "text": "agent agent.auditor compliance_auditor"
+    },
+    {
+      "id": "ac554668b737",
+      "text": "agent agent.governance governance_enforcer"
+    },
+    {
+      "id": "5da2eed4dff4",
+      "text": "artifact checklist.json engine"
+    },
+    {
+      "id": "2bb809fbdc39",
+      "text": "instruction step.verify_instr python scripts/verify_determinism.py"
+    }
+  ]
+}

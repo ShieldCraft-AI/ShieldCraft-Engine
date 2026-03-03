@@ -1,0 +1,235 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Configuration values must never be hardcoded in source code.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Configuration values must never be hardcoded in source code.",
+        "source": {
+          "line": 4084,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "37cfbac468e5"
+      },
+      "id": "503c8978db7b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Configuration values must never be hardcoded in source code.",
+      "value": "Configuration values must never be hardcoded in source code."
+    },
+    {
+      "action": "Ensure Incident response procedures  be documented and rehearsed.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Incident response procedures must be documented and rehearsed.",
+        "source": {
+          "line": 2167,
+          "ptr": "/sections/1/description"
+        },
+        "source_excerpt_hash": "1c8110287e6c"
+      },
+      "id": "b323a664725b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Incident response procedures must be documented and rehearsed.",
+      "value": "Incident response procedures must be documented and rehearsed."
+    },
+    {
+      "action": "Ensure The system  support horizontal scaling without data loss.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must support horizontal scaling without data loss.",
+        "source": {
+          "line": 6270,
+          "ptr": "/sections/2/description"
+        },
+        "source_excerpt_hash": "e720106012fa"
+      },
+      "id": "fc5e16809be9",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/2/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/2/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must support horizontal scaling without data loss.",
+      "value": "The system must support horizontal scaling without data loss."
+    },
+    {
+      "action": "Confirm section 'section_4': Users may configure settings via the admin panel.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "low",
+      "confidence_meta": {
+        "justification": "heuristic_prose_keyword_match",
+        "source": "heuristic:prose"
+      },
+      "evidence": {
+        "quote": "Confirm section 'section_4': Users may configure settings via the admin panel.",
+        "source": {
+          "line": 1909,
+          "ptr": "/sections/3"
+        },
+        "source_excerpt_hash": "716289b352f0"
+      },
+      "id": "64342182776a",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/3",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/3",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm section 'section_4': Users may configure settings via the admin panel.",
+      "value": "Confirm section 'section_4': Users may configure settings via the admin panel."
+    },
+    {
+      "action": "Confirm agent 'agent.governance' fulfils the 'governance_enforcer' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.governance' fulfils the 'governance_enforcer' role (mandatory).",
+        "source": {
+          "line": 5028,
+          "ptr": "/agents/0"
+        }
+      },
+      "id": "ea30b5f01f42",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.governance' fulfils the 'governance_enforcer' role (mandatory).",
+      "value": "Confirm agent 'agent.governance' fulfils the 'governance_enforcer' role (mandatory)."
+    },
+    {
+      "action": "Confirm agent 'agent.reviewer' fulfils the 'code_reviewer' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.reviewer' fulfils the 'code_reviewer' role (mandatory).",
+        "source": {
+          "line": 726,
+          "ptr": "/agents/1"
+        }
+      },
+      "id": "875c1a94da7a",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.reviewer' fulfils the 'code_reviewer' role (mandatory).",
+      "value": "Confirm agent 'agent.reviewer' fulfils the 'code_reviewer' role (mandatory)."
+    }
+  ],
+  "status": "draft"
+}

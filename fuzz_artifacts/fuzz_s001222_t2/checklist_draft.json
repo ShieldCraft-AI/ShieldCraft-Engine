@@ -1,0 +1,252 @@
+{
+  "items": [
+    {
+      "action": "Ensure The system  emit metrics for all observable operations.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "low",
+      "confidence_meta": {
+        "justification": "heuristic_prose_keyword_match",
+        "source": "heuristic:prose"
+      },
+      "evidence": {
+        "quote": "The system should emit metrics for all observable operations.",
+        "source": {
+          "line": 661,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "324aef9ad8f9"
+      },
+      "id": "9ccf62df155d",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system should emit metrics for all observable operations.",
+      "value": "The system should emit metrics for all observable operations."
+    },
+    {
+      "action": "Ensure Dependencies  be kept up to date and free of known vulnerabilities.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Dependencies must be kept up to date and free of known vulnerabilities.",
+        "source": {
+          "line": 3742,
+          "ptr": "/sections/1/description"
+        },
+        "source_excerpt_hash": "81b0776e2b14"
+      },
+      "id": "7ec2c9019fdf",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Dependencies must be kept up to date and free of known vulnerabilities.",
+      "value": "Dependencies must be kept up to date and free of known vulnerabilities."
+    },
+    {
+      "action": "Verify that invariant 'inv.test_pass' holds: tests.exit_code == 0",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.test_pass' holds: tests.exit_code == 0",
+        "source": {
+          "line": 7217,
+          "ptr": "/invariants/0"
+        }
+      },
+      "id": "8d2c893ecbcc",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.test_pass' holds: tests.exit_code == 0",
+      "value": "Verify that invariant 'inv.test_pass' holds: tests.exit_code == 0"
+    },
+    {
+      "action": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true",
+        "source": {
+          "line": 8410,
+          "ptr": "/invariants/1"
+        }
+      },
+      "id": "12d89f26eb5d",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true",
+      "value": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true"
+    },
+    {
+      "action": "Confirm agent 'agent.security' fulfils the 'security_scanner' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.security' fulfils the 'security_scanner' role (mandatory).",
+        "source": {
+          "line": 8802,
+          "ptr": "/agents/0"
+        }
+      },
+      "id": "74aa9e7609af",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.security' fulfils the 'security_scanner' role (mandatory).",
+      "value": "Confirm agent 'agent.security' fulfils the 'security_scanner' role (mandatory)."
+    },
+    {
+      "action": "Confirm agent 'agent.auditor' fulfils the 'compliance_auditor' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.auditor' fulfils the 'compliance_auditor' role (mandatory).",
+        "source": {
+          "line": 4366,
+          "ptr": "/agents/1"
+        }
+      },
+      "id": "633b26ed1c4d",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.auditor' fulfils the 'compliance_auditor' role (mandatory).",
+      "value": "Confirm agent 'agent.auditor' fulfils the 'compliance_auditor' role (mandatory)."
+    },
+    {
+      "action": "Complete instruction 'step.lint_instr': ruff check src/",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.lint_instr': ruff check src/",
+        "source": {
+          "line": 9347,
+          "ptr": "/instructions/0"
+        }
+      },
+      "id": "b2d810638131",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.lint_instr': ruff check src/",
+      "value": "Complete instruction 'step.lint_instr': ruff check src/"
+    }
+  ],
+  "status": "draft"
+}

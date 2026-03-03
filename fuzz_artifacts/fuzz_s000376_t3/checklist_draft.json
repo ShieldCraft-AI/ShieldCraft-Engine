@@ -1,0 +1,371 @@
+{
+  "items": [
+    {
+      "action": "Ensure All code changes  be covered by automated tests.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All code changes must be covered by automated tests.",
+        "source": {
+          "line": 661,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "f752fac86007"
+      },
+      "id": "3c0c40f06d00",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All code changes must be covered by automated tests.",
+      "value": "All code changes must be covered by automated tests."
+    },
+    {
+      "action": "Ensure Service performance  be monitored continuously.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Service performance must be monitored continuously.",
+        "source": {
+          "line": 3742,
+          "ptr": "/sections/1/description"
+        },
+        "source_excerpt_hash": "345d70ac7eae"
+      },
+      "id": "5c7c3d2b2518",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Service performance must be monitored continuously.",
+      "value": "Service performance must be monitored continuously."
+    },
+    {
+      "action": "Ensure Governance rules  be enforced on every build.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Governance rules must be enforced on every build.",
+        "source": {
+          "line": 5750,
+          "ptr": "/sections/2/description"
+        },
+        "source_excerpt_hash": "93806dad75fb"
+      },
+      "id": "37f351d88883",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/2/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/2/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Governance rules must be enforced on every build.",
+      "value": "Governance rules must be enforced on every build."
+    },
+    {
+      "action": "Verify that invariant 'inv.no_plaintext_secrets' holds: config[*].secret_plaintext == false",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.no_plaintext_secrets' holds: config[*].secret_plaintext == false",
+        "source": {
+          "line": 7217,
+          "ptr": "/invariants/0"
+        }
+      },
+      "id": "77de9c903266",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.no_plaintext_secrets' holds: config[*].secret_plaintext == false",
+      "value": "Verify that invariant 'inv.no_plaintext_secrets' holds: config[*].secret_plaintext == false"
+    },
+    {
+      "action": "Verify that invariant 'inv.no_pii' holds: output[*].pii == false",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.no_pii' holds: output[*].pii == false",
+        "source": {
+          "line": 8410,
+          "ptr": "/invariants/1"
+        }
+      },
+      "id": "f6ee22c28b8a",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.no_pii' holds: output[*].pii == false",
+      "value": "Verify that invariant 'inv.no_pii' holds: output[*].pii == false"
+    },
+    {
+      "action": "Confirm agent 'agent.reviewer' fulfils the 'code_reviewer' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.reviewer' fulfils the 'code_reviewer' role (mandatory).",
+        "source": {
+          "line": 8802,
+          "ptr": "/agents/0"
+        }
+      },
+      "id": "2134d2f63ffe",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.reviewer' fulfils the 'code_reviewer' role (mandatory).",
+      "value": "Confirm agent 'agent.reviewer' fulfils the 'code_reviewer' role (mandatory)."
+    },
+    {
+      "action": "Execute step 'step.scan': run 'trivy fs .' and confirm it exits successfully.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Execute step 'step.scan': run 'trivy fs .' and confirm it exits successfully.",
+        "source": {
+          "line": 5773,
+          "ptr": "/execution/steps/0"
+        }
+      },
+      "id": "744f32d0f8d9",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/execution/steps/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Execute step 'step.scan': run 'trivy fs .' and confirm it exits successfully.",
+      "value": "Execute step 'step.scan': run 'trivy fs .' and confirm it exits successfully."
+    },
+    {
+      "action": "Complete instruction 'step.release_instr': python scripts/cut_release.py",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.release_instr': python scripts/cut_release.py",
+        "source": {
+          "line": 9347,
+          "ptr": "/instructions/0"
+        }
+      },
+      "id": "69e1f50125e8",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.release_instr': python scripts/cut_release.py",
+      "value": "Complete instruction 'step.release_instr': python scripts/cut_release.py"
+    },
+    {
+      "action": "Confirm codegen target 'default' produces valid go output.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "medium",
+      "confidence_meta": {
+        "justification": "explicit_fields",
+        "source": "derived"
+      },
+      "evidence": {
+        "quote": "Confirm codegen target 'default' produces valid go output.",
+        "source": {
+          "line": 1558,
+          "ptr": "/codegen_targets/0"
+        }
+      },
+      "id": "abc622f2427a",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "structural",
+        "justification": "explicit_fields",
+        "source": "derived",
+        "tier": "B"
+      },
+      "priority": "P2",
+      "ptr": "/codegen_targets/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm codegen target 'default' produces valid go output.",
+      "value": "Confirm codegen target 'default' produces valid go output."
+    },
+    {
+      "action": "Verify canonical JSON build determinism by comparing repeated build outputs.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_fields",
+        "source": "derived"
+      },
+      "evidence": {
+        "quote": "Verify canonical JSON build determinism by comparing repeated build outputs.",
+        "source": {
+          "line": 1429,
+          "ptr": "/determinism"
+        }
+      },
+      "id": "64bf6a4e6535",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "structural",
+        "justification": "explicit_fields",
+        "source": "derived",
+        "tier": "B"
+      },
+      "priority": "P2",
+      "ptr": "/determinism",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify canonical JSON build determinism by comparing repeated build outputs.",
+      "value": "Verify canonical JSON build determinism by comparing repeated build outputs."
+    }
+  ],
+  "status": "draft"
+}

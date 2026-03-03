@@ -1,0 +1,74 @@
+{
+  "requirements": [
+    {
+      "hash": "0ea8fee5873b",
+      "id": "7cb7976adb12",
+      "line": 6,
+      "norm": "the pipeline requires a passing sync before finalizing",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The pipeline requires a passing sync before finalizing.",
+      "type": "MUST"
+    },
+    {
+      "hash": "1b2fbbf011e3",
+      "id": "a127a8b5d627",
+      "line": 3,
+      "norm": "the system must retry failed operations up to three times with exponential backoff",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must retry failed operations up to three times with exponential backoff.",
+      "type": "MUST"
+    },
+    {
+      "hash": "2c598555efea",
+      "id": "a73124a3f18d",
+      "line": 7,
+      "norm": "log levels must be configurable at runtime without a service restart",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Log levels must be configurable at runtime without a service restart.",
+      "type": "MUST"
+    },
+    {
+      "hash": "3906234d8b2b",
+      "id": "e311691689bb",
+      "line": 5,
+      "norm": "cache hit rates must be monitored and must not fall below 80",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Cache hit rates must be monitored and must not fall below 80%.",
+      "type": "MUST"
+    },
+    {
+      "hash": "6100045f8e2f",
+      "id": "1d4eff4c883c",
+      "line": 4,
+      "norm": "errors in background jobs must not silently fail; they must be recorded and alerted",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Errors in background jobs must not silently fail; they must be recorded and alerted.",
+      "type": "MUST"
+    },
+    {
+      "hash": "811df3d8db7b",
+      "id": "f68e97dd597a",
+      "line": 2,
+      "norm": "audit events must be forwarded to the siem platform within 60 seconds",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bb6f3be057dd",
+      "id": "1a3efda84087",
+      "line": 1,
+      "norm": "security headers (csp, hsts, x-frame-options) must be set on all http responses",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.",
+      "type": "MUST"
+    }
+  ]
+}

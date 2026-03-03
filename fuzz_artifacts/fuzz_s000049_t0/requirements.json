@@ -1,0 +1,64 @@
+{
+  "requirements": [
+    {
+      "hash": "2c598555efea",
+      "id": "a73124a3f18d",
+      "line": 3,
+      "norm": "log levels must be configurable at runtime without a service restart",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Log levels must be configurable at runtime without a service restart.",
+      "type": "MUST"
+    },
+    {
+      "hash": "7dcbcd3c57b5",
+      "id": "566e3a8fcafd",
+      "line": 4,
+      "norm": "the system must process 99% of requests within 500 ms under normal load",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must process 99% of requests within 500 ms under normal load.",
+      "type": "MUST"
+    },
+    {
+      "hash": "ad273ddc219d",
+      "id": "fb95de039b7b",
+      "line": 6,
+      "norm": "failed authentication attempts must be rate-limited to prevent brute-force attacks",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Failed authentication attempts must be rate-limited to prevent brute-force attacks.",
+      "type": "MUST"
+    },
+    {
+      "hash": "b628ddf79b0d",
+      "id": "f4eacb27608c",
+      "line": 2,
+      "norm": "every build must pass all unit tests before being promoted",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Every build must pass all unit tests before being promoted.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bb6f3be057dd",
+      "id": "1a3efda84087",
+      "line": 5,
+      "norm": "security headers (csp, hsts, x-frame-options) must be set on all http responses",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.",
+      "type": "MUST"
+    },
+    {
+      "hash": "ca59f9edb664",
+      "id": "8fdb78694fb2",
+      "line": 1,
+      "norm": "sensitive fields must be redacted from all log output",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Sensitive fields must be redacted from all log output.",
+      "type": "MUST"
+    }
+  ]
+}

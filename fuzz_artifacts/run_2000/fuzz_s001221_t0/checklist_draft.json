@@ -1,0 +1,292 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Audit logs must be retained for a minimum of 90 days. The system must shed load gracefully when throughput exceeds capacity. Slow query logs must be enabled and reviewed weekly. The engine must validate all input data against the canonical schema before processing. Cache hit rates must be monitored and must not fall below 80%. Every build must pass all unit tests before being promoted.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Audit logs must be retained for a minimum of 90 days. The system must shed load gracefully when throughput exceeds capacity. Slow query logs must be enabled and reviewed weekly. The engine must valida",
+        "source": {
+          "line": 7142,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "178e77ed042e"
+      },
+      "id": "dc361e4c5557",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Audit logs must be retained for a minimum of 90 days. The system must shed load gracefully when throughput exceeds capacity. Slow query logs must be enabled and reviewed weekly. The engine must validate all input data against the canonical schema before processing. Cache hit rates must be monitored and must not fall below 80%. Every build must pass all unit tests before being promoted.",
+      "value": "Audit logs must be retained for a minimum of 90 days. The system must shed load gracefully when throughput exceeds capacity. Slow query logs must be enabled and reviewed weekly. The engine must validate all input data against the canonical schema before processing. Cache hit rates must be monitored and must not fall below 80%. Every build must pass all unit tests before being promoted."
+    },
+    {
+      "action": "Audit logs must be retained for a minimum of 90 days.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Audit logs must be retained for a minimum of 90 days.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "34e74f13450a"
+      },
+      "id": "ce4b7e0e12b3",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Audit logs must be retained for a minimum of 90 days.",
+      "value": "Audit logs must be retained for a minimum of 90 days."
+    },
+    {
+      "action": "Ensure The system  shed load gracefully when throughput exceeds capacity.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must shed load gracefully when throughput exceeds capacity.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "e6cdc66ce0b6"
+      },
+      "id": "827a4c15df61",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must shed load gracefully when throughput exceeds capacity.",
+      "value": "The system must shed load gracefully when throughput exceeds capacity."
+    },
+    {
+      "action": "Ensure Slow query logs  be enabled and reviewed weekly.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Slow query logs must be enabled and reviewed weekly.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "a9539da822f8"
+      },
+      "id": "3095b2a7a77b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Slow query logs must be enabled and reviewed weekly.",
+      "value": "Slow query logs must be enabled and reviewed weekly."
+    },
+    {
+      "action": "Ensure The engine  validate all input data against the canonical schema before processing.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The engine must validate all input data against the canonical schema before processing.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "878dc802b259"
+      },
+      "id": "f3f14b1e1611",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The engine must validate all input data against the canonical schema before processing.",
+      "value": "The engine must validate all input data against the canonical schema before processing."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Cache hit rates must be monitored and must not fall below 80%.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Cache hit rates must be monitored and must not fall below 80%.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "5487cd20a1b5"
+      },
+      "id": "5d17fa845cf0",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Cache hit rates must be monitored and must not fall below 80%.",
+      "value": "Cache hit rates must be monitored and must not fall below 80%."
+    },
+    {
+      "action": "Ensure Every build  pass all unit tests before being promoted.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Every build must pass all unit tests before being promoted.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "48c5087c4c97"
+      },
+      "id": "de25fca17e02",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Every build must pass all unit tests before being promoted.",
+      "value": "Every build must pass all unit tests before being promoted."
+    }
+  ],
+  "status": "draft"
+}

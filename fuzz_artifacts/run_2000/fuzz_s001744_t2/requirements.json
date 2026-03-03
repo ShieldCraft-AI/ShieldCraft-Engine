@@ -1,0 +1,44 @@
+{
+  "requirements": [
+    {
+      "id": "a5a3d23355ab",
+      "text": "The system must support horizontal scaling without data loss."
+    },
+    {
+      "id": "83a5e5bbfc8c",
+      "text": "Users may configure settings via the admin panel."
+    },
+    {
+      "id": "a85d862ab26a",
+      "text": "The API must follow the versioning contract."
+    },
+    {
+      "id": "c6d8ba8acee5",
+      "text": "invariant inv.test_pass: tests.exit_code == 0"
+    },
+    {
+      "id": "05cb3d975276",
+      "text": "invariant inv.auth_required: every_request.authenticated == true"
+    },
+    {
+      "id": "040cf01c3134",
+      "text": "agent agent.auditor compliance_auditor"
+    },
+    {
+      "id": "27bdf0755962",
+      "text": "artifact audit_log.json engine"
+    },
+    {
+      "id": "d43557e26254",
+      "text": "artifact coverage_report.json engine"
+    },
+    {
+      "id": "18b52f099454",
+      "text": "artifact compliance_report.json governance"
+    },
+    {
+      "id": "a192bd9837c4",
+      "text": "instruction step.build_instr python -m build"
+    }
+  ]
+}

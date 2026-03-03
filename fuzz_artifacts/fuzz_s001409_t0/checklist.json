@@ -1,0 +1,374 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Failed authentication attempts must be rate-limited to prevent brute-force attacks. Memory usage must not exceed the configured limit under peak throughput. Cache hit rates must be monitored and must not fall below 80%. SQL queries must use parameterised statements to prevent injection attacks. Secrets must never be committed to version control. Penetration testing must be performed at least once per quarter. Transient errors must be retried automatically; permanent errors must be surfaced immediately. User consent must be recorded before collecting any personal data.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Failed authentication attempts must be rate-limited to prevent brute-force attacks. Memory usage must not exceed the configured limit under peak throughput. Cache hit rates must be monitored and must ",
+        "source": {
+          "line": 2255,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "3b8393294ac7"
+      },
+      "id": "a450a837f18f",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Failed authentication attempts must be rate-limited to prevent brute-force attacks. Memory usage must not exceed the configured limit under peak throughput. Cache hit rates must be monitored and must not fall below 80%. SQL queries must use parameterised statements to prevent injection attacks. Secrets must never be committed to version control. Penetration testing must be performed at least once per quarter. Transient errors must be retried automatically; permanent errors must be surfaced immediately. User consent must be recorded before collecting any personal data.",
+      "value": "Failed authentication attempts must be rate-limited to prevent brute-force attacks. Memory usage must not exceed the configured limit under peak throughput. Cache hit rates must be monitored and must not fall below 80%. SQL queries must use parameterised statements to prevent injection attacks. Secrets must never be committed to version control. Penetration testing must be performed at least once per quarter. Transient errors must be retried automatically; permanent errors must be surfaced immediately. User consent must be recorded before collecting any personal data."
+    },
+    {
+      "action": "Ensure Failed authentication attempts  be rate-limited to prevent brute-force attacks.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Failed authentication attempts must be rate-limited to prevent brute-force attacks.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "a72e588a4a38"
+      },
+      "id": "390ae24025e0",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Failed authentication attempts must be rate-limited to prevent brute-force attacks.",
+      "value": "Failed authentication attempts must be rate-limited to prevent brute-force attacks."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Memory usage must not exceed the configured limit under peak throughput.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Memory usage must not exceed the configured limit under peak throughput.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "468656f1d62d"
+      },
+      "id": "a0a05d13503a",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Memory usage must not exceed the configured limit under peak throughput.",
+      "value": "Memory usage must not exceed the configured limit under peak throughput."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Cache hit rates must be monitored and must not fall below 80%.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Cache hit rates must be monitored and must not fall below 80%.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "5487cd20a1b5"
+      },
+      "id": "4d211686a523",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Cache hit rates must be monitored and must not fall below 80%.",
+      "value": "Cache hit rates must be monitored and must not fall below 80%."
+    },
+    {
+      "action": "Ensure SQL queries  use parameterised statements to prevent injection attacks.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "SQL queries must use parameterised statements to prevent injection attacks.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "903600a9835a"
+      },
+      "id": "d117d0e8031d",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "SQL queries must use parameterised statements to prevent injection attacks.",
+      "value": "SQL queries must use parameterised statements to prevent injection attacks."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Secrets must never be committed to version control.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Secrets must never be committed to version control.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "b76371520c67"
+      },
+      "id": "dd28ef5815e3",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Secrets must never be committed to version control.",
+      "value": "Secrets must never be committed to version control."
+    },
+    {
+      "action": "Ensure Penetration testing  be performed at least once per quarter.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Penetration testing must be performed at least once per quarter.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "75e6b9d7d7c1"
+      },
+      "id": "74488ae5922b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Penetration testing must be performed at least once per quarter.",
+      "value": "Penetration testing must be performed at least once per quarter."
+    },
+    {
+      "action": "Ensure Transient errors  be retried automatically; permanent errors  be surfaced immediately.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Transient errors must be retried automatically; permanent errors must be surfaced immediately.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "649e14acfc32"
+      },
+      "id": "998510acecdf",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Transient errors must be retried automatically; permanent errors must be surfaced immediately.",
+      "value": "Transient errors must be retried automatically; permanent errors must be surfaced immediately."
+    },
+    {
+      "action": "Ensure User consent  be recorded before collecting any personal data.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "User consent must be recorded before collecting any personal data.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "c3d1726115e0"
+      },
+      "id": "5d3f53ac4934",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "User consent must be recorded before collecting any personal data.",
+      "value": "User consent must be recorded before collecting any personal data."
+    }
+  ],
+  "status": "draft"
+}

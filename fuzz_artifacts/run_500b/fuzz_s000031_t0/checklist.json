@@ -1,0 +1,169 @@
+{
+  "items": [
+    {
+      "action": "Ensure The system  provide a correlation ID that links logs, traces, and metrics for a single request. The system  comply with GDPR data minimisation principles. The engine  produce canonical JSON output with sorted keys.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must provide a correlation ID that links logs, traces, and metrics for a single request. The system must comply with GDPR data minimisation principles. The engine must produce canonical JSO",
+        "source": {
+          "line": 4558,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "119f81cafd4d"
+      },
+      "id": "e575784871a8",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must provide a correlation ID that links logs, traces, and metrics for a single request. The system must comply with GDPR data minimisation principles. The engine must produce canonical JSON output with sorted keys.",
+      "value": "The system must provide a correlation ID that links logs, traces, and metrics for a single request. The system must comply with GDPR data minimisation principles. The engine must produce canonical JSON output with sorted keys."
+    },
+    {
+      "action": "Ensure The system  provide a correlation ID that links logs, traces, and metrics for a single request.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must provide a correlation ID that links logs, traces, and metrics for a single request.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "c2468bb1810d"
+      },
+      "id": "199420ffaa77",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must provide a correlation ID that links logs, traces, and metrics for a single request.",
+      "value": "The system must provide a correlation ID that links logs, traces, and metrics for a single request."
+    },
+    {
+      "action": "Ensure The system  comply with GDPR data minimisation principles.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must comply with GDPR data minimisation principles.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "835f2382bd9b"
+      },
+      "id": "32f8a75ca6cf",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must comply with GDPR data minimisation principles.",
+      "value": "The system must comply with GDPR data minimisation principles."
+    },
+    {
+      "action": "Ensure The engine  produce canonical JSON output with sorted keys.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The engine must produce canonical JSON output with sorted keys.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "5d9c63614eb0"
+      },
+      "id": "6198bc11e9a5",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The engine must produce canonical JSON output with sorted keys.",
+      "value": "The engine must produce canonical JSON output with sorted keys."
+    }
+  ],
+  "status": "draft"
+}

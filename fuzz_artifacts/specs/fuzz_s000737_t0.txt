@@ -1,0 +1,4 @@
+The system must enforce authentication on every API request.
+The API must enforce rate limits and return HTTP 429 when exceeded.
+Health check endpoints must respond within 200 ms.
+Metrics must be exported to the configured observability backend every 30 seconds.

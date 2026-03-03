@@ -1,0 +1,44 @@
+{
+  "requirements": [
+    {
+      "id": "83a5e5bbfc8c",
+      "text": "Users may configure settings via the admin panel."
+    },
+    {
+      "id": "27bdf0755962",
+      "text": "artifact audit_log.json engine"
+    },
+    {
+      "id": "18b52f099454",
+      "text": "artifact compliance_report.json governance"
+    },
+    {
+      "id": "5da2eed4dff4",
+      "text": "artifact checklist.json engine"
+    },
+    {
+      "id": "637b0bd74541",
+      "text": "execute step step.test pytest tests/"
+    },
+    {
+      "id": "21bd7aa20c01",
+      "text": "execute step step.docs mkdocs build"
+    },
+    {
+      "id": "2bb809fbdc39",
+      "text": "instruction step.verify_instr python scripts/verify_determinism.py"
+    },
+    {
+      "id": "c8db07a0d10a",
+      "text": "instruction step.docs_instr mkdocs build"
+    },
+    {
+      "id": "0fb244ef0023",
+      "text": "instruction step.test_instr pytest tests/"
+    },
+    {
+      "id": "86be9c592c7a",
+      "text": "determinism canonical json build"
+    }
+  ]
+}

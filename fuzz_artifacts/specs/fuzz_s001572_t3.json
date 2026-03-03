@@ -1,0 +1,90 @@
+{
+  "codegen_targets": [
+    {
+      "language": "python",
+      "name": "default"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 3
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "ruff check src/",
+        "id": "step.lint"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.test_instr",
+      "steps": [
+        "pytest tests/"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.docs_instr",
+      "steps": [
+        "mkdocs build"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.schema_valid",
+      "rule": "spec.schema_version >= 1"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s001572_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.5"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "The system must support horizontal scaling without data loss.",
+      "id": "section_1",
+      "name": "security",
+      "tasks": [
+        "security"
+      ]
+    },
+    {
+      "description": "Users must authenticate before accessing any protected resource.",
+      "id": "section_2",
+      "name": "deployment",
+      "tasks": [
+        "deployment"
+      ]
+    },
+    {
+      "description": "Errors must be handled gracefully and reported to the caller.",
+      "id": "section_3",
+      "name": "authorization",
+      "tasks": [
+        "authorization"
+      ]
+    },
+    {
+      "description": "Personal data must be handled in accordance with the privacy policy.",
+      "id": "section_4",
+      "name": "data retention",
+      "tasks": [
+        "data retention"
+      ]
+    }
+  ]
+}

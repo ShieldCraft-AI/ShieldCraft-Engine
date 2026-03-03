@@ -1,0 +1,400 @@
+{
+  "items": [
+    {
+      "action": "Ensure The pipeline  complete reliably under normal and degraded conditions.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The pipeline must complete reliably under normal and degraded conditions.",
+        "source": {
+          "line": 4710,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "9c07d96eec3a"
+      },
+      "id": "d8880c55a806",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The pipeline must complete reliably under normal and degraded conditions.",
+      "value": "The pipeline must complete reliably under normal and degraded conditions."
+    },
+    {
+      "action": "Ensure Governance rules  be enforced on every build.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Governance rules must be enforced on every build.",
+        "source": {
+          "line": 2436,
+          "ptr": "/sections/1/description"
+        },
+        "source_excerpt_hash": "93806dad75fb"
+      },
+      "id": "3bd255c68476",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Governance rules must be enforced on every build.",
+      "value": "Governance rules must be enforced on every build."
+    },
+    {
+      "action": "Ensure Errors  be handled gracefully and reported to the caller.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Errors must be handled gracefully and reported to the caller.",
+        "source": {
+          "line": 8067,
+          "ptr": "/sections/2/description"
+        },
+        "source_excerpt_hash": "6f2615f38cb8"
+      },
+      "id": "180af7c74fe9",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/2/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/2/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Errors must be handled gracefully and reported to the caller.",
+      "value": "Errors must be handled gracefully and reported to the caller."
+    },
+    {
+      "action": "Ensure All code changes  be covered by automated tests.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All code changes must be covered by automated tests.",
+        "source": {
+          "line": 4474,
+          "ptr": "/sections/3/description"
+        },
+        "source_excerpt_hash": "f752fac86007"
+      },
+      "id": "be6f312f526f",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/3/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/3/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All code changes must be covered by automated tests.",
+      "value": "All code changes must be covered by automated tests."
+    },
+    {
+      "action": "Verify that invariant 'inv.no_plaintext_secrets' holds: config[*].secret_plaintext == false",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.no_plaintext_secrets' holds: config[*].secret_plaintext == false",
+        "source": {
+          "line": 8462,
+          "ptr": "/invariants/0"
+        }
+      },
+      "id": "77de9c903266",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.no_plaintext_secrets' holds: config[*].secret_plaintext == false",
+      "value": "Verify that invariant 'inv.no_plaintext_secrets' holds: config[*].secret_plaintext == false"
+    },
+    {
+      "action": "Verify that invariant 'inv.no_pii' holds: output[*].pii == false",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.no_pii' holds: output[*].pii == false",
+        "source": {
+          "line": 8348,
+          "ptr": "/invariants/1"
+        }
+      },
+      "id": "f6ee22c28b8a",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.no_pii' holds: output[*].pii == false",
+      "value": "Verify that invariant 'inv.no_pii' holds: output[*].pii == false"
+    },
+    {
+      "action": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true",
+        "source": {
+          "line": 7992,
+          "ptr": "/invariants/2"
+        }
+      },
+      "id": "d075555bc96d",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true",
+      "value": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true"
+    },
+    {
+      "action": "Confirm agent 'agent.security' fulfils the 'security_scanner' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.security' fulfils the 'security_scanner' role (mandatory).",
+        "source": {
+          "line": 3468,
+          "ptr": "/agents/0"
+        }
+      },
+      "id": "74aa9e7609af",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.security' fulfils the 'security_scanner' role (mandatory).",
+      "value": "Confirm agent 'agent.security' fulfils the 'security_scanner' role (mandatory)."
+    },
+    {
+      "action": "Confirm agent 'agent.auditor' fulfils the 'compliance_auditor' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.auditor' fulfils the 'compliance_auditor' role (mandatory).",
+        "source": {
+          "line": 8945,
+          "ptr": "/agents/1"
+        }
+      },
+      "id": "633b26ed1c4d",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.auditor' fulfils the 'compliance_auditor' role (mandatory).",
+      "value": "Confirm agent 'agent.auditor' fulfils the 'compliance_auditor' role (mandatory)."
+    },
+    {
+      "action": "Verify artifact 'gap_report.json' is produced by 'engine'.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'gap_report.json' is produced by 'engine'.",
+        "source": {
+          "line": 5170,
+          "ptr": "/artifact_contract/artifacts/0"
+        }
+      },
+      "id": "a40f2076088a",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'gap_report.json' is produced by 'engine'.",
+      "value": "Verify artifact 'gap_report.json' is produced by 'engine'."
+    },
+    {
+      "action": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.verify_instr': python scripts/verify_determinism.py",
+        "source": {
+          "line": 8753,
+          "ptr": "/instructions/0"
+        }
+      },
+      "id": "07c0ae6752d7",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.verify_instr': python scripts/verify_determinism.py",
+      "value": "Complete instruction 'step.verify_instr': python scripts/verify_determinism.py"
+    }
+  ],
+  "status": "draft"
+}

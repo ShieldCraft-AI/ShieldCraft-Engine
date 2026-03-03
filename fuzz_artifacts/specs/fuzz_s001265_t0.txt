@@ -1,0 +1,7 @@
+Recovery procedures must be documented and tested for each critical error scenario.
+Build artifacts must be reproducible from the same inputs.
+Health check endpoints must respond within 200 ms.
+Anonymised data must be irreversibly de-identified.
+The system must emit an alert when error rate exceeds 1% over a 5-minute window.
+Failed authentication attempts must be rate-limited to prevent brute-force attacks.
+Input validation must be performed server-side for all user-supplied values.

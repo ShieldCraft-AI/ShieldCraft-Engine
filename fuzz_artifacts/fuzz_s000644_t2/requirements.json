@@ -1,0 +1,28 @@
+{
+  "requirements": [
+    {
+      "id": "a85d862ab26a",
+      "text": "The API must follow the versioning contract."
+    },
+    {
+      "id": "edb7e5924d38",
+      "text": "Incident response procedures must be documented and rehearsed."
+    },
+    {
+      "id": "73efab0fbafa",
+      "text": "Deployments must be automated and repeatable."
+    },
+    {
+      "id": "040cf01c3134",
+      "text": "agent agent.auditor compliance_auditor"
+    },
+    {
+      "id": "b8c3172c953b",
+      "text": "instruction step.typecheck_instr mypy src/"
+    },
+    {
+      "id": "a192bd9837c4",
+      "text": "instruction step.build_instr python -m build"
+    }
+  ]
+}

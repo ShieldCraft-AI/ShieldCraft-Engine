@@ -1,0 +1,454 @@
+{
+  "items": [
+    {
+      "action": "Ensure All data  be validated before processing.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All data must be validated before processing.",
+        "source": {
+          "line": 4710,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "818c314f23a4"
+      },
+      "id": "99681933cc74",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All data must be validated before processing.",
+      "value": "All data must be validated before processing."
+    },
+    {
+      "action": "Verify that invariant 'inv.no_plaintext_secrets' holds: config[*].secret_plaintext == false",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.no_plaintext_secrets' holds: config[*].secret_plaintext == false",
+        "source": {
+          "line": 8462,
+          "ptr": "/invariants/0"
+        }
+      },
+      "id": "77de9c903266",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.no_plaintext_secrets' holds: config[*].secret_plaintext == false",
+      "value": "Verify that invariant 'inv.no_plaintext_secrets' holds: config[*].secret_plaintext == false"
+    },
+    {
+      "action": "Verify that invariant 'inv.no_empty_sections' holds: sections[*].tasks > 0",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.no_empty_sections' holds: sections[*].tasks > 0",
+        "source": {
+          "line": 8348,
+          "ptr": "/invariants/1"
+        }
+      },
+      "id": "45e4234a415b",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.no_empty_sections' holds: sections[*].tasks > 0",
+      "value": "Verify that invariant 'inv.no_empty_sections' holds: sections[*].tasks > 0"
+    },
+    {
+      "action": "Verify that invariant 'inv.retention_enforced' holds: data[*].age <= retention.max_days",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.retention_enforced' holds: data[*].age <= retention.max_days",
+        "source": {
+          "line": 7992,
+          "ptr": "/invariants/2"
+        }
+      },
+      "id": "b5c170a7dd79",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.retention_enforced' holds: data[*].age <= retention.max_days",
+      "value": "Verify that invariant 'inv.retention_enforced' holds: data[*].age <= retention.max_days"
+    },
+    {
+      "action": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+        "source": {
+          "line": 5170,
+          "ptr": "/artifact_contract/artifacts/0"
+        }
+      },
+      "id": "9b97c058225b",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+      "value": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification."
+    },
+    {
+      "action": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification.",
+        "source": {
+          "line": 4925,
+          "ptr": "/artifact_contract/artifacts/1"
+        }
+      },
+      "id": "0c1a91233b5b",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification.",
+      "value": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification."
+    },
+    {
+      "action": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Execute step 'step.verify': run 'python scripts/verify_determinism.py' and confirm it exits successfully.",
+        "source": {
+          "line": 4252,
+          "ptr": "/execution/steps/0"
+        }
+      },
+      "id": "33be80ca0271",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/execution/steps/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Execute step 'step.verify': run 'python scripts/verify_determinism.py' and confirm it exits successfully.",
+      "value": "Execute step 'step.verify': run 'python scripts/verify_determinism.py' and confirm it exits successfully."
+    },
+    {
+      "action": "Execute step 'step.test': run 'pytest tests/' and confirm it exits successfully.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Execute step 'step.test': run 'pytest tests/' and confirm it exits successfully.",
+        "source": {
+          "line": 1955,
+          "ptr": "/execution/steps/1"
+        }
+      },
+      "id": "31da43cc4a8b",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/execution/steps/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Execute step 'step.test': run 'pytest tests/' and confirm it exits successfully.",
+      "value": "Execute step 'step.test': run 'pytest tests/' and confirm it exits successfully."
+    },
+    {
+      "action": "Complete instruction 'step.scan_instr': trivy fs .",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.scan_instr': trivy fs .",
+        "source": {
+          "line": 8753,
+          "ptr": "/instructions/0"
+        }
+      },
+      "id": "58972edfc0c5",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.scan_instr': trivy fs .",
+      "value": "Complete instruction 'step.scan_instr': trivy fs ."
+    },
+    {
+      "action": "Complete instruction 'step.release_instr': python scripts/cut_release.py",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.release_instr': python scripts/cut_release.py",
+        "source": {
+          "line": 9742,
+          "ptr": "/instructions/1"
+        }
+      },
+      "id": "7d70b336074d",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.release_instr': python scripts/cut_release.py",
+      "value": "Complete instruction 'step.release_instr': python scripts/cut_release.py"
+    },
+    {
+      "action": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.verify_instr': python scripts/verify_determinism.py",
+        "source": {
+          "line": 2052,
+          "ptr": "/instructions/2"
+        }
+      },
+      "id": "ad8e292699b2",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.verify_instr': python scripts/verify_determinism.py",
+      "value": "Complete instruction 'step.verify_instr': python scripts/verify_determinism.py"
+    },
+    {
+      "action": "Confirm codegen target 'default' produces valid python output.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "medium",
+      "confidence_meta": {
+        "justification": "explicit_fields",
+        "source": "derived"
+      },
+      "evidence": {
+        "quote": "Confirm codegen target 'default' produces valid python output.",
+        "source": {
+          "line": 4985,
+          "ptr": "/codegen_targets/0"
+        }
+      },
+      "id": "c1e628015423",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "structural",
+        "justification": "explicit_fields",
+        "source": "derived",
+        "tier": "B"
+      },
+      "priority": "P2",
+      "ptr": "/codegen_targets/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm codegen target 'default' produces valid python output.",
+      "value": "Confirm codegen target 'default' produces valid python output."
+    },
+    {
+      "action": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_fields",
+        "source": "derived"
+      },
+      "evidence": {
+        "quote": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity.",
+        "source": {
+          "line": 7163,
+          "ptr": "/determinism"
+        }
+      },
+      "id": "fcd3973e4345",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "structural",
+        "justification": "explicit_fields",
+        "source": "derived",
+        "tier": "B"
+      },
+      "priority": "P2",
+      "ptr": "/determinism",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity.",
+      "value": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity."
+    }
+  ],
+  "status": "draft"
+}

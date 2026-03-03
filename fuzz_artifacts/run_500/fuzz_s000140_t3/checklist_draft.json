@@ -1,0 +1,481 @@
+{
+  "items": [
+    {
+      "action": "Ensure Incident response procedures  be documented and rehearsed.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Incident response procedures must be documented and rehearsed.",
+        "source": {
+          "line": 568,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "1c8110287e6c"
+      },
+      "id": "b22c7e0b1c46",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Incident response procedures must be documented and rehearsed.",
+      "value": "Incident response procedures must be documented and rehearsed."
+    },
+    {
+      "action": "Verify that invariant 'inv.schema_valid' holds: spec.schema_version >= 1",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.schema_valid' holds: spec.schema_version >= 1",
+        "source": {
+          "line": 8310,
+          "ptr": "/invariants/0"
+        }
+      },
+      "id": "2689bcfec549",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.schema_valid' holds: spec.schema_version >= 1",
+      "value": "Verify that invariant 'inv.schema_valid' holds: spec.schema_version >= 1"
+    },
+    {
+      "action": "Confirm agent 'agent.auditor' fulfils the 'compliance_auditor' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.auditor' fulfils the 'compliance_auditor' role (mandatory).",
+        "source": {
+          "line": 1698,
+          "ptr": "/agents/0"
+        }
+      },
+      "id": "1ac8ca5a5c2b",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.auditor' fulfils the 'compliance_auditor' role (mandatory).",
+      "value": "Confirm agent 'agent.auditor' fulfils the 'compliance_auditor' role (mandatory)."
+    },
+    {
+      "action": "Confirm agent 'agent.reviewer' fulfils the 'code_reviewer' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.reviewer' fulfils the 'code_reviewer' role (mandatory).",
+        "source": {
+          "line": 3213,
+          "ptr": "/agents/1"
+        }
+      },
+      "id": "875c1a94da7a",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.reviewer' fulfils the 'code_reviewer' role (mandatory).",
+      "value": "Confirm agent 'agent.reviewer' fulfils the 'code_reviewer' role (mandatory)."
+    },
+    {
+      "action": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory).",
+        "source": {
+          "line": 7912,
+          "ptr": "/agents/2"
+        }
+      },
+      "id": "6e00396ed477",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory).",
+      "value": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory)."
+    },
+    {
+      "action": "Verify artifact 'audit_log.json' is produced by 'engine'.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'audit_log.json' is produced by 'engine'.",
+        "source": {
+          "line": 7129,
+          "ptr": "/artifact_contract/artifacts/0"
+        }
+      },
+      "id": "68c2a0b6d9c6",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'audit_log.json' is produced by 'engine'.",
+      "value": "Verify artifact 'audit_log.json' is produced by 'engine'."
+    },
+    {
+      "action": "Verify artifact 'gap_report.json' is produced by 'engine'.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'gap_report.json' is produced by 'engine'.",
+        "source": {
+          "line": 1829,
+          "ptr": "/artifact_contract/artifacts/1"
+        }
+      },
+      "id": "3643c7dee9be",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'gap_report.json' is produced by 'engine'.",
+      "value": "Verify artifact 'gap_report.json' is produced by 'engine'."
+    },
+    {
+      "action": "Execute step 'step.docs': run 'mkdocs build' and confirm it exits successfully.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Execute step 'step.docs': run 'mkdocs build' and confirm it exits successfully.",
+        "source": {
+          "line": 1040,
+          "ptr": "/execution/steps/0"
+        }
+      },
+      "id": "ac396f6f0c2f",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/execution/steps/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Execute step 'step.docs': run 'mkdocs build' and confirm it exits successfully.",
+      "value": "Execute step 'step.docs': run 'mkdocs build' and confirm it exits successfully."
+    },
+    {
+      "action": "Execute step 'step.typecheck': run 'mypy src/' and confirm it exits successfully.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Execute step 'step.typecheck': run 'mypy src/' and confirm it exits successfully.",
+        "source": {
+          "line": 8332,
+          "ptr": "/execution/steps/1"
+        }
+      },
+      "id": "8d9652066ea4",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/execution/steps/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Execute step 'step.typecheck': run 'mypy src/' and confirm it exits successfully.",
+      "value": "Execute step 'step.typecheck': run 'mypy src/' and confirm it exits successfully."
+    },
+    {
+      "action": "Execute step 'step.release': run 'python scripts/cut_release.py' and confirm it exits successfully.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Execute step 'step.release': run 'python scripts/cut_release.py' and confirm it exits successfully.",
+        "source": {
+          "line": 473,
+          "ptr": "/execution/steps/2"
+        }
+      },
+      "id": "900f086525ac",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/execution/steps/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Execute step 'step.release': run 'python scripts/cut_release.py' and confirm it exits successfully.",
+      "value": "Execute step 'step.release': run 'python scripts/cut_release.py' and confirm it exits successfully."
+    },
+    {
+      "action": "Execute step 'step.lint': run 'ruff check src/' and confirm it exits successfully.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Execute step 'step.lint': run 'ruff check src/' and confirm it exits successfully.",
+        "source": {
+          "line": 623,
+          "ptr": "/execution/steps/3"
+        }
+      },
+      "id": "e33a18a2a5ae",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/execution/steps/3",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Execute step 'step.lint': run 'ruff check src/' and confirm it exits successfully.",
+      "value": "Execute step 'step.lint': run 'ruff check src/' and confirm it exits successfully."
+    },
+    {
+      "action": "Complete instruction 'step.typecheck_instr': mypy src/",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.typecheck_instr': mypy src/",
+        "source": {
+          "line": 9600,
+          "ptr": "/instructions/0"
+        }
+      },
+      "id": "ba06c3291700",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.typecheck_instr': mypy src/",
+      "value": "Complete instruction 'step.typecheck_instr': mypy src/"
+    },
+    {
+      "action": "Complete instruction 'step.docs_instr': mkdocs build",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.docs_instr': mkdocs build",
+        "source": {
+          "line": 5001,
+          "ptr": "/instructions/1"
+        }
+      },
+      "id": "2afe2fcf7d9e",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.docs_instr': mkdocs build",
+      "value": "Complete instruction 'step.docs_instr': mkdocs build"
+    },
+    {
+      "action": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_fields",
+        "source": "derived"
+      },
+      "evidence": {
+        "quote": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity.",
+        "source": {
+          "line": 1564,
+          "ptr": "/determinism"
+        }
+      },
+      "id": "fcd3973e4345",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "structural",
+        "justification": "explicit_fields",
+        "source": "derived",
+        "tier": "B"
+      },
+      "priority": "P2",
+      "ptr": "/determinism",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity.",
+      "value": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity."
+    }
+  ],
+  "status": "draft"
+}

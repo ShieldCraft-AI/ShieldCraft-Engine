@@ -1,0 +1,251 @@
+{
+  "items": [
+    {
+      "action": "Ensure All database writes  be wrapped in a transaction with rollback on failure. The API  return HTTP 400 for malformed request bodies. The retention policy  automatically purge expired personal data. All checklist items  reference a requirement identifier. Security headers (CSP, HSTS, X-Frame-Options)  be set on all HTTP responses.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All database writes must be wrapped in a transaction with rollback on failure. The API must return HTTP 400 for malformed request bodies. The retention policy must automatically purge expired personal",
+        "source": {
+          "line": 7142,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "656756f330d8"
+      },
+      "id": "4adb14bd4dd8",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All database writes must be wrapped in a transaction with rollback on failure. The API must return HTTP 400 for malformed request bodies. The retention policy must automatically purge expired personal data. All checklist items must reference a requirement identifier. Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.",
+      "value": "All database writes must be wrapped in a transaction with rollback on failure. The API must return HTTP 400 for malformed request bodies. The retention policy must automatically purge expired personal data. All checklist items must reference a requirement identifier. Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses."
+    },
+    {
+      "action": "Ensure All database writes  be wrapped in a transaction with rollback on failure.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All database writes must be wrapped in a transaction with rollback on failure.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "b2628066f26e"
+      },
+      "id": "d3e241765765",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All database writes must be wrapped in a transaction with rollback on failure.",
+      "value": "All database writes must be wrapped in a transaction with rollback on failure."
+    },
+    {
+      "action": "Ensure The API  return HTTP 400 for malformed request bodies.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The API must return HTTP 400 for malformed request bodies.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "a928fb5613f4"
+      },
+      "id": "5c054927ae74",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The API must return HTTP 400 for malformed request bodies.",
+      "value": "The API must return HTTP 400 for malformed request bodies."
+    },
+    {
+      "action": "Ensure The retention policy  automatically purge expired personal data.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The retention policy must automatically purge expired personal data.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "58c70c301c5a"
+      },
+      "id": "477dbb3ad772",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The retention policy must automatically purge expired personal data.",
+      "value": "The retention policy must automatically purge expired personal data."
+    },
+    {
+      "action": "Ensure All checklist items  reference a requirement identifier.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All checklist items must reference a requirement identifier.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "2624b5e84ea3"
+      },
+      "id": "b1c042c5e036",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All checklist items must reference a requirement identifier.",
+      "value": "All checklist items must reference a requirement identifier."
+    },
+    {
+      "action": "Ensure Security headers (CSP, HSTS, X-Frame-Options)  be set on all HTTP responses.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "3a16fa9a65bd"
+      },
+      "id": "b3401f962c00",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.",
+      "value": "Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses."
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,114 @@
+{
+  "codegen_targets": [
+    {
+      "language": "rust",
+      "name": "default"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 2
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "python scripts/verify_determinism.py",
+        "id": "step.verify"
+      },
+      {
+        "command": "python -m build",
+        "id": "step.build"
+      },
+      {
+        "command": "mkdocs build",
+        "id": "step.docs"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.build_instr",
+      "steps": [
+        "python -m build"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.scan_instr",
+      "steps": [
+        "trivy fs ."
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.lint_instr",
+      "steps": [
+        "ruff check src/"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.no_plaintext_secrets",
+      "rule": "config[*].secret_plaintext == false"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s001187_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.2"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pipeline": {
+    "initial": "accepted",
+    "states": [
+      "accepted",
+      "validated",
+      "ready"
+    ],
+    "terminal": "ready"
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "The system should emit metrics for all observable operations.",
+      "id": "section_1",
+      "name": "compliance",
+      "tasks": [
+        "compliance"
+      ]
+    },
+    {
+      "description": "All code changes must be covered by automated tests.",
+      "id": "section_2",
+      "name": "performance",
+      "tasks": [
+        "performance"
+      ]
+    },
+    {
+      "description": "Personal data must be handled in accordance with the privacy policy.",
+      "id": "section_3",
+      "name": "reliability",
+      "tasks": [
+        "reliability"
+      ]
+    },
+    {
+      "description": "Users may configure settings via the admin panel.",
+      "id": "section_4",
+      "name": "testing",
+      "tasks": [
+        "testing"
+      ]
+    }
+  ]
+}

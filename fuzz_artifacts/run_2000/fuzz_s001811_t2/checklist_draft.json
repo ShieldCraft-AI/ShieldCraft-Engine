@@ -1,0 +1,334 @@
+{
+  "items": [
+    {
+      "action": "Ensure Retention schedules  be defined and enforced for all data classes.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Retention schedules must be defined and enforced for all data classes.",
+        "source": {
+          "line": 4710,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "1d6b496be0c3"
+      },
+      "id": "1fde974d1b2e",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Retention schedules must be defined and enforced for all data classes.",
+      "value": "Retention schedules must be defined and enforced for all data classes."
+    },
+    {
+      "action": "Ensure The API  follow the versioning contract.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The API must follow the versioning contract.",
+        "source": {
+          "line": 8067,
+          "ptr": "/sections/2/description"
+        },
+        "source_excerpt_hash": "dd50d8ab8fce"
+      },
+      "id": "7b5ccd1516a1",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/2/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/2/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The API must follow the versioning contract.",
+      "value": "The API must follow the versioning contract."
+    },
+    {
+      "action": "Ensure Governance rules  be enforced on every build.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Governance rules must be enforced on every build.",
+        "source": {
+          "line": 4474,
+          "ptr": "/sections/3/description"
+        },
+        "source_excerpt_hash": "93806dad75fb"
+      },
+      "id": "85db3d638db1",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/3/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/3/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Governance rules must be enforced on every build.",
+      "value": "Governance rules must be enforced on every build."
+    },
+    {
+      "action": "Verify that invariant 'inv.coverage_complete' holds: checklist.coverage_pct == 1.0",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.coverage_complete' holds: checklist.coverage_pct == 1.0",
+        "source": {
+          "line": 8462,
+          "ptr": "/invariants/0"
+        }
+      },
+      "id": "f78e2c815e20",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.coverage_complete' holds: checklist.coverage_pct == 1.0",
+      "value": "Verify that invariant 'inv.coverage_complete' holds: checklist.coverage_pct == 1.0"
+    },
+    {
+      "action": "Verify that invariant 'inv.no_pii' holds: output[*].pii == false",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.no_pii' holds: output[*].pii == false",
+        "source": {
+          "line": 8348,
+          "ptr": "/invariants/1"
+        }
+      },
+      "id": "f6ee22c28b8a",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.no_pii' holds: output[*].pii == false",
+      "value": "Verify that invariant 'inv.no_pii' holds: output[*].pii == false"
+    },
+    {
+      "action": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.determinism' holds: output.hash == replay.hash",
+        "source": {
+          "line": 7992,
+          "ptr": "/invariants/2"
+        }
+      },
+      "id": "010323329140",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.determinism' holds: output.hash == replay.hash",
+      "value": "Verify that invariant 'inv.determinism' holds: output.hash == replay.hash"
+    },
+    {
+      "action": "Confirm section 'section_2': Users may configure settings via the admin panel.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "low",
+      "confidence_meta": {
+        "justification": "heuristic_prose_keyword_match",
+        "source": "heuristic:prose"
+      },
+      "evidence": {
+        "quote": "Confirm section 'section_2': Users may configure settings via the admin panel.",
+        "source": {
+          "line": 2737,
+          "ptr": "/sections/1"
+        },
+        "source_excerpt_hash": "11a0b1db8435"
+      },
+      "id": "703665d322dc",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm section 'section_2': Users may configure settings via the admin panel.",
+      "value": "Confirm section 'section_2': Users may configure settings via the admin panel."
+    },
+    {
+      "action": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory).",
+        "source": {
+          "line": 3468,
+          "ptr": "/agents/0"
+        }
+      },
+      "id": "16590ce663c1",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory).",
+      "value": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory)."
+    },
+    {
+      "action": "Complete instruction 'step.docs_instr': mkdocs build",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.docs_instr': mkdocs build",
+        "source": {
+          "line": 8753,
+          "ptr": "/instructions/0"
+        }
+      },
+      "id": "9601e6479ee1",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.docs_instr': mkdocs build",
+      "value": "Complete instruction 'step.docs_instr': mkdocs build"
+    }
+  ],
+  "status": "draft"
+}

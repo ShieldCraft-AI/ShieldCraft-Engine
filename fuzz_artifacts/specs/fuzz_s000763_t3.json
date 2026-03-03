@@ -1,0 +1,122 @@
+{
+  "agents": [
+    {
+      "id": "agent.observer",
+      "mandatory": false,
+      "role": "observability_agent"
+    },
+    {
+      "id": "agent.auditor",
+      "mandatory": true,
+      "role": "compliance_auditor"
+    },
+    {
+      "id": "agent.security",
+      "mandatory": true,
+      "role": "security_scanner"
+    }
+  ],
+  "codegen_targets": [
+    {
+      "language": "go",
+      "name": "default"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 3
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "trivy fs .",
+        "id": "step.scan"
+      },
+      {
+        "command": "python scripts/cut_release.py",
+        "id": "step.release"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.docs_instr",
+      "steps": [
+        "mkdocs build"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.typecheck_instr",
+      "steps": [
+        "mypy src/"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [],
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s000763_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.7"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "Deployments must be automated and repeatable.",
+      "id": "section_1",
+      "name": "deployment",
+      "tasks": [
+        "deployment"
+      ]
+    },
+    {
+      "description": "The system must support horizontal scaling without data loss.",
+      "id": "section_2",
+      "name": "data validation",
+      "tasks": [
+        "data validation"
+      ]
+    },
+    {
+      "description": "All data must be validated before processing.",
+      "id": "section_3",
+      "name": "incident response",
+      "tasks": [
+        "incident response"
+      ]
+    },
+    {
+      "description": "The pipeline must complete reliably under normal and degraded conditions.",
+      "id": "section_4",
+      "name": "compliance",
+      "tasks": [
+        "compliance"
+      ]
+    },
+    {
+      "description": "The system should emit metrics for all observable operations.",
+      "id": "section_5",
+      "name": "performance",
+      "tasks": [
+        "performance"
+      ]
+    },
+    {
+      "description": "Incident response procedures must be documented and rehearsed.",
+      "id": "section_6",
+      "name": "error handling",
+      "tasks": [
+        "error handling"
+      ]
+    }
+  ]
+}

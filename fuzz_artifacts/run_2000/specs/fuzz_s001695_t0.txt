@@ -1,0 +1,7 @@
+The system must enforce HTTPS for all external communication.
+Background jobs must not consume more than 20% of available CPU.
+Session identifiers must be regenerated after privilege escalation.
+The system must revoke all sessions on password change.
+Failed authentication attempts must be rate-limited to prevent brute-force attacks.
+Spec changes must be accompanied by a version bump.
+Errors in background jobs must not silently fail; they must be recorded and alerted.

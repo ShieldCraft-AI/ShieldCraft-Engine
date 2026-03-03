@@ -1,0 +1,6 @@
+The system must apply the principle of least privilege to all service accounts.
+Error messages must not expose internal stack traces to end users.
+Anonymised data must be irreversibly de-identified.
+OAuth 2.0 scopes must be validated on every resource access.
+The system must reject payloads exceeding the configured size limit.
+The system must not transfer personal data outside the approved regions.

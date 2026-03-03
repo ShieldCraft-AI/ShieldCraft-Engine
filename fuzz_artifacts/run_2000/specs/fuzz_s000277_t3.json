@@ -1,0 +1,133 @@
+{
+  "agents": [
+    {
+      "id": "agent.validator",
+      "mandatory": true,
+      "role": "spec_validator"
+    },
+    {
+      "id": "agent.observer",
+      "mandatory": false,
+      "role": "observability_agent"
+    }
+  ],
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": false,
+        "id": "gap_report.json",
+        "provenance": "engine"
+      },
+      {
+        "canonical_hash": true,
+        "id": "compliance_report.json",
+        "provenance": "governance"
+      }
+    ]
+  },
+  "codegen_targets": [
+    {
+      "language": "typescript",
+      "name": "default"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 3
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "python scripts/cut_release.py",
+        "id": "step.release"
+      },
+      {
+        "command": "mkdocs build",
+        "id": "step.docs"
+      },
+      {
+        "command": "trivy fs .",
+        "id": "step.scan"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.test_instr",
+      "steps": [
+        "pytest tests/"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.encryption_at_rest",
+      "rule": "storage[*].encrypted == true"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:09:48Z",
+    "product_id": "fuzz_s000277_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.7"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "The system should emit metrics for all observable operations.",
+      "id": "section_1",
+      "name": "data retention",
+      "tasks": [
+        "data retention"
+      ]
+    },
+    {
+      "description": "All external communication must use encrypted channels.",
+      "id": "section_2",
+      "name": "testing",
+      "tasks": [
+        "testing"
+      ]
+    },
+    {
+      "description": "All data must be validated before processing.",
+      "id": "section_3",
+      "name": "reliability",
+      "tasks": [
+        "reliability"
+      ]
+    },
+    {
+      "description": "Users may configure settings via the admin panel.",
+      "id": "section_4",
+      "name": "deployment",
+      "tasks": [
+        "deployment"
+      ]
+    },
+    {
+      "description": "Errors must be handled gracefully and reported to the caller.",
+      "id": "section_5",
+      "name": "governance",
+      "tasks": [
+        "governance"
+      ]
+    },
+    {
+      "description": "The system must support horizontal scaling without data loss.",
+      "id": "section_6",
+      "name": "session management",
+      "tasks": [
+        "session management"
+      ]
+    }
+  ]
+}

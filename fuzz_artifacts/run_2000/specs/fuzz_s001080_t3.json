@@ -1,0 +1,135 @@
+{
+  "agents": [
+    {
+      "id": "agent.governance",
+      "mandatory": true,
+      "role": "governance_enforcer"
+    },
+    {
+      "id": "agent.validator",
+      "mandatory": true,
+      "role": "spec_validator"
+    },
+    {
+      "id": "agent.deployer",
+      "mandatory": false,
+      "role": "deployment_manager"
+    }
+  ],
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": true,
+        "id": "sbom.json",
+        "provenance": "security"
+      }
+    ]
+  },
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 2
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "pytest tests/",
+        "id": "step.test"
+      },
+      {
+        "command": "trivy fs .",
+        "id": "step.scan"
+      },
+      {
+        "command": "ruff check src/",
+        "id": "step.lint"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.docs_instr",
+      "steps": [
+        "mkdocs build"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.build_instr",
+      "steps": [
+        "python -m build"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.no_pii",
+      "rule": "output[*].pii == false"
+    },
+    {
+      "id": "inv.auth_required",
+      "rule": "every_request.authenticated == true"
+    },
+    {
+      "id": "inv.determinism",
+      "rule": "output.hash == replay.hash"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:09:48Z",
+    "product_id": "fuzz_s001080_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.9"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pipeline": {
+    "initial": "accepted",
+    "states": [
+      "accepted",
+      "validated",
+      "ready"
+    ],
+    "terminal": "ready"
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "Errors must be handled gracefully and reported to the caller.",
+      "id": "section_1",
+      "name": "security",
+      "tasks": [
+        "security"
+      ]
+    },
+    {
+      "description": "The system should emit metrics for all observable operations.",
+      "id": "section_2",
+      "name": "performance",
+      "tasks": [
+        "performance"
+      ]
+    },
+    {
+      "description": "Service performance must be monitored continuously.",
+      "id": "section_3",
+      "name": "data retention",
+      "tasks": [
+        "data retention"
+      ]
+    },
+    {
+      "description": "All external communication must use encrypted channels.",
+      "id": "section_4",
+      "name": "session management",
+      "tasks": [
+        "session management"
+      ]
+    }
+  ]
+}

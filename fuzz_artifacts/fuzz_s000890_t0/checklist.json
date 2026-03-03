@@ -1,0 +1,251 @@
+{
+  "items": [
+    {
+      "action": "Ensure All checklist items  reference a requirement identifier. Audit logs  be retained for a minimum of 90 days. Dashboards  display real-time error rate, latency, and throughput. Input validation  be performed server-side for all user-supplied values. Audit events  be forwarded to the SIEM platform within 60 seconds.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All checklist items must reference a requirement identifier. Audit logs must be retained for a minimum of 90 days. Dashboards must display real-time error rate, latency, and throughput. Input validati",
+        "source": {
+          "line": 2255,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "322afa7095ad"
+      },
+      "id": "624cfb52662d",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All checklist items must reference a requirement identifier. Audit logs must be retained for a minimum of 90 days. Dashboards must display real-time error rate, latency, and throughput. Input validation must be performed server-side for all user-supplied values. Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "value": "All checklist items must reference a requirement identifier. Audit logs must be retained for a minimum of 90 days. Dashboards must display real-time error rate, latency, and throughput. Input validation must be performed server-side for all user-supplied values. Audit events must be forwarded to the SIEM platform within 60 seconds."
+    },
+    {
+      "action": "Ensure All checklist items  reference a requirement identifier.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All checklist items must reference a requirement identifier.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "2624b5e84ea3"
+      },
+      "id": "c2063ff2f92c",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All checklist items must reference a requirement identifier.",
+      "value": "All checklist items must reference a requirement identifier."
+    },
+    {
+      "action": "Audit logs must be retained for a minimum of 90 days.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Audit logs must be retained for a minimum of 90 days.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "34e74f13450a"
+      },
+      "id": "c0fb5fd00c8c",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Audit logs must be retained for a minimum of 90 days.",
+      "value": "Audit logs must be retained for a minimum of 90 days."
+    },
+    {
+      "action": "Ensure Dashboards  display real-time error rate, latency, and throughput.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Dashboards must display real-time error rate, latency, and throughput.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "c0eed3aa4b5d"
+      },
+      "id": "b1e7d87a9012",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Dashboards must display real-time error rate, latency, and throughput.",
+      "value": "Dashboards must display real-time error rate, latency, and throughput."
+    },
+    {
+      "action": "Ensure Input validation  be performed server-side for all user-supplied values.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Input validation must be performed server-side for all user-supplied values.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "4162c4da2dce"
+      },
+      "id": "21db087645d3",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Input validation must be performed server-side for all user-supplied values.",
+      "value": "Input validation must be performed server-side for all user-supplied values."
+    },
+    {
+      "action": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "bfb40b7e3223"
+      },
+      "id": "528efbc46c9f",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "value": "Audit events must be forwarded to the SIEM platform within 60 seconds."
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,103 @@
+{
+  "agents": [
+    {
+      "id": "agent.validator",
+      "mandatory": true,
+      "role": "spec_validator"
+    },
+    {
+      "id": "agent.security",
+      "mandatory": true,
+      "role": "security_scanner"
+    },
+    {
+      "id": "agent.reviewer",
+      "mandatory": true,
+      "role": "code_reviewer"
+    }
+  ],
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": false,
+        "id": "audit_log.json",
+        "provenance": "engine"
+      },
+      {
+        "canonical_hash": true,
+        "id": "manifest.json",
+        "provenance": "engine"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.test_instr",
+      "steps": [
+        "pytest tests/"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.release_instr",
+      "steps": [
+        "python scripts/cut_release.py"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.typecheck_instr",
+      "steps": [
+        "mypy src/"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.coverage_complete",
+      "rule": "checklist.coverage_pct == 1.0"
+    },
+    {
+      "id": "inv.no_empty_sections",
+      "rule": "sections[*].tasks > 0"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s000187_t2",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.5"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "sections": [
+    {
+      "description": "Governance rules must be enforced on every build.",
+      "id": "section_1",
+      "name": "privacy",
+      "tasks": [
+        "privacy"
+      ]
+    },
+    {
+      "description": "Retention schedules must be defined and enforced for all data classes.",
+      "id": "section_2",
+      "name": "testing",
+      "tasks": [
+        "testing"
+      ]
+    },
+    {
+      "description": "All code changes must be covered by automated tests.",
+      "id": "section_3",
+      "name": "configuration",
+      "tasks": [
+        "configuration"
+      ]
+    }
+  ]
+}

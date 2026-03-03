@@ -1,0 +1,5 @@
+Slow query logs must be enabled and reviewed weekly.
+Governance contracts must be honoured at all times.
+All database writes must be wrapped in a transaction with rollback on failure.
+All dependencies must be scanned for known vulnerabilities before each release.
+All data written to disk must be encrypted at rest using AES-256.

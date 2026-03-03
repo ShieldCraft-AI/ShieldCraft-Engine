@@ -1,0 +1,333 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"User consent must be recorded before collecting any personal data. Database connections must be pooled and must not exceed the configured maximum. The API must enforce rate limits and return HTTP 429 when exceeded. Metrics must be exported to the configured observability backend every 30 seconds. Recovery procedures must be documented and tested for each critical error scenario. All API calls must be logged with timestamp, caller identity, and response code. Session identifiers must be regenerated after privilege escalation.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "User consent must be recorded before collecting any personal data. Database connections must be pooled and must not exceed the configured maximum. The API must enforce rate limits and return HTTP 429 ",
+        "source": {
+          "line": 2255,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "12ce652a9bf2"
+      },
+      "id": "15b3761ce035",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "User consent must be recorded before collecting any personal data. Database connections must be pooled and must not exceed the configured maximum. The API must enforce rate limits and return HTTP 429 when exceeded. Metrics must be exported to the configured observability backend every 30 seconds. Recovery procedures must be documented and tested for each critical error scenario. All API calls must be logged with timestamp, caller identity, and response code. Session identifiers must be regenerated after privilege escalation.",
+      "value": "User consent must be recorded before collecting any personal data. Database connections must be pooled and must not exceed the configured maximum. The API must enforce rate limits and return HTTP 429 when exceeded. Metrics must be exported to the configured observability backend every 30 seconds. Recovery procedures must be documented and tested for each critical error scenario. All API calls must be logged with timestamp, caller identity, and response code. Session identifiers must be regenerated after privilege escalation."
+    },
+    {
+      "action": "Ensure User consent  be recorded before collecting any personal data.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "User consent must be recorded before collecting any personal data.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "c3d1726115e0"
+      },
+      "id": "96f7a70d8c9f",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "User consent must be recorded before collecting any personal data.",
+      "value": "User consent must be recorded before collecting any personal data."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Database connections must be pooled and must not exceed the configured maximum.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Database connections must be pooled and must not exceed the configured maximum.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "9396800e443f"
+      },
+      "id": "093b762432e1",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Database connections must be pooled and must not exceed the configured maximum.",
+      "value": "Database connections must be pooled and must not exceed the configured maximum."
+    },
+    {
+      "action": "Ensure The API  enforce rate limits and return HTTP 429 when exceeded.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The API must enforce rate limits and return HTTP 429 when exceeded.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "3a975733c4fe"
+      },
+      "id": "bf8d9727a02a",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The API must enforce rate limits and return HTTP 429 when exceeded.",
+      "value": "The API must enforce rate limits and return HTTP 429 when exceeded."
+    },
+    {
+      "action": "Ensure Metrics  be exported to the configured observability backend every 30 seconds.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Metrics must be exported to the configured observability backend every 30 seconds.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "cfec7c0b6e9f"
+      },
+      "id": "a3fe64650c17",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Metrics must be exported to the configured observability backend every 30 seconds.",
+      "value": "Metrics must be exported to the configured observability backend every 30 seconds."
+    },
+    {
+      "action": "Ensure Recovery procedures  be documented and tested for each critical error scenario.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Recovery procedures must be documented and tested for each critical error scenario.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "bfb04e3a5e6c"
+      },
+      "id": "cf0072e9ff92",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Recovery procedures must be documented and tested for each critical error scenario.",
+      "value": "Recovery procedures must be documented and tested for each critical error scenario."
+    },
+    {
+      "action": "Ensure All API calls  be logged with timestamp, caller identity, and response code.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All API calls must be logged with timestamp, caller identity, and response code.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "6d2b8822dc74"
+      },
+      "id": "94bf62140eb5",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All API calls must be logged with timestamp, caller identity, and response code.",
+      "value": "All API calls must be logged with timestamp, caller identity, and response code."
+    },
+    {
+      "action": "Ensure Session identifiers  be regenerated after privilege escalation.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Session identifiers must be regenerated after privilege escalation.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "a8f36f55ba7c"
+      },
+      "id": "770106d4accc",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Session identifiers must be regenerated after privilege escalation.",
+      "value": "Session identifiers must be regenerated after privilege escalation."
+    }
+  ],
+  "status": "draft"
+}

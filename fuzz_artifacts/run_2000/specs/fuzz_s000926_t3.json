@@ -1,0 +1,118 @@
+{
+  "agents": [
+    {
+      "id": "agent.governance",
+      "mandatory": true,
+      "role": "governance_enforcer"
+    },
+    {
+      "id": "agent.security",
+      "mandatory": true,
+      "role": "security_scanner"
+    }
+  ],
+  "codegen_targets": [
+    {
+      "language": "rust",
+      "name": "default"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 3
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "python scripts/cut_release.py",
+        "id": "step.release"
+      },
+      {
+        "command": "python -m build",
+        "id": "step.build"
+      },
+      {
+        "command": "python scripts/verify_determinism.py",
+        "id": "step.verify"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.build_instr",
+      "steps": [
+        "python -m build"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.release_instr",
+      "steps": [
+        "python scripts/cut_release.py"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.no_plaintext_secrets",
+      "rule": "config[*].secret_plaintext == false"
+    },
+    {
+      "id": "inv.schema_valid",
+      "rule": "spec.schema_version >= 1"
+    },
+    {
+      "id": "inv.determinism",
+      "rule": "output.hash == replay.hash"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:09:48Z",
+    "product_id": "fuzz_s000926_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.9"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "Governance rules must be enforced on every build.",
+      "id": "section_1",
+      "name": "deployment",
+      "tasks": [
+        "deployment"
+      ]
+    },
+    {
+      "description": "The system should emit metrics for all observable operations.",
+      "id": "section_2",
+      "name": "authentication",
+      "tasks": [
+        "authentication"
+      ]
+    },
+    {
+      "description": "All data must be validated before processing.",
+      "id": "section_3",
+      "name": "dependency management",
+      "tasks": [
+        "dependency management"
+      ]
+    },
+    {
+      "description": "Personal data must be handled in accordance with the privacy policy.",
+      "id": "section_4",
+      "name": "security",
+      "tasks": [
+        "security"
+      ]
+    }
+  ]
+}

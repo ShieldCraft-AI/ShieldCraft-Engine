@@ -1,0 +1,93 @@
+{
+  "agents": [
+    {
+      "id": "agent.reviewer",
+      "mandatory": true,
+      "role": "code_reviewer"
+    },
+    {
+      "id": "agent.validator",
+      "mandatory": true,
+      "role": "spec_validator"
+    }
+  ],
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": false,
+        "id": "gap_report.json",
+        "provenance": "engine"
+      },
+      {
+        "canonical_hash": true,
+        "id": "compliance_report.json",
+        "provenance": "governance"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.test_instr",
+      "steps": [
+        "pytest tests/"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.test_pass",
+      "rule": "tests.exit_code == 0"
+    },
+    {
+      "id": "inv.no_empty_sections",
+      "rule": "sections[*].tasks > 0"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:09:48Z",
+    "product_id": "fuzz_s001289_t2",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.2"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pipeline": {
+    "initial": "accepted",
+    "states": [
+      "accepted",
+      "validated",
+      "ready"
+    ],
+    "terminal": "ready"
+  },
+  "sections": [
+    {
+      "description": "Deployments must be automated and repeatable.",
+      "id": "section_1",
+      "name": "data validation",
+      "tasks": [
+        "data validation"
+      ]
+    },
+    {
+      "description": "Users must authenticate before accessing any protected resource.",
+      "id": "section_2",
+      "name": "testing",
+      "tasks": [
+        "testing"
+      ]
+    },
+    {
+      "description": "Dependencies must be kept up to date and free of known vulnerabilities.",
+      "id": "section_3",
+      "name": "performance",
+      "tasks": [
+        "performance"
+      ]
+    }
+  ]
+}

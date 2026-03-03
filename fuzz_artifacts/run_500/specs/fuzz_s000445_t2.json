@@ -1,0 +1,50 @@
+{
+  "instructions": [
+    {
+      "id": "step.lint_instr",
+      "steps": [
+        "ruff check src/"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.test_pass",
+      "rule": "tests.exit_code == 0"
+    },
+    {
+      "id": "inv.no_plaintext_secrets",
+      "rule": "config[*].secret_plaintext == false"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:06:45Z",
+    "product_id": "fuzz_s000445_t2",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.9"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "sections": [
+    {
+      "description": "All code changes must be covered by automated tests.",
+      "id": "section_1",
+      "name": "reliability",
+      "tasks": [
+        "reliability"
+      ]
+    },
+    {
+      "description": "Configuration values must never be hardcoded in source code.",
+      "id": "section_2",
+      "name": "data validation",
+      "tasks": [
+        "data validation"
+      ]
+    }
+  ]
+}

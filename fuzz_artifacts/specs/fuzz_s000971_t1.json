@@ -1,0 +1,98 @@
+{
+  "agents": [
+    {
+      "id": "agent.observer",
+      "mandatory": false,
+      "role": "observability_agent"
+    }
+  ],
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": true,
+        "id": "coverage_report.json",
+        "provenance": "engine"
+      },
+      {
+        "canonical_hash": true,
+        "id": "compliance_report.json",
+        "provenance": "governance"
+      },
+      {
+        "canonical_hash": false,
+        "id": "audit_log.json",
+        "provenance": "engine"
+      }
+    ]
+  },
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s000971_t1",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.0"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pipeline": {
+    "initial": "accepted",
+    "states": [
+      "accepted",
+      "validated",
+      "ready"
+    ],
+    "terminal": "ready"
+  },
+  "sections": [
+    {
+      "description": "The system must log all security-relevant events.",
+      "id": "section_1",
+      "name": "governance",
+      "tasks": [
+        "governance"
+      ]
+    },
+    {
+      "description": "Service performance must be monitored continuously.",
+      "id": "section_2",
+      "name": "data retention",
+      "tasks": [
+        "data retention"
+      ]
+    },
+    {
+      "description": "Configuration values must never be hardcoded in source code.",
+      "id": "section_3",
+      "name": "performance",
+      "tasks": [
+        "performance"
+      ]
+    },
+    {
+      "description": "All data must be validated before processing.",
+      "id": "section_4",
+      "name": "authentication",
+      "tasks": [
+        "authentication"
+      ]
+    },
+    {
+      "description": "Deployments must be automated and repeatable.",
+      "id": "section_5",
+      "name": "data validation",
+      "tasks": [
+        "data validation"
+      ]
+    },
+    {
+      "description": "Users may configure settings via the admin panel.",
+      "id": "section_6",
+      "name": "logging",
+      "tasks": [
+        "logging"
+      ]
+    }
+  ]
+}

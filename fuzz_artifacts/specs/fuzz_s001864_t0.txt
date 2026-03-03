@@ -1,0 +1,5 @@
+The system must provide a correlation ID that links logs, traces, and metrics for a single request.
+All service-to-service calls must carry a signed JWT credential.
+Spec changes must be accompanied by a version bump.
+Memory usage must not exceed the configured limit under peak throughput.
+Audit events must be forwarded to the SIEM platform within 60 seconds.

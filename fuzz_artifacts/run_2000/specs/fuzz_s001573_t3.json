@@ -1,0 +1,140 @@
+{
+  "agents": [
+    {
+      "id": "agent.auditor",
+      "mandatory": true,
+      "role": "compliance_auditor"
+    },
+    {
+      "id": "agent.deployer",
+      "mandatory": false,
+      "role": "deployment_manager"
+    },
+    {
+      "id": "agent.reviewer",
+      "mandatory": true,
+      "role": "code_reviewer"
+    }
+  ],
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": true,
+        "id": "coverage_report.json",
+        "provenance": "engine"
+      },
+      {
+        "canonical_hash": true,
+        "id": "manifest.json",
+        "provenance": "engine"
+      }
+    ]
+  },
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 2
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "trivy fs .",
+        "id": "step.scan"
+      },
+      {
+        "command": "python -m build",
+        "id": "step.build"
+      },
+      {
+        "command": "python scripts/cut_release.py",
+        "id": "step.release"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.scan_instr",
+      "steps": [
+        "trivy fs ."
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.build_instr",
+      "steps": [
+        "python -m build"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.retention_enforced",
+      "rule": "data[*].age <= retention.max_days"
+    },
+    {
+      "id": "inv.no_plaintext_secrets",
+      "rule": "config[*].secret_plaintext == false"
+    },
+    {
+      "id": "inv.determinism",
+      "rule": "output.hash == replay.hash"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:09:48Z",
+    "product_id": "fuzz_s001573_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.7"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pipeline": {
+    "initial": "accepted",
+    "states": [
+      "accepted",
+      "validated",
+      "ready"
+    ],
+    "terminal": "ready"
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "All code changes must be covered by automated tests.",
+      "id": "section_1",
+      "name": "logging",
+      "tasks": [
+        "logging"
+      ]
+    },
+    {
+      "description": "The system must support horizontal scaling without data loss.",
+      "id": "section_2",
+      "name": "observability",
+      "tasks": [
+        "observability"
+      ]
+    },
+    {
+      "description": "Configuration values must never be hardcoded in source code.",
+      "id": "section_3",
+      "name": "compliance",
+      "tasks": [
+        "compliance"
+      ]
+    },
+    {
+      "description": "Dependencies must be kept up to date and free of known vulnerabilities.",
+      "id": "section_4",
+      "name": "governance",
+      "tasks": [
+        "governance"
+      ]
+    }
+  ]
+}

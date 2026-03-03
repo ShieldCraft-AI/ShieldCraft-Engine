@@ -1,0 +1,374 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Secrets must never be committed to version control. All data written to disk must be encrypted at rest using AES-256. Transient errors must be retried automatically; permanent errors must be surfaced immediately. The system must emit an alert when error rate exceeds 1% over a 5-minute window. Cookies must be classified and disclosed in the privacy notice. Failed authentication attempts must be rate-limited to prevent brute-force attacks. Input validation must be performed server-side for all user-supplied values. The system must generate a compliance report on every build.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Secrets must never be committed to version control. All data written to disk must be encrypted at rest using AES-256. Transient errors must be retried automatically; permanent errors must be surfaced ",
+        "source": {
+          "line": 4558,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "a9541daf7715"
+      },
+      "id": "2d8fd874874d",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Secrets must never be committed to version control. All data written to disk must be encrypted at rest using AES-256. Transient errors must be retried automatically; permanent errors must be surfaced immediately. The system must emit an alert when error rate exceeds 1% over a 5-minute window. Cookies must be classified and disclosed in the privacy notice. Failed authentication attempts must be rate-limited to prevent brute-force attacks. Input validation must be performed server-side for all user-supplied values. The system must generate a compliance report on every build.",
+      "value": "Secrets must never be committed to version control. All data written to disk must be encrypted at rest using AES-256. Transient errors must be retried automatically; permanent errors must be surfaced immediately. The system must emit an alert when error rate exceeds 1% over a 5-minute window. Cookies must be classified and disclosed in the privacy notice. Failed authentication attempts must be rate-limited to prevent brute-force attacks. Input validation must be performed server-side for all user-supplied values. The system must generate a compliance report on every build."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Secrets must never be committed to version control.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Secrets must never be committed to version control.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "b76371520c67"
+      },
+      "id": "036c08047a66",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Secrets must never be committed to version control.",
+      "value": "Secrets must never be committed to version control."
+    },
+    {
+      "action": "Ensure All data written to disk  be encrypted at rest using AES-256.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All data written to disk must be encrypted at rest using AES-256.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "7364fc22264d"
+      },
+      "id": "13aaca62aa1b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All data written to disk must be encrypted at rest using AES-256.",
+      "value": "All data written to disk must be encrypted at rest using AES-256."
+    },
+    {
+      "action": "Ensure Transient errors  be retried automatically; permanent errors  be surfaced immediately.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Transient errors must be retried automatically; permanent errors must be surfaced immediately.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "649e14acfc32"
+      },
+      "id": "fe5023bec32b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Transient errors must be retried automatically; permanent errors must be surfaced immediately.",
+      "value": "Transient errors must be retried automatically; permanent errors must be surfaced immediately."
+    },
+    {
+      "action": "Ensure The system  emit an alert when error rate exceeds 1% over a 5-minute window.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must emit an alert when error rate exceeds 1% over a 5-minute window.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "8503ef5c97a2"
+      },
+      "id": "ca3afa5af5c1",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must emit an alert when error rate exceeds 1% over a 5-minute window.",
+      "value": "The system must emit an alert when error rate exceeds 1% over a 5-minute window."
+    },
+    {
+      "action": "Ensure Cookies  be classified and disclosed in the privacy notice.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Cookies must be classified and disclosed in the privacy notice.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "499e575e4e2b"
+      },
+      "id": "9758d41573e1",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Cookies must be classified and disclosed in the privacy notice.",
+      "value": "Cookies must be classified and disclosed in the privacy notice."
+    },
+    {
+      "action": "Ensure Failed authentication attempts  be rate-limited to prevent brute-force attacks.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Failed authentication attempts must be rate-limited to prevent brute-force attacks.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "a72e588a4a38"
+      },
+      "id": "6594ccabea8a",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Failed authentication attempts must be rate-limited to prevent brute-force attacks.",
+      "value": "Failed authentication attempts must be rate-limited to prevent brute-force attacks."
+    },
+    {
+      "action": "Ensure Input validation  be performed server-side for all user-supplied values.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Input validation must be performed server-side for all user-supplied values.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "4162c4da2dce"
+      },
+      "id": "c61b0037ac4e",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Input validation must be performed server-side for all user-supplied values.",
+      "value": "Input validation must be performed server-side for all user-supplied values."
+    },
+    {
+      "action": "Ensure The system  generate a compliance report on every build.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must generate a compliance report on every build.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "5f4f0d685c09"
+      },
+      "id": "c71ac546005d",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must generate a compliance report on every build.",
+      "value": "The system must generate a compliance report on every build."
+    }
+  ],
+  "status": "draft"
+}

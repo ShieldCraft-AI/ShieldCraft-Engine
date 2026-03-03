@@ -1,0 +1,51 @@
+{
+  "agents": [
+    {
+      "id": "agent.validator",
+      "mandatory": true,
+      "role": "spec_validator"
+    },
+    {
+      "id": "agent.reviewer",
+      "mandatory": true,
+      "role": "code_reviewer"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:09:48Z",
+    "product_id": "fuzz_s000773_t1",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.9"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "sections": [
+    {
+      "description": "All data must be validated before processing.",
+      "id": "section_1",
+      "name": "data retention",
+      "tasks": [
+        "data retention"
+      ]
+    },
+    {
+      "description": "All code changes must be covered by automated tests.",
+      "id": "section_2",
+      "name": "authorization",
+      "tasks": [
+        "authorization"
+      ]
+    },
+    {
+      "description": "Errors must be handled gracefully and reported to the caller.",
+      "id": "section_3",
+      "name": "observability",
+      "tasks": [
+        "observability"
+      ]
+    }
+  ]
+}

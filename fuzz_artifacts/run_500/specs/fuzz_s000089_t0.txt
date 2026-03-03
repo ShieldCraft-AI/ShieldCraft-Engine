@@ -1,0 +1,7 @@
+The system should log all events.
+Every change to the spec must be reviewed and approved before deployment.
+All database writes must be wrapped in a transaction with rollback on failure.
+The system must produce a status report when any step exits with a non-zero code.
+OAuth 2.0 scopes must be validated on every resource access.
+Intermediate artifacts must be deleted after successful pipeline completion.
+The system must not transfer personal data outside the approved regions.

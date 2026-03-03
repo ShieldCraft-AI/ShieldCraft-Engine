@@ -1,0 +1,7 @@
+Input validation must be performed server-side for all user-supplied values.
+Privacy impact assessments must be completed before launching new data features.
+The system must never store plaintext passwords.
+All mandatory requirements must be covered by checklist items.
+All service-to-service calls must carry a signed JWT credential.
+All data written to disk must be encrypted at rest using AES-256.
+Memory usage must not exceed the configured limit under peak throughput.

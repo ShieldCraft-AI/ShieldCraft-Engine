@@ -1,0 +1,5 @@
+The engine shall refuse to execute without a valid spec.
+Background jobs must not consume more than 20% of available CPU.
+Pagination must be supported for all list endpoints.
+Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.
+The system must emit a counter metric for each distinct error type.

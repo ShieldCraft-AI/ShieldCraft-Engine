@@ -1,0 +1,100 @@
+{
+  "codegen_targets": [
+    {
+      "language": "python",
+      "name": "default"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 1
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "python scripts/verify_determinism.py",
+        "id": "step.verify"
+      },
+      {
+        "command": "python -m build",
+        "id": "step.build"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.typecheck_instr",
+      "steps": [
+        "mypy src/"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.encryption_at_rest",
+      "rule": "storage[*].encrypted == true"
+    },
+    {
+      "id": "inv.schema_valid",
+      "rule": "spec.schema_version >= 1"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s000994_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.6"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pipeline": {
+    "initial": "accepted",
+    "states": [
+      "accepted",
+      "validated",
+      "ready"
+    ],
+    "terminal": "ready"
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "All external communication must use encrypted channels.",
+      "id": "section_1",
+      "name": "deployment",
+      "tasks": [
+        "deployment"
+      ]
+    },
+    {
+      "description": "All data must be validated before processing.",
+      "id": "section_2",
+      "name": "data validation",
+      "tasks": [
+        "data validation"
+      ]
+    },
+    {
+      "description": "Retention schedules must be defined and enforced for all data classes.",
+      "id": "section_3",
+      "name": "session management",
+      "tasks": [
+        "session management"
+      ]
+    },
+    {
+      "description": "Users must authenticate before accessing any protected resource.",
+      "id": "section_4",
+      "name": "reliability",
+      "tasks": [
+        "reliability"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "requirements": [
+    {
+      "hash": "0dbd0a2e0ec2",
+      "id": "42ea0599cfe4",
+      "line": 1,
+      "norm": "metrics must be exported to the configured observability backend every 30 seconds",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Metrics must be exported to the configured observability backend every 30 seconds.",
+      "type": "MUST"
+    },
+    {
+      "hash": "793d5c2b883f",
+      "id": "4c56f26f794e",
+      "line": 2,
+      "norm": "the system should log all events",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system should log all events.",
+      "type": "SHOULD"
+    },
+    {
+      "hash": "811df3d8db7b",
+      "id": "f68e97dd597a",
+      "line": 5,
+      "norm": "audit events must be forwarded to the siem platform within 60 seconds",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "type": "MUST"
+    },
+    {
+      "hash": "b3895382ca79",
+      "id": "2b3cf58d2b6e",
+      "line": 4,
+      "norm": "the api must return http 400 for malformed request bodies",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The API must return HTTP 400 for malformed request bodies.",
+      "type": "MUST"
+    },
+    {
+      "hash": "b5eac71e3f41",
+      "id": "0346886f9122",
+      "line": 6,
+      "norm": "the system must validate content-type on all post and put requests",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must validate Content-Type on all POST and PUT requests.",
+      "type": "MUST"
+    },
+    {
+      "hash": "d143c7f7f6c3",
+      "id": "465a572f215f",
+      "line": 3,
+      "norm": "the system must distinguish between client errors (4xx) and server errors (5xx",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must distinguish between client errors (4xx) and server errors (5xx).",
+      "type": "MUST"
+    }
+  ]
+}

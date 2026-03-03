@@ -1,0 +1,84 @@
+{
+  "requirements": [
+    {
+      "hash": "2c598555efea",
+      "id": "a73124a3f18d",
+      "line": 6,
+      "norm": "log levels must be configurable at runtime without a service restart",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Log levels must be configurable at runtime without a service restart.",
+      "type": "MUST"
+    },
+    {
+      "hash": "4d802b11a4cf",
+      "id": "737defaf2548",
+      "line": 7,
+      "norm": "the system must reject payloads exceeding the configured size limit",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must reject payloads exceeding the configured size limit.",
+      "type": "MUST"
+    },
+    {
+      "hash": "892f2cfe26b3",
+      "id": "4fbd169ca74e",
+      "line": 8,
+      "norm": "penetration testing must be performed at least once per quarter",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Penetration testing must be performed at least once per quarter.",
+      "type": "MUST"
+    },
+    {
+      "hash": "c9b747f78f35",
+      "id": "921939464ead",
+      "line": 2,
+      "norm": "the system must scale horizontally to handle increased load without manual intervention",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must scale horizontally to handle increased load without manual intervention.",
+      "type": "MUST"
+    },
+    {
+      "hash": "d143c7f7f6c3",
+      "id": "465a572f215f",
+      "line": 1,
+      "norm": "the system must distinguish between client errors (4xx) and server errors (5xx",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must distinguish between client errors (4xx) and server errors (5xx).",
+      "type": "MUST"
+    },
+    {
+      "hash": "dbc6042e7874",
+      "id": "8d5bed1f9463",
+      "line": 3,
+      "norm": "all service-to-service calls must carry a signed jwt credential",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All service-to-service calls must carry a signed JWT credential.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f15c85ed3563",
+      "id": "5dd421924219",
+      "line": 4,
+      "norm": "build artifacts must be reproducible from the same inputs",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Build artifacts must be reproducible from the same inputs.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f6cae926ab0c",
+      "id": "891d78140cfc",
+      "line": 5,
+      "norm": "slow query logs must be enabled and reviewed weekly",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Slow query logs must be enabled and reviewed weekly.",
+      "type": "MUST"
+    }
+  ]
+}

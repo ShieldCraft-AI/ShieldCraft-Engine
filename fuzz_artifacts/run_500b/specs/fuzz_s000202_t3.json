@@ -1,0 +1,98 @@
+{
+  "agents": [
+    {
+      "id": "agent.tester",
+      "mandatory": true,
+      "role": "test_runner"
+    },
+    {
+      "id": "agent.reviewer",
+      "mandatory": true,
+      "role": "code_reviewer"
+    }
+  ],
+  "codegen_targets": [
+    {
+      "language": "typescript",
+      "name": "default"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 1
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "python -m build",
+        "id": "step.build"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.release_instr",
+      "steps": [
+        "python scripts/cut_release.py"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.docs_instr",
+      "steps": [
+        "mkdocs build"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.log_all_events",
+      "rule": "events[*].logged == true"
+    },
+    {
+      "id": "inv.determinism",
+      "rule": "output.hash == replay.hash"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:09:36Z",
+    "product_id": "fuzz_s000202_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.7"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "The system must log all security-relevant events.",
+      "id": "section_1",
+      "name": "dependency management",
+      "tasks": [
+        "dependency management"
+      ]
+    },
+    {
+      "description": "Incident response procedures must be documented and rehearsed.",
+      "id": "section_2",
+      "name": "configuration",
+      "tasks": [
+        "configuration"
+      ]
+    },
+    {
+      "description": "Service performance must be monitored continuously.",
+      "id": "section_3",
+      "name": "compliance",
+      "tasks": [
+        "compliance"
+      ]
+    }
+  ]
+}

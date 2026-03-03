@@ -1,0 +1,117 @@
+{
+  "instructions": [
+    {
+      "id": "step.scan_instr",
+      "steps": [
+        "trivy fs ."
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.test_instr",
+      "steps": [
+        "pytest tests/"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.release_instr",
+      "steps": [
+        "python scripts/cut_release.py"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.auth_required",
+      "rule": "every_request.authenticated == true"
+    },
+    {
+      "id": "inv.schema_valid",
+      "rule": "spec.schema_version >= 1"
+    },
+    {
+      "id": "inv.coverage_complete",
+      "rule": "checklist.coverage_pct == 1.0"
+    },
+    {
+      "id": "inv.log_all_events",
+      "rule": "events[*].logged == true"
+    },
+    {
+      "id": "inv.no_pii",
+      "rule": "output[*].pii == false"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:09:48Z",
+    "product_id": "fuzz_s001464_t2",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.2"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pipeline": {
+    "initial": "accepted",
+    "states": [
+      "accepted",
+      "validated",
+      "ready"
+    ],
+    "terminal": "ready"
+  },
+  "sections": [
+    {
+      "description": "Incident response procedures must be documented and rehearsed.",
+      "id": "section_1",
+      "name": "reliability",
+      "tasks": [
+        "reliability"
+      ]
+    },
+    {
+      "description": "The pipeline must complete reliably under normal and degraded conditions.",
+      "id": "section_2",
+      "name": "configuration",
+      "tasks": [
+        "configuration"
+      ]
+    },
+    {
+      "description": "The API must follow the versioning contract.",
+      "id": "section_3",
+      "name": "logging",
+      "tasks": [
+        "logging"
+      ]
+    },
+    {
+      "description": "Users may configure settings via the admin panel.",
+      "id": "section_4",
+      "name": "security",
+      "tasks": [
+        "security"
+      ]
+    },
+    {
+      "description": "Service performance must be monitored continuously.",
+      "id": "section_5",
+      "name": "testing",
+      "tasks": [
+        "testing"
+      ]
+    },
+    {
+      "description": "The system must log all security-relevant events.",
+      "id": "section_6",
+      "name": "deployment",
+      "tasks": [
+        "deployment"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "items": [
+    {
+      "action": "Build artifacts must be reproducible from the same inputs. The system must apply the principle of least privilege to all service accounts. The system must log the full error context including input values on validation failure. All service-to-service calls must carry a signed JWT credential. Errors must be reported with structured error codes.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Build artifacts must be reproducible from the same inputs. The system must apply the principle of least privilege to all service accounts. The system must log the full error context including input va",
+        "source": {
+          "line": 4558,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "c1f48344f2c9"
+      },
+      "id": "33ffc73b46a0",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Build artifacts must be reproducible from the same inputs. The system must apply the principle of least privilege to all service accounts. The system must log the full error context including input values on validation failure. All service-to-service calls must carry a signed JWT credential. Errors must be reported with structured error codes.",
+      "value": "Build artifacts must be reproducible from the same inputs. The system must apply the principle of least privilege to all service accounts. The system must log the full error context including input values on validation failure. All service-to-service calls must carry a signed JWT credential. Errors must be reported with structured error codes."
+    },
+    {
+      "action": "Build artifacts must be reproducible from the same inputs.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Build artifacts must be reproducible from the same inputs.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "bae26c6d7adc"
+      },
+      "id": "d91d58f6d0a6",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Build artifacts must be reproducible from the same inputs.",
+      "value": "Build artifacts must be reproducible from the same inputs."
+    },
+    {
+      "action": "Ensure The system  apply the principle of least privilege to all service accounts.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must apply the principle of least privilege to all service accounts.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "51c87944e42d"
+      },
+      "id": "d74502799b00",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must apply the principle of least privilege to all service accounts.",
+      "value": "The system must apply the principle of least privilege to all service accounts."
+    },
+    {
+      "action": "Ensure The system  log the full error context including input values on validation failure.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must log the full error context including input values on validation failure.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "3b71f20422ab"
+      },
+      "id": "dbb8335472e1",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must log the full error context including input values on validation failure.",
+      "value": "The system must log the full error context including input values on validation failure."
+    },
+    {
+      "action": "Ensure All service-to-service calls  carry a signed JWT credential.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All service-to-service calls must carry a signed JWT credential.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "8dafe10c979d"
+      },
+      "id": "9c46ab24c3a2",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All service-to-service calls must carry a signed JWT credential.",
+      "value": "All service-to-service calls must carry a signed JWT credential."
+    },
+    {
+      "action": "Ensure Errors  be reported with structured error codes.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Errors must be reported with structured error codes.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "8bbb1f16ec7f"
+      },
+      "id": "fd595f864bf9",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Errors must be reported with structured error codes.",
+      "value": "Errors must be reported with structured error codes."
+    }
+  ],
+  "status": "draft"
+}

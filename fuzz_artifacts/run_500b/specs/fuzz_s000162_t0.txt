@@ -1,0 +1,8 @@
+The system must validate Content-Type on all POST and PUT requests.
+The system must apply the principle of least privilege to all service accounts.
+All API calls must be logged with timestamp, caller identity, and response code.
+Data subjects must be able to request deletion of their data within 30 days.
+SQL queries must use parameterised statements to prevent injection attacks.
+Audit events must be forwarded to the SIEM platform within 60 seconds.
+Slow query logs must be enabled and reviewed weekly.
+The system must generate a compliance report on every build.

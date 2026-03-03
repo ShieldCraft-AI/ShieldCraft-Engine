@@ -1,0 +1,292 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The retention policy must automatically purge expired personal data. The system must not transfer personal data outside the approved regions. Audit logs must be retained for a minimum of 90 days. Background jobs must not consume more than 20% of available CPU. Privacy impact assessments must be completed before launching new data features. The system must enforce HTTPS for all external communication.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The retention policy must automatically purge expired personal data. The system must not transfer personal data outside the approved regions. Audit logs must be retained for a minimum of 90 days. Back",
+        "source": {
+          "line": 3156,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "34adfad5d616"
+      },
+      "id": "ae0f10e568c3",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The retention policy must automatically purge expired personal data. The system must not transfer personal data outside the approved regions. Audit logs must be retained for a minimum of 90 days. Background jobs must not consume more than 20% of available CPU. Privacy impact assessments must be completed before launching new data features. The system must enforce HTTPS for all external communication.",
+      "value": "The retention policy must automatically purge expired personal data. The system must not transfer personal data outside the approved regions. Audit logs must be retained for a minimum of 90 days. Background jobs must not consume more than 20% of available CPU. Privacy impact assessments must be completed before launching new data features. The system must enforce HTTPS for all external communication."
+    },
+    {
+      "action": "Ensure The retention policy  automatically purge expired personal data.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The retention policy must automatically purge expired personal data.",
+        "source": {
+          "line": 1527,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "58c70c301c5a"
+      },
+      "id": "4103217a715c",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The retention policy must automatically purge expired personal data.",
+      "value": "The retention policy must automatically purge expired personal data."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The system must not transfer personal data outside the approved regions.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must not transfer personal data outside the approved regions.",
+        "source": {
+          "line": 1527,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "32cd4dc8b194"
+      },
+      "id": "89f8abed7769",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must not transfer personal data outside the approved regions.",
+      "value": "The system must not transfer personal data outside the approved regions."
+    },
+    {
+      "action": "Audit logs must be retained for a minimum of 90 days.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Audit logs must be retained for a minimum of 90 days.",
+        "source": {
+          "line": 1527,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "34e74f13450a"
+      },
+      "id": "c6de2a1ee1b9",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Audit logs must be retained for a minimum of 90 days.",
+      "value": "Audit logs must be retained for a minimum of 90 days."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Background jobs must not consume more than 20% of available CPU.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Background jobs must not consume more than 20% of available CPU.",
+        "source": {
+          "line": 1527,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "7f45c0f7d455"
+      },
+      "id": "6b48bd34f26e",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Background jobs must not consume more than 20% of available CPU.",
+      "value": "Background jobs must not consume more than 20% of available CPU."
+    },
+    {
+      "action": "Ensure Privacy impact assessments  be completed before launching new data features.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Privacy impact assessments must be completed before launching new data features.",
+        "source": {
+          "line": 1527,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "8e4903798b21"
+      },
+      "id": "229e7681b933",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Privacy impact assessments must be completed before launching new data features.",
+      "value": "Privacy impact assessments must be completed before launching new data features."
+    },
+    {
+      "action": "Ensure The system  enforce HTTPS for all external communication.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must enforce HTTPS for all external communication.",
+        "source": {
+          "line": 1527,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "8ffa6cac99ac"
+      },
+      "id": "b2889b4cf7c5",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must enforce HTTPS for all external communication.",
+      "value": "The system must enforce HTTPS for all external communication."
+    }
+  ],
+  "status": "draft"
+}

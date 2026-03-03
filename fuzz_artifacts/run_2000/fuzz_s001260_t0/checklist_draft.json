@@ -1,0 +1,251 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Anonymised data must be irreversibly de-identified. SQL queries must use parameterised statements to prevent injection attacks. The system must not transfer personal data outside the approved regions. Sensitive fields must be redacted from all log output. Metrics must be exported to the configured observability backend every 30 seconds.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Anonymised data must be irreversibly de-identified. SQL queries must use parameterised statements to prevent injection attacks. The system must not transfer personal data outside the approved regions.",
+        "source": {
+          "line": 7142,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "fcb12204aa3f"
+      },
+      "id": "eb0e72eeebe2",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Anonymised data must be irreversibly de-identified. SQL queries must use parameterised statements to prevent injection attacks. The system must not transfer personal data outside the approved regions. Sensitive fields must be redacted from all log output. Metrics must be exported to the configured observability backend every 30 seconds.",
+      "value": "Anonymised data must be irreversibly de-identified. SQL queries must use parameterised statements to prevent injection attacks. The system must not transfer personal data outside the approved regions. Sensitive fields must be redacted from all log output. Metrics must be exported to the configured observability backend every 30 seconds."
+    },
+    {
+      "action": "Ensure Anonymised data  be irreversibly de-identified.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Anonymised data must be irreversibly de-identified.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "aac04b718b40"
+      },
+      "id": "a61917ccecff",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Anonymised data must be irreversibly de-identified.",
+      "value": "Anonymised data must be irreversibly de-identified."
+    },
+    {
+      "action": "Ensure SQL queries  use parameterised statements to prevent injection attacks.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "SQL queries must use parameterised statements to prevent injection attacks.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "903600a9835a"
+      },
+      "id": "1a032d4b6977",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "SQL queries must use parameterised statements to prevent injection attacks.",
+      "value": "SQL queries must use parameterised statements to prevent injection attacks."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The system must not transfer personal data outside the approved regions.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must not transfer personal data outside the approved regions.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "32cd4dc8b194"
+      },
+      "id": "c9999e728d5e",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must not transfer personal data outside the approved regions.",
+      "value": "The system must not transfer personal data outside the approved regions."
+    },
+    {
+      "action": "Ensure Sensitive fields  be redacted from all log output.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Sensitive fields must be redacted from all log output.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "f092328ce450"
+      },
+      "id": "d73a0c5e6117",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Sensitive fields must be redacted from all log output.",
+      "value": "Sensitive fields must be redacted from all log output."
+    },
+    {
+      "action": "Ensure Metrics  be exported to the configured observability backend every 30 seconds.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Metrics must be exported to the configured observability backend every 30 seconds.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "cfec7c0b6e9f"
+      },
+      "id": "6aaa8c8e42e8",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Metrics must be exported to the configured observability backend every 30 seconds.",
+      "value": "Metrics must be exported to the configured observability backend every 30 seconds."
+    }
+  ],
+  "status": "draft"
+}

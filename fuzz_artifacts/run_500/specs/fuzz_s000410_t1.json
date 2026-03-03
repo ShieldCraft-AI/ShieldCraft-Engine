@@ -1,0 +1,75 @@
+{
+  "agents": [
+    {
+      "id": "agent.validator",
+      "mandatory": true,
+      "role": "spec_validator"
+    },
+    {
+      "id": "agent.auditor",
+      "mandatory": true,
+      "role": "compliance_auditor"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:06:45Z",
+    "product_id": "fuzz_s000410_t1",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.7"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "sections": [
+    {
+      "description": "The system must log all security-relevant events.",
+      "id": "section_1",
+      "name": "configuration",
+      "tasks": [
+        "configuration"
+      ]
+    },
+    {
+      "description": "Service performance must be monitored continuously.",
+      "id": "section_2",
+      "name": "governance",
+      "tasks": [
+        "governance"
+      ]
+    },
+    {
+      "description": "The system should emit metrics for all observable operations.",
+      "id": "section_3",
+      "name": "compliance",
+      "tasks": [
+        "compliance"
+      ]
+    },
+    {
+      "description": "Configuration values must never be hardcoded in source code.",
+      "id": "section_4",
+      "name": "error handling",
+      "tasks": [
+        "error handling"
+      ]
+    },
+    {
+      "description": "All code changes must be covered by automated tests.",
+      "id": "section_5",
+      "name": "deployment",
+      "tasks": [
+        "deployment"
+      ]
+    },
+    {
+      "description": "The system must support horizontal scaling without data loss.",
+      "id": "section_6",
+      "name": "privacy",
+      "tasks": [
+        "privacy"
+      ]
+    }
+  ]
+}

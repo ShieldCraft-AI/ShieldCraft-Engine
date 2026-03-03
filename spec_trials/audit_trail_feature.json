@@ -1,0 +1,175 @@
+{
+  "metadata": {
+    "feature_id": "audit-trail-v1",
+    "feature_name": "Audit Trail and Tamper-Evident Event Log",
+    "version": "1.0.0",
+    "authors": ["platform-team"],
+    "created_at": "2026-03-03",
+    "status": "PROPOSED",
+    "spec_format": "feature_request_v1",
+    "summary": "Add a cryptographically tamper-evident audit trail to the ShieldCraft Engine so that every spec ingestion, checklist generation, and governance decision can be traced, verified, and replayed independently of the engine."
+  },
+  "problem_statement": {
+    "id": "problem",
+    "description": "Currently the engine produces output artifacts but provides no way to independently verify that a given checklist was produced from a specific spec without re-running the engine. Operators must trust the engine's word. This is insufficient for regulated environments where decision lineage must be provable.",
+    "pain_points": [
+      "Checklist outputs cannot be independently verified without re-running the engine",
+      "No chain-of-custody from spec submission to final checklist",
+      "Governance reviews require manual correlation between runs and artifacts",
+      "Tampering with output artifacts is currently undetectable"
+    ]
+  },
+  "goals": {
+    "id": "goals",
+    "primary": "Every engine run must produce a signed, append-only audit record that can be verified without access to the engine.",
+    "secondary": [
+      "Audit records must be queryable by run ID, spec hash, and timestamp",
+      "Verification must never require re-executing the engine pipeline",
+      "The audit log must remain readable even if the engine is unavailable"
+    ],
+    "non_goals": [
+      "This feature must not replace the existing checklist output format",
+      "Audit storage must never be coupled to a single cloud provider",
+      "The audit subsystem must not introduce latency > 50ms on the hot path"
+    ]
+  },
+  "security_requirements": {
+    "id": "security",
+    "name": "Security Requirements",
+    "integrity": {
+      "id": "sec.integrity",
+      "requirements": [
+        "Every audit event must be signed with a deterministic HMAC using the engine's root key.",
+        "Audit records must never be mutable after they are written.",
+        "The system must refuse to accept any audit event that fails signature verification.",
+        "Replaying a previously verified event must never produce a different verification result."
+      ]
+    },
+    "key_management": {
+      "id": "sec.keys",
+      "requirements": [
+        "The engine root signing key must never be stored in plaintext on disk.",
+        "Key rotation must not invalidate existing audit records.",
+        "The system must support at least two simultaneous active signing keys during rotation."
+      ]
+    },
+    "access_control": {
+      "id": "sec.access",
+      "requirements": [
+        "Audit log read access must require explicit authorization; unauthenticated reads must be refused.",
+        "Write access to the audit log must be restricted to the engine process; external writers must never be permitted.",
+        "Audit log delete operations must never be permitted, regardless of caller authorization level.",
+        "Any attempt to read audit records for a product the caller does not own must be logged as a security event."
+      ]
+    }
+  },
+  "data_model": {
+    "id": "data_model",
+    "audit_event": {
+      "id": "data_model.event",
+      "description": "The canonical shape of a single audit event record.",
+      "required_fields": [
+        { "field": "event_id", "type": "uuid-v4", "note": "Must be globally unique; collision must cause ingestion to be rejected." },
+        { "field": "run_id", "type": "string", "note": "References the engine run that produced this event." },
+        { "field": "spec_hash", "type": "sha256", "note": "SHA-256 of the canonical spec input. Must be computed by the engine, never supplied by the caller." },
+        { "field": "event_type", "type": "enum", "values": ["spec.ingested", "checklist.generated", "governance.decision", "error.halted"], "note": "Must not accept unknown event types; unknown types must be rejected with INVALID_EVENT_TYPE." },
+        { "field": "timestamp", "type": "iso8601-utc", "note": "Must be UTC. The engine must never accept events with timestamps more than 5 seconds in the future." },
+        { "field": "payload_hash", "type": "sha256", "note": "Hash of the event payload. Requires recomputation on read for tamper detection." },
+        { "field": "signature", "type": "hex-string", "note": "HMAC-SHA256 of the canonical event record, excluding this field. Must be validated before the event is stored." }
+      ],
+      "invariants": [
+        "Events must be written atomically; partial writes must never be committed.",
+        "The sequence number must be monotonically increasing within a run_id.",
+        "No two events within the same run_id must share an event_id."
+      ]
+    }
+  },
+  "api_contract": {
+    "id": "api",
+    "name": "Audit Trail API",
+    "endpoints": [
+      {
+        "id": "api.record",
+        "method": "POST",
+        "path": "/audit/events",
+        "description": "Record one or more audit events in a single atomic batch.",
+        "requirements": [
+          "The endpoint must be idempotent: submitting the same event_id twice must return 200 with the original record, never create a duplicate.",
+          "Requests must be rejected with 400 if any event in the batch is missing required fields.",
+          "Requests must be rejected with 422 if signature verification fails for any event in the batch.",
+          "Partial batch writes must never be permitted; the entire batch must succeed or the entire batch must be rejected."
+        ]
+      },
+      {
+        "id": "api.query",
+        "method": "GET",
+        "path": "/audit/events",
+        "description": "Query audit events by run_id, spec_hash, event_type, or time range.",
+        "requirements": [
+          "Results must be returned in ascending event sequence order.",
+          "The response must include a next_cursor field when results are paginated; cursor must never encode absolute offsets.",
+          "Unauthenticated requests must be refused with 401.",
+          "Queries spanning more than 90 days of data must require explicit confirmation in the request body."
+        ]
+      },
+      {
+        "id": "api.verify",
+        "method": "POST",
+        "path": "/audit/verify",
+        "description": "Verify the integrity of a recorded event without re-running the engine.",
+        "requirements": [
+          "Verification must be deterministic: the same event must always produce the same verification result.",
+          "The response must include the original engine run metadata alongside the verification result.",
+          "Verification must never require network access to third-party services.",
+          "If the event record has been tampered with, the response must indicate TAMPERED and must never indicate VALID."
+        ]
+      }
+    ]
+  },
+  "observability": {
+    "id": "observability",
+    "name": "Observability and Monitoring",
+    "metrics": [
+      "The audit subsystem must emit a metric for every event write attempt, tagged with success or failure.",
+      "Signature verification failures must be counted separately and must trigger an alert when the rate exceeds 1% over a 5-minute window.",
+      "Audit storage utilisation must be exposed as a gauge metric; the system should alert when utilisation exceeds 80%."
+    ],
+    "tracing": [
+      "Every audit API request must carry a trace_id that propagates to all downstream storage operations.",
+      "Trace spans must never include raw spec content or checklist payload data to avoid PII leakage."
+    ],
+    "health_check": {
+      "id": "observability.health",
+      "description": "The audit subsystem must expose a /healthz endpoint that returns 200 when the storage backend is reachable and 503 when it is not. The health check must never perform a write operation."
+    }
+  },
+  "storage_requirements": {
+    "id": "storage",
+    "name": "Storage Backend Requirements",
+    "requirements": [
+      "The audit log must be stored in an append-only backend; the engine must refuse to start if the backend does not support append-only semantics.",
+      "Audit records must be retained for a minimum of 7 years and must never be automatically purged before that period.",
+      "The storage backend must support atomic compare-and-swap operations to prevent concurrent write conflicts.",
+      "Backups of the audit log must be encrypted at rest using AES-256; unencrypted backups must never be written to disk."
+    ]
+  },
+  "acceptance_criteria": {
+    "id": "acceptance",
+    "criteria": [
+      "Given a completed engine run, the audit trail must contain an event for every pipeline stage defined in the execution model.",
+      "Given a tampered event record, the verify endpoint must return TAMPERED with no false VALID responses.",
+      "Given a key rotation, all events signed with the previous key must remain verifiable using the rotated-to key or the previous key.",
+      "Given a batch write request where one event fails signature verification, the entire batch must be rejected and zero events must be persisted.",
+      "Given an unauthenticated read request, the API must return 401 and must never return any audit data."
+    ]
+  },
+  "implementation_constraints": {
+    "id": "constraints",
+    "constraints": [
+      "The audit trail implementation must not modify any existing engine pipeline stage.",
+      "The feature must be deployable as an opt-in module; existing deployments must not be broken by its absence.",
+      "The implementation must never introduce a runtime dependency on a database that requires a license fee.",
+      "All cryptographic operations must use the standard library or FIPS-validated libraries only; custom crypto must never be implemented."
+    ]
+  }
+}

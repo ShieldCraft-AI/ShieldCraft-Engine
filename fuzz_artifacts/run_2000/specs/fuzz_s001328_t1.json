@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "created_at": "2026-03-03T09:09:48Z",
+    "product_id": "fuzz_s001328_t1",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.9"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "sections": [
+    {
+      "description": "All external communication must use encrypted channels.",
+      "id": "section_1",
+      "name": "dependency management",
+      "tasks": [
+        "dependency management"
+      ]
+    },
+    {
+      "description": "All code changes must be covered by automated tests.",
+      "id": "section_2",
+      "name": "privacy",
+      "tasks": [
+        "privacy"
+      ]
+    },
+    {
+      "description": "Dependencies must be kept up to date and free of known vulnerabilities.",
+      "id": "section_3",
+      "name": "error handling",
+      "tasks": [
+        "error handling"
+      ]
+    }
+  ]
+}

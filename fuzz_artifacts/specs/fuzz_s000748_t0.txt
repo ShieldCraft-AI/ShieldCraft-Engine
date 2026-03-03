@@ -1,0 +1,5 @@
+The governance module must verify the spec signature before processing.
+Database connections must be pooled and must not exceed the configured maximum.
+All service-to-service calls must carry a signed JWT credential.
+The system must retry failed operations up to three times with exponential backoff.
+The system must provide an audit trail of all access to personal data.

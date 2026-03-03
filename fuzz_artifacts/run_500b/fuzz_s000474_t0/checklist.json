@@ -1,0 +1,169 @@
+{
+  "items": [
+    {
+      "action": "Ensure Data subjects  be able to request deletion of their data within 30 days. All database writes  be wrapped in a transaction with rollback on failure. Spec changes  be accompanied by a version bump.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Data subjects must be able to request deletion of their data within 30 days. All database writes must be wrapped in a transaction with rollback on failure. Spec changes must be accompanied by a versio",
+        "source": {
+          "line": 4558,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "6fc0505a452c"
+      },
+      "id": "7c8347e33bef",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Data subjects must be able to request deletion of their data within 30 days. All database writes must be wrapped in a transaction with rollback on failure. Spec changes must be accompanied by a version bump.",
+      "value": "Data subjects must be able to request deletion of their data within 30 days. All database writes must be wrapped in a transaction with rollback on failure. Spec changes must be accompanied by a version bump."
+    },
+    {
+      "action": "Ensure Data subjects  be able to request deletion of their data within 30 days.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Data subjects must be able to request deletion of their data within 30 days.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "baa48c7d4990"
+      },
+      "id": "f0f94abeaa5f",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Data subjects must be able to request deletion of their data within 30 days.",
+      "value": "Data subjects must be able to request deletion of their data within 30 days."
+    },
+    {
+      "action": "Ensure All database writes  be wrapped in a transaction with rollback on failure.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All database writes must be wrapped in a transaction with rollback on failure.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "b2628066f26e"
+      },
+      "id": "89c5a3fa5c1f",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All database writes must be wrapped in a transaction with rollback on failure.",
+      "value": "All database writes must be wrapped in a transaction with rollback on failure."
+    },
+    {
+      "action": "Ensure Spec changes  be accompanied by a version bump.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Spec changes must be accompanied by a version bump.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "64c4046a148d"
+      },
+      "id": "7d17c5ffc896",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Spec changes must be accompanied by a version bump.",
+      "value": "Spec changes must be accompanied by a version bump."
+    }
+  ],
+  "status": "draft"
+}

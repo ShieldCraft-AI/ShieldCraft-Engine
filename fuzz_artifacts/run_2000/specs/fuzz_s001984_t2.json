@@ -1,0 +1,66 @@
+{
+  "agents": [
+    {
+      "id": "agent.reviewer",
+      "mandatory": true,
+      "role": "code_reviewer"
+    },
+    {
+      "id": "agent.security",
+      "mandatory": true,
+      "role": "security_scanner"
+    }
+  ],
+  "instructions": [
+    {
+      "id": "step.test_instr",
+      "steps": [
+        "pytest tests/"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.no_empty_sections",
+      "rule": "sections[*].tasks > 0"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:09:48Z",
+    "product_id": "fuzz_s001984_t2",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.5"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "sections": [
+    {
+      "description": "The pipeline must complete reliably under normal and degraded conditions.",
+      "id": "section_1",
+      "name": "api design",
+      "tasks": [
+        "api design"
+      ]
+    },
+    {
+      "description": "The system must log all security-relevant events.",
+      "id": "section_2",
+      "name": "authorization",
+      "tasks": [
+        "authorization"
+      ]
+    },
+    {
+      "description": "Governance rules must be enforced on every build.",
+      "id": "section_3",
+      "name": "privacy",
+      "tasks": [
+        "privacy"
+      ]
+    }
+  ]
+}

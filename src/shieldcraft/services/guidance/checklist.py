@@ -149,6 +149,7 @@ def enrich_with_confidence_and_evidence(items: List[Dict], spec: Dict | None = N
             is_prose = True
 
         # Confidence assignment
+        _STRONG_NORM_KW = {"must", "must not", "never", "refuse", "unsafe"}
         if is_prose and not it.get("invariants_from_spec"):
             it["confidence"] = "low"
             it["inferred_from_prose"] = True
@@ -165,16 +166,24 @@ def enrich_with_confidence_and_evidence(items: List[Dict], spec: Dict | None = N
             excerpt_text = str(value) if value is not None else str(_text or "")
             excerpt = excerpt_text[:512]
             it["evidence"]["source_excerpt_hash"] = hashlib.sha256(excerpt.encode()).hexdigest()[:12]
+            # P2 — promote to HIGH confidence when STRONG normative keyword is present
+            if any(k in (lowv or lowtxt) for k in _STRONG_NORM_KW):
+                it["confidence"] = "high"
+                it["confidence_meta"] = {"source": "heuristic:strong_norm", "justification": "strong_normative_keyword"}
         else:
             # Derived from explicit fields/invariants/instructions
             if it.get("invariants_from_spec"):
                 it["confidence"] = "high"
                 it["confidence_meta"] = {"source": "invariant", "justification": "invariant_present"}
-            elif "/instructions" in (ptr or "") or "/invariants" in (ptr or ""):
+            elif any(pfx in (ptr or "") for pfx in (
+                    "/instructions", "/invariants", "/artifact_contract",
+                    "/agents", "/execution/steps")):
                 it["confidence"] = "high"
                 it["confidence_meta"] = {"source": "instruction", "justification": "explicit_instruction_or_invariant"}
             else:
-                it["confidence"] = "medium"
+                # Respect pre-set confidence from DSL item generator; default to medium
+                if not it.get("confidence") or it["confidence"] == "low":
+                    it["confidence"] = "medium"
                 # Attach explainability for deterministic-derived confidence
                 it.setdefault("meta", {})
                 it["meta"].setdefault("source", "derived")
@@ -183,8 +192,11 @@ def enrich_with_confidence_and_evidence(items: List[Dict], spec: Dict | None = N
                 it["meta"].setdefault("tier", "B")
                 it["confidence_meta"] = {"source": "derived", "justification": "explicit_fields"}
 
-        # Intent category detection (keyword-based)
-        lowtxt = (_text or "").lower()
+        # Intent category detection (keyword-based).
+        # Use all available text sources — _text is not populated on _scan-derived
+        # items, so fall back through text/value to avoid every item being "misc".
+        _lookup_src = (it.get("text") or it.get("value") or _text or "").lower()
+        lowtxt = _lookup_src
         cat = "misc"
         for k, v in intent_map.items():
             if k in lowtxt:
@@ -202,72 +214,21 @@ def enrich_with_confidence_and_evidence(items: List[Dict], spec: Dict | None = N
         except Exception:
             pass
 
-        # Derive an actionable imperative `action` string from the item _text/claim
+        # Derive an auditable, actionable imperative string from the item text.
+        # Delegated to action_generator which uses (modality, obligation_type)
+        # templates — each template specifies what to build AND how to test it.
         try:
-            import re
-
-            def _create_action(txt: str) -> str:
-                if not txt or not txt.strip():
-                    return "Investigate unclear requirement and add an explicit invariant or test_ref."
-                s = txt.strip()
-                low = s.lower()
-                # Determinism-specific actionable template
-                if "determin" in low:
-                    return "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity."
-                # Refusal / forbid templates
-                if any(k in low for k in ("must not", "never", "refuse", "no-touch", "no touch")):
-                    return f"Implement a refusal check to ensure the system rejects the operation described: \"{s}\"."
-                # If starts with an imperative verb, preserve capitalization
-                first = s.split()[0].lower()
-                verbs = {
-                    "verify",
-                    "ensure",
-                    "confirm",
-                    "prevent",
-                    "reject",
-                    "refuse",
-                    "avoid",
-                    "maintain",
-                    "record",
-                    "attach",
-                    "add",
-                    "update",
-                    "remove",
-                    "delete",
-                    "create",
-                    "preserve",
-                    "lock",
-                    "authorize",
-                    "test",
-                    "run",
-                    "execute",
-                    "enforce",
-                    "log",
-                    "audit",
-                    "annotate",
-                    "synthesize",
-                    "generate",
-                    "persist",
-                    "validate",
-                    "confirm",
-                    "fix",
-                    "resolve",
-                    "implement",
-                    "design",
-                    "build"}
-                if first in verbs:
-                    return s[0].upper() + s[1:]
-                # Replace modals with imperative
-                s2 = re.sub(r"\bmust not\b", "do not", s, flags=re.I)
-                s2 = re.sub(r"\bmust\b", "", s2, flags=re.I)
-                s2 = re.sub(r"\bshould\b", "", s2, flags=re.I)
-                s2 = s2.strip()
-                if s2:
-                    return f"Ensure {s2}"
-                return f"Verify: {s}"
+            from .action_generator import (
+                classify_obligation_type,
+                generate_action,
+            )
+            from ..spec.modality import classify_modality
 
             base_txt = it.get("claim") or it.get("_text") or it.get("value") or ""
-            it["action"] = _create_action(str(base_txt))
+            base_str = str(base_txt)
+            _modality = it.get("modality") or classify_modality(base_str)
+            _otype = classify_obligation_type(base_str, _modality)
+            it["action"] = generate_action(base_str, _modality, _otype)
         except Exception:
             it["action"] = "Investigate unclear requirement and add an explicit invariant or test_ref."
 
@@ -296,18 +257,25 @@ def ensure_item_fields(items: List[Dict]) -> List[Dict]:
         # Default readiness impact: 'blocks' | 'degrades' | 'neutral'
         if not it.get("readiness_impact"):
             it["readiness_impact"] = "neutral"
-            # Determine priority deterministically: P0|P1|P2
+            # Determine priority deterministically: P0|P1|P2.
+            # Prefer explicit modality-derived priority (set by _scan) over the
+            # legacy intent_category heuristic so RFC 2119 weight is honoured.
             try:
-                intent = (it.get("intent_category") or "").lower()
-                blocking = bool(it.get("blocking"))
-                severity = (it.get("severity") or "").lower()
-                classification = (it.get("classification") or "").lower()
-                if blocking or intent in ("determinism", "refusal", "safety"):
-                    it["priority"] = "P0"
-                elif it.get("invariants_from_spec") or classification in ("resolve-invariant", "resolve-cycle") or severity in ("high", "critical"):
-                    it["priority"] = "P1"
+                from ..spec.modality import modality_to_priority
+                modality = it.get("modality")
+                if modality and modality != "NONE":
+                    it["priority"] = modality_to_priority(modality)
                 else:
-                    it["priority"] = "P2"
+                    intent = (it.get("intent_category") or "").lower()
+                    blocking = bool(it.get("blocking"))
+                    severity = (it.get("severity") or "").lower()
+                    classification = (it.get("classification") or "").lower()
+                    if blocking or intent in ("determinism", "refusal", "safety"):
+                        it["priority"] = "P0"
+                    elif it.get("invariants_from_spec") or classification in ("resolve-invariant", "resolve-cycle") or severity in ("high", "critical"):
+                        it["priority"] = "P1"
+                    else:
+                        it["priority"] = "P2"
             except Exception:
                 it["priority"] = "P2"
         # Blocking: if there's no evidence quote or no source excerpt hash, mark as blocking (needs attention)

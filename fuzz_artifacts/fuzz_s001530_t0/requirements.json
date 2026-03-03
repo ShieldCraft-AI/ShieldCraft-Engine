@@ -1,0 +1,54 @@
+{
+  "requirements": [
+    {
+      "hash": "0d20cc15d8cc",
+      "id": "c2f6066477f7",
+      "line": 4,
+      "norm": "the system must expose a /metrics endpoint in prometheus exposition format",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must expose a /metrics endpoint in Prometheus exposition format.",
+      "type": "MUST"
+    },
+    {
+      "hash": "4700ba4bd880",
+      "id": "fd5bdb1b0597",
+      "line": 2,
+      "norm": "data exports must include a sha-256 integrity hash",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Data exports must include a SHA-256 integrity hash.",
+      "type": "MUST"
+    },
+    {
+      "hash": "5b2fb11f0bd8",
+      "id": "a10efc3abaf2",
+      "line": 1,
+      "norm": "audit logs must be retained for a minimum of 90 days",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Audit logs must be retained for a minimum of 90 days.",
+      "type": "MUST"
+    },
+    {
+      "hash": "8afb0a822631",
+      "id": "bd5d060d3df0",
+      "line": 3,
+      "norm": "health check endpoints must respond within 200 ms",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Health check endpoints must respond within 200 ms.",
+      "type": "MUST"
+    },
+    {
+      "hash": "a116f169477f",
+      "id": "6cdde9a7a294",
+      "line": 5,
+      "norm": "api responses must include a request-id header for traceability",
+      "ptr": "/",
+      "scope": "/",
+      "text": "API responses must include a request-id header for traceability.",
+      "type": "MUST"
+    }
+  ]
+}

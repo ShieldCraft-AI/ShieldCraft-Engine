@@ -1,0 +1,94 @@
+{
+  "agents": [
+    {
+      "id": "agent.security",
+      "mandatory": true,
+      "role": "security_scanner"
+    }
+  ],
+  "codegen_targets": [
+    {
+      "language": "typescript",
+      "name": "default"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 2
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "python scripts/cut_release.py",
+        "id": "step.release"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.lint_instr",
+      "steps": [
+        "ruff check src/"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [],
+  "metadata": {
+    "created_at": "2026-03-03T09:06:45Z",
+    "product_id": "fuzz_s000084_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.2"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pipeline": {
+    "initial": "accepted",
+    "states": [
+      "accepted",
+      "validated",
+      "ready"
+    ],
+    "terminal": "ready"
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "The system must support horizontal scaling without data loss.",
+      "id": "section_1",
+      "name": "governance",
+      "tasks": [
+        "governance"
+      ]
+    },
+    {
+      "description": "Errors must be handled gracefully and reported to the caller.",
+      "id": "section_2",
+      "name": "configuration",
+      "tasks": [
+        "configuration"
+      ]
+    },
+    {
+      "description": "Compliance reports must be generated on every release.",
+      "id": "section_3",
+      "name": "testing",
+      "tasks": [
+        "testing"
+      ]
+    },
+    {
+      "description": "The pipeline must complete reliably under normal and degraded conditions.",
+      "id": "section_4",
+      "name": "performance",
+      "tasks": [
+        "performance"
+      ]
+    }
+  ]
+}

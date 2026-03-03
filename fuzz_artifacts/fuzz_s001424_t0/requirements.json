@@ -1,0 +1,74 @@
+{
+  "requirements": [
+    {
+      "hash": "0714e6d5982e",
+      "id": "3a33e0ea6cd7",
+      "line": 1,
+      "norm": "every change to the spec must be reviewed and approved before deployment",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Every change to the spec must be reviewed and approved before deployment.",
+      "type": "MUST"
+    },
+    {
+      "hash": "1b2fbbf011e3",
+      "id": "a127a8b5d627",
+      "line": 7,
+      "norm": "the system must retry failed operations up to three times with exponential backoff",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must retry failed operations up to three times with exponential backoff.",
+      "type": "MUST"
+    },
+    {
+      "hash": "4700ba4bd880",
+      "id": "fd5bdb1b0597",
+      "line": 3,
+      "norm": "data exports must include a sha-256 integrity hash",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Data exports must include a SHA-256 integrity hash.",
+      "type": "MUST"
+    },
+    {
+      "hash": "6100045f8e2f",
+      "id": "1d4eff4c883c",
+      "line": 2,
+      "norm": "errors in background jobs must not silently fail; they must be recorded and alerted",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Errors in background jobs must not silently fail; they must be recorded and alerted.",
+      "type": "MUST"
+    },
+    {
+      "hash": "8c1f28b8dde6",
+      "id": "b805712b6505",
+      "line": 5,
+      "norm": "input validation must be performed server-side for all user-supplied values",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Input validation must be performed server-side for all user-supplied values.",
+      "type": "MUST"
+    },
+    {
+      "hash": "cc2fd3e21af0",
+      "id": "9f2b35c4bf29",
+      "line": 6,
+      "norm": "critical failures must be captured in a structured incident record",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Critical failures must be captured in a structured incident record.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f4d23b671a16",
+      "id": "5e2d00514078",
+      "line": 4,
+      "norm": "the system must pre-warm caches on startup to avoid cold-start latency",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must pre-warm caches on startup to avoid cold-start latency.",
+      "type": "MUST"
+    }
+  ]
+}

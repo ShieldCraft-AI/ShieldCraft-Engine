@@ -1,0 +1,7 @@
+All public API endpoints must be versioned.
+OAuth 2.0 scopes must be validated on every resource access.
+The engine must produce canonical JSON output with sorted keys.
+Structured logs must be emitted in JSON format for machine parsing.
+The system must validate Content-Type on all POST and PUT requests.
+Errors in background jobs must not silently fail; they must be recorded and alerted.
+Every build must pass all unit tests before being promoted.

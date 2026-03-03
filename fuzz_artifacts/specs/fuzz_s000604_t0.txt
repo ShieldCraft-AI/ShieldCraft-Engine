@@ -1,0 +1,6 @@
+Audit events must be forwarded to the SIEM platform within 60 seconds.
+The engine must complete within the configured execution timeout.
+Errors in background jobs must not silently fail; they must be recorded and alerted.
+Batch operations must not block the main request thread.
+The system must produce a status report when any step exits with a non-zero code.
+Dashboards must display real-time error rate, latency, and throughput.

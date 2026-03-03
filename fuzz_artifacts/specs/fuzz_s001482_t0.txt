@@ -1,0 +1,6 @@
+Data exports must include a SHA-256 integrity hash.
+API responses must include a request-id header for traceability.
+The API must return HTTP 400 for malformed request bodies.
+The system must comply with GDPR data minimisation principles.
+Recovery procedures must be documented and tested for each critical error scenario.
+Structured logs must be emitted in JSON format for machine parsing.

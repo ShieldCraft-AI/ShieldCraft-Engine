@@ -1,0 +1,8 @@
+The system must emit an alert when error rate exceeds 1% over a 5-minute window.
+Data exports must include a SHA-256 integrity hash.
+Structured logs must be emitted in JSON format for machine parsing.
+The API must enforce rate limits and return HTTP 429 when exceeded.
+All mandatory requirements must be covered by checklist items.
+Slow query logs must be enabled and reviewed weekly.
+The system must shed load gracefully when throughput exceeds capacity.
+Every build must pass all unit tests before being promoted.

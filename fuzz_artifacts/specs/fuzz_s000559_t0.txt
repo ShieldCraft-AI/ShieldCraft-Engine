@@ -1,0 +1,6 @@
+Health check endpoints must respond within 200 ms.
+The engine must complete within the configured execution timeout.
+Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.
+All database writes must be wrapped in a transaction with rollback on failure.
+The engine must produce canonical JSON output with sorted keys.
+The system must detect and block requests containing common attack payloads.

@@ -1,0 +1,118 @@
+{
+  "agents": [
+    {
+      "id": "agent.auditor",
+      "mandatory": true,
+      "role": "compliance_auditor"
+    },
+    {
+      "id": "agent.tester",
+      "mandatory": true,
+      "role": "test_runner"
+    }
+  ],
+  "codegen_targets": [
+    {
+      "language": "rust",
+      "name": "default"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 3
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "pytest tests/",
+        "id": "step.test"
+      },
+      {
+        "command": "mypy src/",
+        "id": "step.typecheck"
+      },
+      {
+        "command": "python -m build",
+        "id": "step.build"
+      },
+      {
+        "command": "ruff check src/",
+        "id": "step.lint"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.scan_instr",
+      "steps": [
+        "trivy fs ."
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [],
+  "metadata": {
+    "created_at": "2026-03-03T09:09:48Z",
+    "product_id": "fuzz_s000607_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.1"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "The system must log all security-relevant events.",
+      "id": "section_1",
+      "name": "deployment",
+      "tasks": [
+        "deployment"
+      ]
+    },
+    {
+      "description": "All code changes must be covered by automated tests.",
+      "id": "section_2",
+      "name": "privacy",
+      "tasks": [
+        "privacy"
+      ]
+    },
+    {
+      "description": "Retention schedules must be defined and enforced for all data classes.",
+      "id": "section_3",
+      "name": "authentication",
+      "tasks": [
+        "authentication"
+      ]
+    },
+    {
+      "description": "All external communication must use encrypted channels.",
+      "id": "section_4",
+      "name": "error handling",
+      "tasks": [
+        "error handling"
+      ]
+    },
+    {
+      "description": "All data must be validated before processing.",
+      "id": "section_5",
+      "name": "session management",
+      "tasks": [
+        "session management"
+      ]
+    },
+    {
+      "description": "Compliance reports must be generated on every release.",
+      "id": "section_6",
+      "name": "compliance",
+      "tasks": [
+        "compliance"
+      ]
+    }
+  ]
+}

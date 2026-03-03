@@ -1,0 +1,5 @@
+The system must produce a status report when any step exits with a non-zero code.
+The pipeline requires a passing sync before finalizing.
+Every build must pass all unit tests before being promoted.
+The engine must validate all input data against the canonical schema before processing.
+The system must process 99% of requests within 500 ms under normal load.

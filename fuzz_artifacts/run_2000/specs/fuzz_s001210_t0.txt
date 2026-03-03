@@ -1,0 +1,6 @@
+The system must scale horizontally to handle increased load without manual intervention.
+The system must revoke all sessions on password change.
+Authentication tokens must expire after 30 minutes of inactivity.
+Privacy impact assessments must be completed before launching new data features.
+OAuth 2.0 scopes must be validated on every resource access.
+The system must provide a correlation ID that links logs, traces, and metrics for a single request.

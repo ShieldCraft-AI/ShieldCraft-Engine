@@ -66,7 +66,12 @@ def interpret_raw_spec(text: str) -> List[ChecklistItemV1]:
     sections = _split_sections(text)
     items: List[ChecklistItemV1] = []
 
+    def _make_slug(title: str) -> str:
+        slug = re.sub(r'[^a-z0-9]+', '_', title.rstrip(':').lower()).strip('_')
+        return slug or 'section'
+
     for idx, (title, body) in enumerate(sections):
+        slug = _make_slug(title or f'section_{idx}')
         # create at least one claim per section
         body_sentences = [s.strip() for s in re.split(r'(?<=[.!?])\s+', body) if s.strip()]
         if not body_sentences:
@@ -89,7 +94,7 @@ def interpret_raw_spec(text: str) -> List[ChecklistItemV1]:
         risk = "unsafe or misleading change"
         if any(k in claim_lower for k in ("refuse", "no-touch", "no touch", "unsafe", "no safe")):
             risk = "unsafe_to_act"
-        ev = {"ptr": "/interpreted", "excerpt_hash": _det_hash(claim)}
+        ev = {"ptr": f"/section_{slug}/sentence_0", "excerpt_hash": _det_hash(claim)}
         items.append(
             ChecklistItemV1(
                 id=cid,
@@ -112,7 +117,7 @@ def interpret_raw_spec(text: str) -> List[ChecklistItemV1]:
             risk2 = "unsafe or misleading change"
             if any(k in sl for k in ("refuse", "no-touch", "no touch", "unsafe", "no safe")):
                 risk2 = "unsafe_to_act"
-            ev2 = {"ptr": "/interpreted", "excerpt_hash": _det_hash(sc)}
+            ev2 = {"ptr": f"/section_{slug}/sentence_{sidx + 1}", "excerpt_hash": _det_hash(sc)}
             items.append(
                 ChecklistItemV1(
                     id=sid,
@@ -129,7 +134,7 @@ def interpret_raw_spec(text: str) -> List[ChecklistItemV1]:
                                      obligation=text[:200],
                                      risk_if_false="unsafe or misleading change",
                                      confidence="LOW",
-                                     evidence_ref={"ptr": "/interpreted",
+                                     evidence_ref={"ptr": "/preamble/sentence_0",
                                                    "excerpt_hash": _det_hash(text[:200])}))
 
     return items

@@ -1,0 +1,5 @@
+The API must enforce rate limits and return HTTP 429 when exceeded.
+The system must process 99% of requests within 500 ms under normal load.
+API responses must include a request-id header for traceability.
+The engine shall reject requests that lack a valid session token.
+The system must apply the principle of least privilege to all service accounts.

@@ -1,0 +1,7 @@
+All database writes must be wrapped in a transaction with rollback on failure.
+Metrics must be exported to the configured observability backend every 30 seconds.
+User consent must be recorded before collecting any personal data.
+The system must emit an alert when error rate exceeds 1% over a 5-minute window.
+Distributed traces must be propagated across all service calls.
+The system must process 99% of requests within 500 ms under normal load.
+The system must expose a /metrics endpoint in Prometheus exposition format.

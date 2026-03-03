@@ -1,0 +1,8 @@
+OAuth 2.0 scopes must be validated on every resource access.
+The system must detect and block requests containing common attack payloads.
+The engine must produce canonical JSON output with sorted keys.
+The system must scale horizontally to handle increased load without manual intervention.
+Pagination must be supported for all list endpoints.
+Failed authentication attempts must be rate-limited to prevent brute-force attacks.
+Deprecated endpoints must respond with a Deprecation header and sunset date.
+Transient errors must be retried automatically; permanent errors must be surfaced immediately.

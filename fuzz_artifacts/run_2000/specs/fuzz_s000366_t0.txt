@@ -1,0 +1,8 @@
+The system must expose a /metrics endpoint in Prometheus exposition format.
+Data exports must include a SHA-256 integrity hash.
+The engine must produce canonical JSON output with sorted keys.
+Input validation must be performed server-side for all user-supplied values.
+Database connections must be pooled and must not exceed the configured maximum.
+Errors in background jobs must not silently fail; they must be recorded and alerted.
+The system must emit a heartbeat signal every 60 seconds during long-running operations.
+Health check endpoints must respond within 200 ms.

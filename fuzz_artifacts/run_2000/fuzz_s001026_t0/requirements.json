@@ -1,0 +1,64 @@
+{
+  "requirements": [
+    {
+      "hash": "0714e6d5982e",
+      "id": "3a33e0ea6cd7",
+      "line": 4,
+      "norm": "every change to the spec must be reviewed and approved before deployment",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Every change to the spec must be reviewed and approved before deployment.",
+      "type": "MUST"
+    },
+    {
+      "hash": "5b2fb11f0bd8",
+      "id": "a10efc3abaf2",
+      "line": 1,
+      "norm": "audit logs must be retained for a minimum of 90 days",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Audit logs must be retained for a minimum of 90 days.",
+      "type": "MUST"
+    },
+    {
+      "hash": "b3895382ca79",
+      "id": "2b3cf58d2b6e",
+      "line": 5,
+      "norm": "the api must return http 400 for malformed request bodies",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The API must return HTTP 400 for malformed request bodies.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bae82ae5b064",
+      "id": "cc9d66fa71a1",
+      "line": 6,
+      "norm": "batch operations must not block the main request thread",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Batch operations must not block the main request thread.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bdcca0acf83c",
+      "id": "2df0d9dd044f",
+      "line": 2,
+      "norm": "database connections must be pooled and must not exceed the configured maximum",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Database connections must be pooled and must not exceed the configured maximum.",
+      "type": "MUST"
+    },
+    {
+      "hash": "fd71fdf7563f",
+      "id": "205f5265da19",
+      "line": 3,
+      "norm": "the system must emit a counter metric for each distinct error type",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must emit a counter metric for each distinct error type.",
+      "type": "MUST"
+    }
+  ]
+}

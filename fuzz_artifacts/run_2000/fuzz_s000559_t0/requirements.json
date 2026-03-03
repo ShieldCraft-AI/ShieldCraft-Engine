@@ -1,0 +1,64 @@
+{
+  "requirements": [
+    {
+      "hash": "5008107bc746",
+      "id": "4bd399d495b1",
+      "line": 4,
+      "norm": "all database writes must be wrapped in a transaction with rollback on failure",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All database writes must be wrapped in a transaction with rollback on failure.",
+      "type": "MUST"
+    },
+    {
+      "hash": "785a6989e481",
+      "id": "bc2b67110a46",
+      "line": 6,
+      "norm": "the system must detect and block requests containing common attack payloads",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must detect and block requests containing common attack payloads.",
+      "type": "MUST"
+    },
+    {
+      "hash": "7b53989b03fd",
+      "id": "632cb3522992",
+      "line": 5,
+      "norm": "the engine must produce canonical json output with sorted keys",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine must produce canonical JSON output with sorted keys.",
+      "type": "MUST"
+    },
+    {
+      "hash": "8afb0a822631",
+      "id": "bd5d060d3df0",
+      "line": 1,
+      "norm": "health check endpoints must respond within 200 ms",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Health check endpoints must respond within 200 ms.",
+      "type": "MUST"
+    },
+    {
+      "hash": "a72c50a1e5ec",
+      "id": "6c25c052d792",
+      "line": 2,
+      "norm": "the engine must complete within the configured execution timeout",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine must complete within the configured execution timeout.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bb6f3be057dd",
+      "id": "1a3efda84087",
+      "line": 3,
+      "norm": "security headers (csp, hsts, x-frame-options) must be set on all http responses",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.",
+      "type": "MUST"
+    }
+  ]
+}

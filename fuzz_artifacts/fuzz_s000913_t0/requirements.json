@@ -1,0 +1,64 @@
+{
+  "requirements": [
+    {
+      "hash": "1b2fbbf011e3",
+      "id": "a127a8b5d627",
+      "line": 4,
+      "norm": "the system must retry failed operations up to three times with exponential backoff",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must retry failed operations up to three times with exponential backoff.",
+      "type": "MUST"
+    },
+    {
+      "hash": "312e9ab08703",
+      "id": "464f643aa343",
+      "line": 3,
+      "norm": "the system must log the full error context including input values on validation failure",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must log the full error context including input values on validation failure.",
+      "type": "MUST"
+    },
+    {
+      "hash": "3906234d8b2b",
+      "id": "e311691689bb",
+      "line": 2,
+      "norm": "cache hit rates must be monitored and must not fall below 80",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Cache hit rates must be monitored and must not fall below 80%.",
+      "type": "MUST"
+    },
+    {
+      "hash": "5b4793548b83",
+      "id": "848b205fbf8d",
+      "line": 1,
+      "norm": "the system must emit an alert when error rate exceeds 1% over a 5-minute window",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must emit an alert when error rate exceeds 1% over a 5-minute window.",
+      "type": "MUST"
+    },
+    {
+      "hash": "b5eac71e3f41",
+      "id": "0346886f9122",
+      "line": 6,
+      "norm": "the system must validate content-type on all post and put requests",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must validate Content-Type on all POST and PUT requests.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bdcca0acf83c",
+      "id": "2df0d9dd044f",
+      "line": 5,
+      "norm": "database connections must be pooled and must not exceed the configured maximum",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Database connections must be pooled and must not exceed the configured maximum.",
+      "type": "MUST"
+    }
+  ]
+}

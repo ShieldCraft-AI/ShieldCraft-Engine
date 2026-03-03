@@ -1,0 +1,7 @@
+Health check endpoints must respond within 200 ms.
+Recovery procedures must be documented and tested for each critical error scenario.
+All API calls must be logged with timestamp, caller identity, and response code.
+Error messages must not expose internal stack traces to end users.
+Distributed traces must be propagated across all service calls.
+Transient errors must be retried automatically; permanent errors must be surfaced immediately.
+All data written to disk must be encrypted at rest using AES-256.

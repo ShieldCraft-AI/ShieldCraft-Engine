@@ -1,0 +1,19 @@
+{
+  "complete_pct": 1.0,
+  "convergence_status": "met",
+  "gaps": [
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item 'ca686a806012' flagged as low-signal",
+      "gap_id": "low_signal:ca686a806012",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item 'ca686a806012' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    }
+  ],
+  "outdir": "learning_artifacts/iter_002/t1_s1_sparse",
+  "quality_ratio": 1.0,
+  "readiness_grade": "A",
+  "spec_path": "spec_trials/generated/t1_s1_sparse.json",
+  "total_score": 1.0
+}

@@ -1,0 +1,84 @@
+{
+  "requirements": [
+    {
+      "hash": "20e337d88058",
+      "id": "13056e5e78ce",
+      "line": 3,
+      "norm": "background jobs must not consume more than 20% of available cpu",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Background jobs must not consume more than 20% of available CPU.",
+      "type": "MUST"
+    },
+    {
+      "hash": "23206a16ffeb",
+      "id": "94d1c91c46ce",
+      "line": 1,
+      "norm": "the system must provide an audit trail of all access to personal data",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must provide an audit trail of all access to personal data.",
+      "type": "MUST"
+    },
+    {
+      "hash": "268a01ed1caa",
+      "id": "b081ac29c8ce",
+      "line": 8,
+      "norm": "session identifiers must be regenerated after privilege escalation",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Session identifiers must be regenerated after privilege escalation.",
+      "type": "MUST"
+    },
+    {
+      "hash": "5cd758ee4f6c",
+      "id": "90efeb7bb2f0",
+      "line": 4,
+      "norm": "the system must enforce https for all external communication",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must enforce HTTPS for all external communication.",
+      "type": "MUST"
+    },
+    {
+      "hash": "73929a5e40df",
+      "id": "b2d3cb1f699c",
+      "line": 2,
+      "norm": "the engine must validate all input data against the canonical schema before processing",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine must validate all input data against the canonical schema before processing.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bb6f3be057dd",
+      "id": "1a3efda84087",
+      "line": 7,
+      "norm": "security headers (csp, hsts, x-frame-options) must be set on all http responses",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bdcca0acf83c",
+      "id": "2df0d9dd044f",
+      "line": 6,
+      "norm": "database connections must be pooled and must not exceed the configured maximum",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Database connections must be pooled and must not exceed the configured maximum.",
+      "type": "MUST"
+    },
+    {
+      "hash": "ed770e8a155a",
+      "id": "d1fe61b53b39",
+      "line": 5,
+      "norm": "the system must emit a heartbeat signal every 60 seconds during long-running operations",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must emit a heartbeat signal every 60 seconds during long-running operations.",
+      "type": "MUST"
+    }
+  ]
+}

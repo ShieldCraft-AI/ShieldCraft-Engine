@@ -1,0 +1,169 @@
+{
+  "items": [
+    {
+      "action": "Log levels must be configurable at runtime without a service restart. Slow query logs must be enabled and reviewed weekly. The governance module must verify the spec signature before processing.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Log levels must be configurable at runtime without a service restart. Slow query logs must be enabled and reviewed weekly. The governance module must verify the spec signature before processing.",
+        "source": {
+          "line": 3156,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "2956a88ef8e1"
+      },
+      "id": "dfff730cf710",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Log levels must be configurable at runtime without a service restart. Slow query logs must be enabled and reviewed weekly. The governance module must verify the spec signature before processing.",
+      "value": "Log levels must be configurable at runtime without a service restart. Slow query logs must be enabled and reviewed weekly. The governance module must verify the spec signature before processing."
+    },
+    {
+      "action": "Log levels must be configurable at runtime without a service restart.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Log levels must be configurable at runtime without a service restart.",
+        "source": {
+          "line": 1527,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "c4302d797965"
+      },
+      "id": "5fae77d7cbda",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Log levels must be configurable at runtime without a service restart.",
+      "value": "Log levels must be configurable at runtime without a service restart."
+    },
+    {
+      "action": "Ensure Slow query logs  be enabled and reviewed weekly.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Slow query logs must be enabled and reviewed weekly.",
+        "source": {
+          "line": 1527,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "a9539da822f8"
+      },
+      "id": "935700c2faec",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Slow query logs must be enabled and reviewed weekly.",
+      "value": "Slow query logs must be enabled and reviewed weekly."
+    },
+    {
+      "action": "Ensure The governance module  verify the spec signature before processing.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The governance module must verify the spec signature before processing.",
+        "source": {
+          "line": 1527,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "26469edd2f3e"
+      },
+      "id": "a7efda179803",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The governance module must verify the spec signature before processing.",
+      "value": "The governance module must verify the spec signature before processing."
+    }
+  ],
+  "status": "draft"
+}

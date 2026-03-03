@@ -1,0 +1,7 @@
+Every change to the spec must be reviewed and approved before deployment.
+Errors in background jobs must not silently fail; they must be recorded and alerted.
+Data exports must include a SHA-256 integrity hash.
+The system must pre-warm caches on startup to avoid cold-start latency.
+Input validation must be performed server-side for all user-supplied values.
+Critical failures must be captured in a structured incident record.
+The system must retry failed operations up to three times with exponential backoff.

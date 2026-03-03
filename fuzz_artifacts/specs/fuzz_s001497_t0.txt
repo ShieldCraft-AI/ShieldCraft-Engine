@@ -1,0 +1,5 @@
+All database writes must be wrapped in a transaction with rollback on failure.
+The API must return HTTP 400 for malformed request bodies.
+The retention policy must automatically purge expired personal data.
+All checklist items must reference a requirement identifier.
+Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.

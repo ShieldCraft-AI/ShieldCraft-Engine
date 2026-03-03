@@ -1,0 +1,7 @@
+Sensitive fields must be redacted from all log output.
+CORS headers must only allow pre-approved origins.
+Recovery procedures must be documented and tested for each critical error scenario.
+Errors must be reported with structured error codes.
+SQL queries must use parameterised statements to prevent injection attacks.
+The system must scale horizontally to handle increased load without manual intervention.
+The engine must complete within the configured execution timeout.

@@ -1,0 +1,7 @@
+The engine must complete within the configured execution timeout.
+Intermediate artifacts must be deleted after successful pipeline completion.
+Users must authenticate using multi-factor authentication before accessing sensitive data.
+The API must enforce rate limits and return HTTP 429 when exceeded.
+The engine must produce canonical JSON output with sorted keys.
+Every build must pass all unit tests before being promoted.
+Sensitive fields must be redacted from all log output.

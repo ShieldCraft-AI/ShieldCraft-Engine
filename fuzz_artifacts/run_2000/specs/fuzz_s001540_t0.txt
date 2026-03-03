@@ -1,0 +1,7 @@
+The system must pre-warm caches on startup to avoid cold-start latency.
+Session identifiers must be regenerated after privilege escalation.
+The system must reject payloads exceeding the configured size limit.
+All data written to disk must be encrypted at rest using AES-256.
+The system must never store plaintext passwords.
+The engine shall refuse to execute without a valid spec.
+All API calls must be logged with timestamp, caller identity, and response code.

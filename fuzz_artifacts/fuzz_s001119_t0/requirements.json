@@ -1,0 +1,74 @@
+{
+  "requirements": [
+    {
+      "hash": "005d093c2226",
+      "id": "4d03c31c143b",
+      "line": 1,
+      "norm": "users must authenticate using multi-factor authentication before accessing sensitive data",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Users must authenticate using multi-factor authentication before accessing sensitive data.",
+      "type": "MUST"
+    },
+    {
+      "hash": "5cd758ee4f6c",
+      "id": "90efeb7bb2f0",
+      "line": 5,
+      "norm": "the system must enforce https for all external communication",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must enforce HTTPS for all external communication.",
+      "type": "MUST"
+    },
+    {
+      "hash": "811df3d8db7b",
+      "id": "f68e97dd597a",
+      "line": 6,
+      "norm": "audit events must be forwarded to the siem platform within 60 seconds",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "type": "MUST"
+    },
+    {
+      "hash": "98dddde14c2b",
+      "id": "dbe6938b4c6d",
+      "line": 4,
+      "norm": "every run must produce a deterministic output artifact",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Every run must produce a deterministic output artifact.",
+      "type": "MUST"
+    },
+    {
+      "hash": "aa1d332ae6ee",
+      "id": "fccbcb70686b",
+      "line": 2,
+      "norm": "the system must generate a compliance report on every build",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must generate a compliance report on every build.",
+      "type": "MUST"
+    },
+    {
+      "hash": "cc2fd3e21af0",
+      "id": "9f2b35c4bf29",
+      "line": 7,
+      "norm": "critical failures must be captured in a structured incident record",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Critical failures must be captured in a structured incident record.",
+      "type": "MUST"
+    },
+    {
+      "hash": "dbc6042e7874",
+      "id": "8d5bed1f9463",
+      "line": 3,
+      "norm": "all service-to-service calls must carry a signed jwt credential",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All service-to-service calls must carry a signed JWT credential.",
+      "type": "MUST"
+    }
+  ]
+}

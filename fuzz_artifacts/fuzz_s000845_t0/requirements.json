@@ -1,0 +1,84 @@
+{
+  "requirements": [
+    {
+      "hash": "261bdb8b71ea",
+      "id": "074ff0fcc217",
+      "line": 5,
+      "norm": "pagination must be supported for all list endpoints",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Pagination must be supported for all list endpoints.",
+      "type": "MUST"
+    },
+    {
+      "hash": "5978f5ae8a7a",
+      "id": "34c500bf0ecb",
+      "line": 8,
+      "norm": "transient errors must be retried automatically; permanent errors must be surfaced immediately",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Transient errors must be retried automatically; permanent errors must be surfaced immediately.",
+      "type": "MUST"
+    },
+    {
+      "hash": "785a6989e481",
+      "id": "bc2b67110a46",
+      "line": 2,
+      "norm": "the system must detect and block requests containing common attack payloads",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must detect and block requests containing common attack payloads.",
+      "type": "MUST"
+    },
+    {
+      "hash": "7b53989b03fd",
+      "id": "632cb3522992",
+      "line": 3,
+      "norm": "the engine must produce canonical json output with sorted keys",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine must produce canonical JSON output with sorted keys.",
+      "type": "MUST"
+    },
+    {
+      "hash": "7ddb75245582",
+      "id": "939f87bdfb3e",
+      "line": 7,
+      "norm": "deprecated endpoints must respond with a deprecation header and sunset date",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Deprecated endpoints must respond with a Deprecation header and sunset date.",
+      "type": "MUST"
+    },
+    {
+      "hash": "a30e8dcc8517",
+      "id": "7d7e9cd91120",
+      "line": 1,
+      "norm": "oauth 2.0 scopes must be validated on every resource access",
+      "ptr": "/",
+      "scope": "/",
+      "text": "OAuth 2.0 scopes must be validated on every resource access.",
+      "type": "MUST"
+    },
+    {
+      "hash": "ad273ddc219d",
+      "id": "fb95de039b7b",
+      "line": 6,
+      "norm": "failed authentication attempts must be rate-limited to prevent brute-force attacks",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Failed authentication attempts must be rate-limited to prevent brute-force attacks.",
+      "type": "MUST"
+    },
+    {
+      "hash": "c9b747f78f35",
+      "id": "921939464ead",
+      "line": 4,
+      "norm": "the system must scale horizontally to handle increased load without manual intervention",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must scale horizontally to handle increased load without manual intervention.",
+      "type": "MUST"
+    }
+  ]
+}

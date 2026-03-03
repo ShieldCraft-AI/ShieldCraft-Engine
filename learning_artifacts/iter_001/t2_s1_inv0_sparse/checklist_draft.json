@@ -1,0 +1,79 @@
+{
+  "items": [
+    {
+      "action": "Ensure This product requires authentication.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "low",
+      "confidence_meta": {
+        "justification": "heuristic_prose_keyword_match",
+        "source": "heuristic:prose"
+      },
+      "evidence": {
+        "quote": "This product requires authentication.",
+        "source": {
+          "line": 8364,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "f95d92da4ad2"
+      },
+      "id": "ca686a806012",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "This product requires authentication.",
+      "value": "This product requires authentication."
+    },
+    {
+      "action": "Complete instruction 'i.run_tests': pytest tests/",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'i.run_tests': pytest tests/",
+        "source": {
+          "line": 467,
+          "ptr": "/instructions/0"
+        }
+      },
+      "id": "028fa7a45bda",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'i.run_tests': pytest tests/",
+      "value": "Complete instruction 'i.run_tests': pytest tests/"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,44 @@
+{
+  "requirements": [
+    {
+      "hash": "811df3d8db7b",
+      "id": "f68e97dd597a",
+      "line": 1,
+      "norm": "audit events must be forwarded to the siem platform within 60 seconds",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "type": "MUST"
+    },
+    {
+      "hash": "a30e8dcc8517",
+      "id": "7d7e9cd91120",
+      "line": 2,
+      "norm": "oauth 2.0 scopes must be validated on every resource access",
+      "ptr": "/",
+      "scope": "/",
+      "text": "OAuth 2.0 scopes must be validated on every resource access.",
+      "type": "MUST"
+    },
+    {
+      "hash": "c9b747f78f35",
+      "id": "921939464ead",
+      "line": 4,
+      "norm": "the system must scale horizontally to handle increased load without manual intervention",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must scale horizontally to handle increased load without manual intervention.",
+      "type": "MUST"
+    },
+    {
+      "hash": "ed770e8a155a",
+      "id": "d1fe61b53b39",
+      "line": 3,
+      "norm": "the system must emit a heartbeat signal every 60 seconds during long-running operations",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must emit a heartbeat signal every 60 seconds during long-running operations.",
+      "type": "MUST"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "requirements": [
+    {
+      "hash": "0d20cc15d8cc",
+      "id": "c2f6066477f7",
+      "line": 1,
+      "norm": "the system must expose a /metrics endpoint in prometheus exposition format",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must expose a /metrics endpoint in Prometheus exposition format.",
+      "type": "MUST"
+    },
+    {
+      "hash": "1c818f7d9d6a",
+      "id": "cf07f51daef3",
+      "line": 5,
+      "norm": "all api calls must be logged with timestamp, caller identity, and response code",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All API calls must be logged with timestamp, caller identity, and response code.",
+      "type": "MUST"
+    },
+    {
+      "hash": "3906234d8b2b",
+      "id": "e311691689bb",
+      "line": 3,
+      "norm": "cache hit rates must be monitored and must not fall below 80",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Cache hit rates must be monitored and must not fall below 80%.",
+      "type": "MUST"
+    },
+    {
+      "hash": "d143c7f7f6c3",
+      "id": "465a572f215f",
+      "line": 4,
+      "norm": "the system must distinguish between client errors (4xx) and server errors (5xx",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must distinguish between client errors (4xx) and server errors (5xx).",
+      "type": "MUST"
+    },
+    {
+      "hash": "d6c348721dbd",
+      "id": "9be9102e4fae",
+      "line": 2,
+      "norm": "all mandatory requirements must be covered by checklist items",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All mandatory requirements must be covered by checklist items.",
+      "type": "MUST"
+    }
+  ]
+}

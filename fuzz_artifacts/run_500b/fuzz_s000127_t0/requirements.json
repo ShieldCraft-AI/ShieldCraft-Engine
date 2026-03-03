@@ -1,0 +1,74 @@
+{
+  "requirements": [
+    {
+      "hash": "0ac58628da84",
+      "id": "d90173727ffe",
+      "line": 4,
+      "norm": "authentication tokens must expire after 30 minutes of inactivity",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Authentication tokens must expire after 30 minutes of inactivity.",
+      "type": "MUST"
+    },
+    {
+      "hash": "1c818f7d9d6a",
+      "id": "cf07f51daef3",
+      "line": 6,
+      "norm": "all api calls must be logged with timestamp, caller identity, and response code",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All API calls must be logged with timestamp, caller identity, and response code.",
+      "type": "MUST"
+    },
+    {
+      "hash": "5b2fb11f0bd8",
+      "id": "a10efc3abaf2",
+      "line": 5,
+      "norm": "audit logs must be retained for a minimum of 90 days",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Audit logs must be retained for a minimum of 90 days.",
+      "type": "MUST"
+    },
+    {
+      "hash": "656360b648c0",
+      "id": "755a13e51caa",
+      "line": 2,
+      "norm": "the engine must complete spec validation in under 2 seconds",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine must complete spec validation in under 2 seconds.",
+      "type": "MUST"
+    },
+    {
+      "hash": "7c68eecb6e05",
+      "id": "378a174560c1",
+      "line": 7,
+      "norm": "data subjects must be able to request deletion of their data within 30 days",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Data subjects must be able to request deletion of their data within 30 days.",
+      "type": "MUST"
+    },
+    {
+      "hash": "c9b747f78f35",
+      "id": "921939464ead",
+      "line": 1,
+      "norm": "the system must scale horizontally to handle increased load without manual intervention",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must scale horizontally to handle increased load without manual intervention.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f9eb91347686",
+      "id": "f7803b7e3275",
+      "line": 3,
+      "norm": "all data written to disk must be encrypted at rest using aes-256",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All data written to disk must be encrypted at rest using AES-256.",
+      "type": "MUST"
+    }
+  ]
+}

@@ -129,34 +129,176 @@ def run_self_host(spec_file, schema_path, emit_preview=None, dry_run=False):
             return items
 
         pre_items = _scan(spec, "")
+        # Annotate each item with RFC 2119 modality, confidence, and priority
+        # before any enrichment passes so all downstream functions see them.
+        try:
+            from shieldcraft.services.spec.modality import (
+                classify_modality,
+                modality_to_confidence,
+                modality_to_priority,
+            )
+            for _it in pre_items:
+                _tv = _it.get("text") or ""
+                _mod = classify_modality(_tv)
+                _it["modality"] = _mod
+                _it["confidence"] = modality_to_confidence(_mod)
+                _it["priority"] = modality_to_priority(_mod)
+        except Exception:
+            # Fallback: preserve legacy binary promotion if modality import fails
+            _STRONG_NORM = {"must", "must not", "never", "refuse", "unsafe"}
+            for _it in pre_items:
+                _tv = (_it.get("text") or "").lower()
+                if any(k in _tv for k in _STRONG_NORM):
+                    _it["confidence"] = "high"
+
+        # Decompose compound normative sentences into atomic obligations.
+        # A sentence expressing two independent MUST clauses becomes two items,
+        # each with its own unique ptr — preserving audit trail atomicity.
+        try:
+            from shieldcraft.services.spec.clause_splitter import split_obligations
+            _expanded: list = []
+            for _it in pre_items:
+                _splits = split_obligations(_it.get("text", ""), _it.get("ptr", ""))
+                if len(_splits) == 1:
+                    _expanded.append(_it)
+                    continue
+                for _clause_text, _clause_ptr in _splits:
+                    if not _clause_text.strip():
+                        continue
+                    _hid = hashlib.sha256((_clause_ptr + ":" + _clause_text).encode()).hexdigest()[:12]
+                    _child = dict(_it)  # inherit modality/confidence/priority from parent
+                    _child["id"] = _hid
+                    _child["ptr"] = _clause_ptr
+                    _child["text"] = _clause_text
+                    _child["value"] = _clause_text
+                    _expanded.append(_child)
+            pre_items = _expanded
+        except Exception:
+            pass  # clause splitter is non-critical; keep original items
         # Keep a copy of the original pre-scan (prior to interpretation)
         original_pre_scan = list(pre_items) if pre_items else []
-        # Interpret the original raw text too (meaning-first interpretation)
+        # For structured (JSON/dict) specs: skip the raw-text interpreter (which
+        # generates structural tokens like `{`, `}`, `],` as junk items) and
+        # instead use DSL semantic templates that produce well-formed imperative items.
         try:
-            from shieldcraft.interpreter import interpret_spec
+            with open(spec_file, 'r', encoding='utf-8') as sf:
+                raw_text = sf.read()
+        except (IOError, OSError):
+            raw_text = None
+        _is_json_spec = bool(raw_text and raw_text.strip()[:1] in ('{', '['))
+        if _is_json_spec:
+            # DSL semantic item generator — replaces interpreter for structured specs.
+            def _dsl_items(s: dict) -> list:
+                """Generate meaningful imperative items from DSL structural fields."""
+                result = []
+                seen_ptrs = {it.get('ptr') for it in pre_items}
+                def _item(ptr, text, conf="medium"):
+                    if ptr in seen_ptrs:
+                        return None
+                    hid = hashlib.sha256((ptr + ":" + text).encode()).hexdigest()[:12]
+                    return {"id": hid, "ptr": ptr, "text": text, "value": text, "confidence": conf}
+                # invariants
+                for i, inv in enumerate(s.get("invariants", [])):
+                    inv_id = inv.get("id", f"inv.{i}")
+                    rule = inv.get("rule") or inv.get("condition") or ""
+                    text = f"Verify that invariant '{inv_id}' holds: {rule}" if rule else f"Verify invariant '{inv_id}'."
+                    it = _item(f"/invariants/{i}", text, "high")
+                    if it:
+                        result.append(it)
+                # sections without normative description
+                for i, sec in enumerate(s.get("sections", [])):
+                    sec_id = sec.get("id") or sec.get("name") or f"section_{i}"
+                    desc = sec.get("description") or ""
+                    if desc and any(w in desc.lower() for w in ("must", "never", "requires", "should", "refuse")):
+                        continue  # _scan already produced a more specific item
+                    if desc:
+                        # Include the description so completeness checks can match it
+                        text = f"Confirm section '{sec_id}': {desc}"
+                    else:
+                        tasks = sec.get("tasks") or []
+                        text = f"Confirm section '{sec_id}' is complete with {len(tasks)} task(s)."
+                    it = _item(f"/sections/{i}", text, "medium")
+                    if it:
+                        result.append(it)
+                # agents
+                for i, agent in enumerate(s.get("agents", [])):
+                    agent_id = agent.get("id", f"agent.{i}")
+                    role = agent.get("role") or ""
+                    mandatory = agent.get("mandatory", False)
+                    qualifier = " (mandatory)" if mandatory else ""
+                    text = f"Confirm agent '{agent_id}' fulfils the '{role}' role{qualifier}."
+                    it = _item(f"/agents/{i}", text, "high" if mandatory else "medium")
+                    if it:
+                        result.append(it)
+                # artifact_contract
+                for i, art in enumerate((s.get("artifact_contract") or {}).get("artifacts", [])):
+                    art_id = art.get("id", f"artifact.{i}")
+                    prov = art.get("provenance") or ""
+                    canonical = art.get("canonical_hash", False)
+                    hash_note = " with canonical hash verification" if canonical else ""
+                    text = f"Verify artifact '{art_id}' is produced by '{prov}'{hash_note}."
+                    it = _item(f"/artifact_contract/artifacts/{i}", text, "high")
+                    if it:
+                        result.append(it)
+                # execution steps
+                for i, step in enumerate((s.get("execution") or {}).get("steps", [])):
+                    step_id = step.get("id", f"step.{i}")
+                    cmd = step.get("command") or ""
+                    text = f"Execute step '{step_id}': run '{cmd}' and confirm it exits successfully."
+                    it = _item(f"/execution/steps/{i}", text, "high")
+                    if it:
+                        result.append(it)
+                # instructions
+                for i, instr in enumerate(s.get("instructions", [])):
+                    instr_id = instr.get("id", f"instruction.{i}")
+                    steps = instr.get("steps") or []
+                    step_text = steps[0] if steps else "(no steps)"
+                    text = f"Complete instruction '{instr_id}': {step_text}"
+                    it = _item(f"/instructions/{i}", text, "high")
+                    if it:
+                        result.append(it)
+                # codegen targets
+                for i, tgt in enumerate(s.get("codegen_targets", [])):
+                    name = tgt.get("name", f"target.{i}")
+                    lang = tgt.get("language") or ""
+                    text = f"Confirm codegen target '{name}' produces valid {lang} output."
+                    it = _item(f"/codegen_targets/{i}", text, "medium")
+                    if it:
+                        result.append(it)
+                # determinism block
+                det = s.get("determinism") or {}
+                if det.get("canonical_json", False):
+                    it = _item("/determinism", "Verify canonical JSON build determinism by comparing repeated build outputs.", "high")
+                    if it:
+                        result.append(it)
+                return result
+            dsl = _dsl_items(spec)
+            seen_ids = {it.get('id') for it in pre_items}
+            for it in dsl:
+                if it.get('id') not in seen_ids:
+                    pre_items.append(it)
+                    seen_ids.add(it.get('id'))
+        else:
+            # Prose spec: run the interpreter on raw text (not JSON dump)
             try:
-                with open(spec_file, 'r', encoding='utf-8') as sf:
-                    raw_text = sf.read()
-            except (IOError, OSError):
-                raw_text = None
-            interp = interpret_spec(raw_text or json.dumps(spec, sort_keys=True))
-            # Convert interpreter ChecklistItem->pre_items shape and merge deterministically
-            interp_items = []
-            seen_hashes = {itm.get('id') for itm in pre_items}
-            for it in interp:
-                if it.get('id') in seen_hashes:
-                    continue
-                interp_items.append({
-                    "id": it.get('id'),
-                    "ptr": it.get('evidence_ref', {}).get('ptr') or '/',
-                    "text": it.get('claim'),
-                    "value": it.get('claim'),
-                    "confidence": it.get('confidence', 'low')
-                })
-            # deterministic extend
-            pre_items.extend(interp_items)
-        except (ValueError, TypeError, ImportError):
-            interp = []
+                from shieldcraft.interpreter import interpret_spec
+                interp = interpret_spec(raw_text or "")
+                interp_items = []
+                seen_hashes = {itm.get('id') for itm in pre_items}
+                for it in interp:
+                    if it.get('id') in seen_hashes:
+                        continue
+                    claim = it.get('claim') or ""
+                    interp_items.append({
+                        "id": it.get('id'),
+                        "ptr": it.get('evidence_ref', {}).get('ptr') or '/',
+                        "text": claim,
+                        "value": claim,
+                        "confidence": it.get('confidence', 'low')
+                    })
+                pre_items.extend(interp_items)
+            except (ValueError, TypeError, ImportError):
+                pass
 
         if pre_items:
             from shieldcraft.services.guidance.checklist import (

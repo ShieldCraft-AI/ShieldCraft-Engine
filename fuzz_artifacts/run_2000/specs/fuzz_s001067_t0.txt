@@ -1,0 +1,6 @@
+API responses must include a request-id header for traceability.
+Spec changes must be accompanied by a version bump.
+Transient errors must be retried automatically; permanent errors must be surfaced immediately.
+Memory usage must not exceed the configured limit under peak throughput.
+The pipeline requires a passing sync before finalizing.
+SQL queries must use parameterised statements to prevent injection attacks.

@@ -1,0 +1,34 @@
+{
+  "requirements": [
+    {
+      "hash": "20e337d88058",
+      "id": "13056e5e78ce",
+      "line": 1,
+      "norm": "background jobs must not consume more than 20% of available cpu",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Background jobs must not consume more than 20% of available CPU.",
+      "type": "MUST"
+    },
+    {
+      "hash": "5008107bc746",
+      "id": "4bd399d495b1",
+      "line": 2,
+      "norm": "all database writes must be wrapped in a transaction with rollback on failure",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All database writes must be wrapped in a transaction with rollback on failure.",
+      "type": "MUST"
+    },
+    {
+      "hash": "c5711b0238cf",
+      "id": "8c81dc7ebfd1",
+      "line": 3,
+      "norm": "all public api endpoints must be versioned",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All public API endpoints must be versioned.",
+      "type": "MUST"
+    }
+  ]
+}

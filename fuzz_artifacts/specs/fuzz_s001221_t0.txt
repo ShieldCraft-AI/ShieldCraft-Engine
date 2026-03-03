@@ -1,0 +1,6 @@
+Audit logs must be retained for a minimum of 90 days.
+The system must shed load gracefully when throughput exceeds capacity.
+Slow query logs must be enabled and reviewed weekly.
+The engine must validate all input data against the canonical schema before processing.
+Cache hit rates must be monitored and must not fall below 80%.
+Every build must pass all unit tests before being promoted.

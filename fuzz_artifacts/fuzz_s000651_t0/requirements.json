@@ -1,0 +1,74 @@
+{
+  "requirements": [
+    {
+      "hash": "0dbd0a2e0ec2",
+      "id": "42ea0599cfe4",
+      "line": 2,
+      "norm": "metrics must be exported to the configured observability backend every 30 seconds",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Metrics must be exported to the configured observability backend every 30 seconds.",
+      "type": "MUST"
+    },
+    {
+      "hash": "1c818f7d9d6a",
+      "id": "cf07f51daef3",
+      "line": 6,
+      "norm": "all api calls must be logged with timestamp, caller identity, and response code",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All API calls must be logged with timestamp, caller identity, and response code.",
+      "type": "MUST"
+    },
+    {
+      "hash": "4d802b11a4cf",
+      "id": "737defaf2548",
+      "line": 1,
+      "norm": "the system must reject payloads exceeding the configured size limit",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must reject payloads exceeding the configured size limit.",
+      "type": "MUST"
+    },
+    {
+      "hash": "6f8d6eebb1bd",
+      "id": "92b1f9b73a0a",
+      "line": 3,
+      "norm": "the system must never store plaintext passwords",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must never store plaintext passwords.",
+      "type": "MUST"
+    },
+    {
+      "hash": "ca59f9edb664",
+      "id": "8fdb78694fb2",
+      "line": 4,
+      "norm": "sensitive fields must be redacted from all log output",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Sensitive fields must be redacted from all log output.",
+      "type": "MUST"
+    },
+    {
+      "hash": "d6c348721dbd",
+      "id": "9be9102e4fae",
+      "line": 7,
+      "norm": "all mandatory requirements must be covered by checklist items",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All mandatory requirements must be covered by checklist items.",
+      "type": "MUST"
+    },
+    {
+      "hash": "fd71fdf7563f",
+      "id": "205f5265da19",
+      "line": 5,
+      "norm": "the system must emit a counter metric for each distinct error type",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must emit a counter metric for each distinct error type.",
+      "type": "MUST"
+    }
+  ]
+}

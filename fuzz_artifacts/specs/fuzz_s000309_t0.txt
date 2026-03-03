@@ -1,0 +1,3 @@
+All database writes must be wrapped in a transaction with rollback on failure.
+All API calls must be logged with timestamp, caller identity, and response code.
+Governance contracts must be honoured at all times.

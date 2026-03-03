@@ -1,0 +1,64 @@
+{
+  "requirements": [
+    {
+      "hash": "1c818f7d9d6a",
+      "id": "cf07f51daef3",
+      "line": 6,
+      "norm": "all api calls must be logged with timestamp, caller identity, and response code",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All API calls must be logged with timestamp, caller identity, and response code.",
+      "type": "MUST"
+    },
+    {
+      "hash": "5008107bc746",
+      "id": "4bd399d495b1",
+      "line": 5,
+      "norm": "all database writes must be wrapped in a transaction with rollback on failure",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All database writes must be wrapped in a transaction with rollback on failure.",
+      "type": "MUST"
+    },
+    {
+      "hash": "785a6989e481",
+      "id": "bc2b67110a46",
+      "line": 2,
+      "norm": "the system must detect and block requests containing common attack payloads",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must detect and block requests containing common attack payloads.",
+      "type": "MUST"
+    },
+    {
+      "hash": "892f2cfe26b3",
+      "id": "4fbd169ca74e",
+      "line": 1,
+      "norm": "penetration testing must be performed at least once per quarter",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Penetration testing must be performed at least once per quarter.",
+      "type": "MUST"
+    },
+    {
+      "hash": "8afb0a822631",
+      "id": "bd5d060d3df0",
+      "line": 4,
+      "norm": "health check endpoints must respond within 200 ms",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Health check endpoints must respond within 200 ms.",
+      "type": "MUST"
+    },
+    {
+      "hash": "a116f169477f",
+      "id": "6cdde9a7a294",
+      "line": 3,
+      "norm": "api responses must include a request-id header for traceability",
+      "ptr": "/",
+      "scope": "/",
+      "text": "API responses must include a request-id header for traceability.",
+      "type": "MUST"
+    }
+  ]
+}

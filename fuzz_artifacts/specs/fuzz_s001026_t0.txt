@@ -1,0 +1,6 @@
+Audit logs must be retained for a minimum of 90 days.
+Database connections must be pooled and must not exceed the configured maximum.
+The system must emit a counter metric for each distinct error type.
+Every change to the spec must be reviewed and approved before deployment.
+The API must return HTTP 400 for malformed request bodies.
+Batch operations must not block the main request thread.

@@ -1,0 +1,7 @@
+All data written to disk must be encrypted at rest using AES-256.
+Governance contracts must be honoured at all times.
+The system must scale horizontally to handle increased load without manual intervention.
+The system must enforce authentication on every API request.
+The system must not transfer personal data outside the approved regions.
+Errors in background jobs must not silently fail; they must be recorded and alerted.
+Recovery procedures must be documented and tested for each critical error scenario.

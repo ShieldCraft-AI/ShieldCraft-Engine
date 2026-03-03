@@ -1,0 +1,7 @@
+The system must revoke all sessions on password change.
+All public API endpoints must be versioned.
+Session identifiers must be regenerated after privilege escalation.
+The system must reject payloads exceeding the configured size limit.
+Data subjects must be able to request deletion of their data within 30 days.
+Audit events must be forwarded to the SIEM platform within 60 seconds.
+The system must emit a heartbeat signal every 60 seconds during long-running operations.

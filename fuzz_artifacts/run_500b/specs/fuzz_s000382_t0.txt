@@ -1,0 +1,4 @@
+Health check endpoints must respond within 200 ms.
+The API must return HTTP 400 for malformed request bodies.
+Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.
+The system must provide a correlation ID that links logs, traces, and metrics for a single request.

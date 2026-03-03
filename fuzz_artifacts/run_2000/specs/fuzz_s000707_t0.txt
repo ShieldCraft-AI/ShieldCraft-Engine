@@ -1,0 +1,8 @@
+The system must retry failed operations up to three times with exponential backoff.
+Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.
+The system must emit an alert when error rate exceeds 1% over a 5-minute window.
+The system must detect and block requests containing common attack payloads.
+The retention policy must automatically purge expired personal data.
+The system must provide a human-readable explanation for every error code.
+The system must enforce authentication on every API request.
+The system must apply the principle of least privilege to all service accounts.

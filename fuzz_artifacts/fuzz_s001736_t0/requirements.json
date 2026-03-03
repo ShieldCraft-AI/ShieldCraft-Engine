@@ -1,0 +1,54 @@
+{
+  "requirements": [
+    {
+      "hash": "69b376d60e31",
+      "id": "046972df5c38",
+      "line": 1,
+      "norm": "the api must enforce rate limits and return http 429 when exceeded",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The API must enforce rate limits and return HTTP 429 when exceeded.",
+      "type": "MUST"
+    },
+    {
+      "hash": "7dcbcd3c57b5",
+      "id": "566e3a8fcafd",
+      "line": 2,
+      "norm": "the system must process 99% of requests within 500 ms under normal load",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must process 99% of requests within 500 ms under normal load.",
+      "type": "MUST"
+    },
+    {
+      "hash": "9eb9113990eb",
+      "id": "315134fc8412",
+      "line": 5,
+      "norm": "the system must apply the principle of least privilege to all service accounts",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must apply the principle of least privilege to all service accounts.",
+      "type": "MUST"
+    },
+    {
+      "hash": "a116f169477f",
+      "id": "6cdde9a7a294",
+      "line": 3,
+      "norm": "api responses must include a request-id header for traceability",
+      "ptr": "/",
+      "scope": "/",
+      "text": "API responses must include a request-id header for traceability.",
+      "type": "MUST"
+    },
+    {
+      "hash": "de648385b432",
+      "id": "93c4babd1c62",
+      "line": 4,
+      "norm": "the engine shall reject requests that lack a valid session token",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine shall reject requests that lack a valid session token.",
+      "type": "MUST"
+    }
+  ]
+}

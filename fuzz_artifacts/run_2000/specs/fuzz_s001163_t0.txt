@@ -1,0 +1,6 @@
+Metrics must be exported to the configured observability backend every 30 seconds.
+Anonymised data must be irreversibly de-identified.
+Session identifiers must be regenerated after privilege escalation.
+Spec changes must be accompanied by a version bump.
+The system must revoke all sessions on password change.
+The system must enforce authentication on every API request.

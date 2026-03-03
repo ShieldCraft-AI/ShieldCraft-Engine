@@ -1,0 +1,34 @@
+{
+  "requirements": [
+    {
+      "hash": "0ac58628da84",
+      "id": "d90173727ffe",
+      "line": 3,
+      "norm": "authentication tokens must expire after 30 minutes of inactivity",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Authentication tokens must expire after 30 minutes of inactivity.",
+      "type": "MUST"
+    },
+    {
+      "hash": "4d802b11a4cf",
+      "id": "737defaf2548",
+      "line": 1,
+      "norm": "the system must reject payloads exceeding the configured size limit",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must reject payloads exceeding the configured size limit.",
+      "type": "MUST"
+    },
+    {
+      "hash": "dbc6042e7874",
+      "id": "8d5bed1f9463",
+      "line": 2,
+      "norm": "all service-to-service calls must carry a signed jwt credential",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All service-to-service calls must carry a signed JWT credential.",
+      "type": "MUST"
+    }
+  ]
+}

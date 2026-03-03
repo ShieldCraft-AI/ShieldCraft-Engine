@@ -1,0 +1,84 @@
+{
+  "requirements": [
+    {
+      "hash": "0d20cc15d8cc",
+      "id": "c2f6066477f7",
+      "line": 1,
+      "norm": "the system must expose a /metrics endpoint in prometheus exposition format",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must expose a /metrics endpoint in Prometheus exposition format.",
+      "type": "MUST"
+    },
+    {
+      "hash": "0ea8fee5873b",
+      "id": "7cb7976adb12",
+      "line": 3,
+      "norm": "the pipeline requires a passing sync before finalizing",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The pipeline requires a passing sync before finalizing.",
+      "type": "MUST"
+    },
+    {
+      "hash": "373d76ffaaae",
+      "id": "f74b62ac15dc",
+      "line": 8,
+      "norm": "the system must produce a status report when any step exits with a non-zero code",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must produce a status report when any step exits with a non-zero code.",
+      "type": "MUST"
+    },
+    {
+      "hash": "4d802b11a4cf",
+      "id": "737defaf2548",
+      "line": 2,
+      "norm": "the system must reject payloads exceeding the configured size limit",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must reject payloads exceeding the configured size limit.",
+      "type": "MUST"
+    },
+    {
+      "hash": "811df3d8db7b",
+      "id": "f68e97dd597a",
+      "line": 7,
+      "norm": "audit events must be forwarded to the siem platform within 60 seconds",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "type": "MUST"
+    },
+    {
+      "hash": "919142341496",
+      "id": "26818021059f",
+      "line": 6,
+      "norm": "marketing communications must include an unsubscribe mechanism",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Marketing communications must include an unsubscribe mechanism.",
+      "type": "MUST"
+    },
+    {
+      "hash": "a72c50a1e5ec",
+      "id": "6c25c052d792",
+      "line": 5,
+      "norm": "the engine must complete within the configured execution timeout",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine must complete within the configured execution timeout.",
+      "type": "MUST"
+    },
+    {
+      "hash": "c9b747f78f35",
+      "id": "921939464ead",
+      "line": 4,
+      "norm": "the system must scale horizontally to handle increased load without manual intervention",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must scale horizontally to handle increased load without manual intervention.",
+      "type": "MUST"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "checklist": {
+    "blocking_reasons": [],
+    "confidence_level": "low",
+    "emitted": true,
+    "events": [
+      {
+        "evidence": null,
+        "gate_id": "G14_SELFHOST_INTERNAL_ERROR_RETURN",
+        "message": "sync_not_performed",
+        "outcome": "DIAGNOSTIC",
+        "phase": "self_host"
+      }
+    ],
+    "items": [
+      {
+        "meta": {
+          "evidence": null,
+          "gate": "G14_SELFHOST_INTERNAL_ERROR_RETURN",
+          "phase": "self_host"
+        },
+        "ptr": "/",
+        "role": "PRIMARY_CAUSE",
+        "severity": "medium",
+        "text": "G14_SELFHOST_INTERNAL_ERROR_RETURN: sync_not_performed"
+      },
+      {
+        "meta": {
+          "exception": "sync_not_performed"
+        },
+        "ptr": "/",
+        "role": "INFORMATIONAL",
+        "severity": "high",
+        "text": "internal_exception: sync_not_performed"
+      }
+    ],
+    "meta": {
+      "checklist_quality": 100
+    },
+    "primary_outcome": "DIAGNOSTIC"
+  },
+  "emitted": true,
+  "error": {
+    "message": "sync_not_performed",
+    "type": "RuntimeError"
+  },
+  "primary_outcome": "DIAGNOSTIC",
+  "refusal": false
+}

@@ -1,0 +1,5 @@
+The system must expose a /metrics endpoint in Prometheus exposition format.
+All mandatory requirements must be covered by checklist items.
+Cache hit rates must be monitored and must not fall below 80%.
+The system must distinguish between client errors (4xx) and server errors (5xx).
+All API calls must be logged with timestamp, caller identity, and response code.

@@ -1,0 +1,74 @@
+{
+  "requirements": [
+    {
+      "hash": "373d76ffaaae",
+      "id": "f74b62ac15dc",
+      "line": 4,
+      "norm": "the system must produce a status report when any step exits with a non-zero code",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must produce a status report when any step exits with a non-zero code.",
+      "type": "MUST"
+    },
+    {
+      "hash": "59eb7be940c3",
+      "id": "2fed5db57b61",
+      "line": 1,
+      "norm": "errors must be reported with structured error codes",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Errors must be reported with structured error codes.",
+      "type": "MUST"
+    },
+    {
+      "hash": "73929a5e40df",
+      "id": "b2d3cb1f699c",
+      "line": 2,
+      "norm": "the engine must validate all input data against the canonical schema before processing",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine must validate all input data against the canonical schema before processing.",
+      "type": "MUST"
+    },
+    {
+      "hash": "785a6989e481",
+      "id": "bc2b67110a46",
+      "line": 3,
+      "norm": "the system must detect and block requests containing common attack payloads",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must detect and block requests containing common attack payloads.",
+      "type": "MUST"
+    },
+    {
+      "hash": "93a99d127258",
+      "id": "e44e9878433f",
+      "line": 6,
+      "norm": "encryption keys must be rotated on a defined schedule",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Encryption keys must be rotated on a defined schedule.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bb6f3be057dd",
+      "id": "1a3efda84087",
+      "line": 7,
+      "norm": "security headers (csp, hsts, x-frame-options) must be set on all http responses",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.",
+      "type": "MUST"
+    },
+    {
+      "hash": "c6bbec9083d8",
+      "id": "096af934c3ea",
+      "line": 5,
+      "norm": "the system must enforce authentication on every api request",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must enforce authentication on every API request.",
+      "type": "MUST"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Log levels must be configurable at runtime without a service restart.
+Policy violations must trigger an automated alert to the governance team.
+The system must enforce HTTPS for all external communication.
+All checklist items must reference a requirement identifier.
+Health check endpoints must respond within 200 ms.
+Deprecated endpoints must respond with a Deprecation header and sunset date.
+Every run must produce a deterministic output artifact.
+Errors must be reported with structured error codes.

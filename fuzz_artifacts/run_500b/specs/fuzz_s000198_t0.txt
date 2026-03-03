@@ -1,0 +1,8 @@
+Secrets must never be committed to version control.
+All data written to disk must be encrypted at rest using AES-256.
+Transient errors must be retried automatically; permanent errors must be surfaced immediately.
+The system must emit an alert when error rate exceeds 1% over a 5-minute window.
+Cookies must be classified and disclosed in the privacy notice.
+Failed authentication attempts must be rate-limited to prevent brute-force attacks.
+Input validation must be performed server-side for all user-supplied values.
+The system must generate a compliance report on every build.

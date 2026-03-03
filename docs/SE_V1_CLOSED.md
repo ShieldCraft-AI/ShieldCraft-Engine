@@ -1,3 +1,5 @@
+> **ARCHIVED** — This document records completed work and is preserved for historical reference.
+
 **SE v1 Contract Freeze**
 
 Date: 2025-12-15

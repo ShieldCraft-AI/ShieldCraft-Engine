@@ -1,0 +1,84 @@
+{
+  "requirements": [
+    {
+      "hash": "1b2fbbf011e3",
+      "id": "a127a8b5d627",
+      "line": 1,
+      "norm": "the system must retry failed operations up to three times with exponential backoff",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must retry failed operations up to three times with exponential backoff.",
+      "type": "MUST"
+    },
+    {
+      "hash": "5b4793548b83",
+      "id": "848b205fbf8d",
+      "line": 3,
+      "norm": "the system must emit an alert when error rate exceeds 1% over a 5-minute window",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must emit an alert when error rate exceeds 1% over a 5-minute window.",
+      "type": "MUST"
+    },
+    {
+      "hash": "785a6989e481",
+      "id": "bc2b67110a46",
+      "line": 4,
+      "norm": "the system must detect and block requests containing common attack payloads",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must detect and block requests containing common attack payloads.",
+      "type": "MUST"
+    },
+    {
+      "hash": "9eb9113990eb",
+      "id": "315134fc8412",
+      "line": 8,
+      "norm": "the system must apply the principle of least privilege to all service accounts",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must apply the principle of least privilege to all service accounts.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bb6f3be057dd",
+      "id": "1a3efda84087",
+      "line": 2,
+      "norm": "security headers (csp, hsts, x-frame-options) must be set on all http responses",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bf44069d1a18",
+      "id": "b3674495c56b",
+      "line": 6,
+      "norm": "the system must provide a human-readable explanation for every error code",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must provide a human-readable explanation for every error code.",
+      "type": "MUST"
+    },
+    {
+      "hash": "c6bbec9083d8",
+      "id": "096af934c3ea",
+      "line": 7,
+      "norm": "the system must enforce authentication on every api request",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must enforce authentication on every API request.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f2c8ae4de55c",
+      "id": "c252d816dcbf",
+      "line": 5,
+      "norm": "the retention policy must automatically purge expired personal data",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The retention policy must automatically purge expired personal data.",
+      "type": "MUST"
+    }
+  ]
+}

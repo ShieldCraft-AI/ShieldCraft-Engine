@@ -1,0 +1,8 @@
+The system must pre-warm caches on startup to avoid cold-start latency.
+All dependencies must be scanned for known vulnerabilities before each release.
+The system must emit an alert when error rate exceeds 1% over a 5-minute window.
+Memory usage must not exceed the configured limit under peak throughput.
+The system must process 99% of requests within 500 ms under normal load.
+The system must not transfer personal data outside the approved regions.
+Distributed traces must be propagated across all service calls.
+The pipeline requires a passing sync before finalizing.

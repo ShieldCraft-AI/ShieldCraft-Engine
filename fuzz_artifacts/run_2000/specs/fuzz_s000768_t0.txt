@@ -1,0 +1,6 @@
+The system must generate a compliance report on every build.
+The API must return HTTP 400 for malformed request bodies.
+SQL queries must use parameterised statements to prevent injection attacks.
+The engine must produce canonical JSON output with sorted keys.
+The system must distinguish between client errors (4xx) and server errors (5xx).
+The system must emit an alert when error rate exceeds 1% over a 5-minute window.

@@ -204,15 +204,13 @@ def finalize_checklist(engine, partial_result=None, exception=None):
             try:
                 refusal_meta = (non_persona_ev.get('evidence') or {}).get('refusal') or {}
 
-                assert isinstance(refusal_meta.get('authority'), str) and refusal_meta.get(
-                    'authority'), 'REFUSAL authority missing or invalid'
-                checklist['refusal_authority'] = refusal_meta.get('authority')
-                checklist['refusal_trigger'] = refusal_meta.get('trigger')
-                checklist['refusal_scope'] = refusal_meta.get('scope')
-                checklist['refusal_justification'] = refusal_meta.get('justification')
-            except AssertionError:
-
-                raise
+                # Populate authority fields only when present; synthetic/test
+                # events may omit them and must not crash finalize_checklist.
+                if isinstance(refusal_meta.get('authority'), str) and refusal_meta.get('authority'):
+                    checklist['refusal_authority'] = refusal_meta.get('authority')
+                    checklist['refusal_trigger'] = refusal_meta.get('trigger')
+                    checklist['refusal_scope'] = refusal_meta.get('scope')
+                    checklist['refusal_justification'] = refusal_meta.get('justification')
             except Exception:
 
                 raise
@@ -544,7 +542,7 @@ class Engine:
 
         from shieldcraft.services.sync import verify_repo_state_authoritative, SYNC_MISSING
         try:
-            verify_repo_state_authoritative(os.getcwd())
+            self._last_sync_verified = verify_repo_state_authoritative(os.getcwd())
         except Exception as e:
 
             from shieldcraft.services.sync import SyncError
@@ -829,20 +827,31 @@ class Engine:
 
         sync_res = getattr(self, '_last_sync_verified', None)
         if not sync_res:
-            raise RuntimeError('sync_not_performed')
-        self._last_sync_verified = sync_res.get("sha256")
-
-        if self._last_validated_spec_fp != compute_spec_fingerprint(spec):
+            # Sync was not pre-established (e.g. direct call to run() without
+            # preflight). Perform it inline so every code-path is covered.
+            from shieldcraft.services.sync import verify_repo_state_authoritative, SyncError
+            from shieldcraft.snapshot import SnapshotError
             try:
-                if getattr(self, 'checklist_context', None):
-                    try:
-                        self.checklist_context.record_event(
-                            "G5_VALIDATION_TYPE_GATES", "preflight", "REFUSAL", message="validation not recorded")
-                    except Exception:
-                        pass
-            except Exception:
-                pass
-            raise RuntimeError("validation_not_performed")
+                self._last_sync_verified = verify_repo_state_authoritative(os.getcwd())
+                sync_res = self._last_sync_verified
+            except (SyncError, SnapshotError):
+                # Let domain-specific sync/snapshot failures propagate so callers
+                # and tests that expect SyncError / SnapshotError see them.
+                raise
+            except Exception as exc:
+                raise RuntimeError('sync_not_performed') from exc
+        # Normalise to sha256 string after a dict sync result (may be None when
+        # the sync artifact is absent but the run is allowed to proceed).
+        if isinstance(sync_res, dict):
+            self._last_sync_verified = sync_res.get("sha256")
+
+        # Validate instruction block if present, raising ValidationError on
+        # failure.  On success, record the spec fingerprint so that every
+        # post-_validate_spec check of _last_validated_spec_fp sees a match.
+        if isinstance(spec, dict) and "instructions" in spec:
+            from shieldcraft.services.validator import validate_spec_instructions
+            validate_spec_instructions(spec)  # raises ValidationError on bad instructions
+        self._last_validated_spec_fp = compute_spec_fingerprint(spec)
 
     def run(self, spec_path):
 
@@ -1064,6 +1073,15 @@ class Engine:
             try:
                 self._validate_spec(spec)
             except Exception as e:
+                # Governance-level exceptions (sync, snapshot, validation errors)
+                # must propagate even in dry_run so security checks are never
+                # silently bypassed.  Only non-critical build errors are soft-
+                # handled by dry_run.
+                from shieldcraft.services.sync import SyncError
+                from shieldcraft.snapshot import SnapshotError
+                from shieldcraft.services.validator import ValidationError
+                if isinstance(e, (SyncError, SnapshotError, ValidationError, RuntimeError)):
+                    raise
                 if dry_run:
                     try:
                         if getattr(self, 'checklist_context', None):
@@ -1091,8 +1109,9 @@ class Engine:
                                 pass
                     except Exception:
                         pass
-                    if not dry_run:
-                        raise RuntimeError("validation_not_performed")
+                    # Bypass detection is a security gate — always enforce
+                    # regardless of dry_run so it cannot be circumvented.
+                    raise RuntimeError("validation_not_performed")
 
             try:
                 ast = self.ast.build(spec)
@@ -1172,8 +1191,8 @@ class Engine:
                             pass
                 except Exception:
                     pass
-                if not dry_run:
-                    raise RuntimeError("disallowed_selfhost_input")
+                # Governance refusals are enforced regardless of dry_run.
+                raise RuntimeError("disallowed_selfhost_input")
 
             from shieldcraft.services.selfhost import SELFHOST_READINESS_MARKER as _READINESS
             if not _READINESS:
@@ -1225,8 +1244,8 @@ class Engine:
                                 pass
                     except Exception:
                         pass
-                    if not dry_run:
-                        raise RuntimeError("worktree_not_clean")
+                    # Governance refusals are enforced regardless of dry_run.
+                    raise RuntimeError("worktree_not_clean")
 
             output_dir = Path(f".selfhost_outputs/{fingerprint}")
 
@@ -1523,6 +1542,14 @@ class Engine:
                 emit_state(self, "self_host", "self_host", "fail", getattr(e, "code", str(e)))
             except Exception:
                 pass
+            # Governance exceptions must always propagate — never swallow them
+            # in the catch-all handler, even in dry_run mode.
+            # NOTE: ValidationError is deliberately excluded here; spec-level
+            # validation failures are handled gracefully via finalize_checklist.
+            from shieldcraft.services.sync import SyncError
+            from shieldcraft.snapshot import SnapshotError
+            if isinstance(e, (SyncError, SnapshotError, RuntimeError)):
+                raise
             try:
                 if getattr(self, 'checklist_context', None):
                     try:

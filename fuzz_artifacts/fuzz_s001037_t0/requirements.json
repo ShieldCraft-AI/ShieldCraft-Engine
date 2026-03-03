@@ -1,0 +1,84 @@
+{
+  "requirements": [
+    {
+      "hash": "5978f5ae8a7a",
+      "id": "34c500bf0ecb",
+      "line": 7,
+      "norm": "transient errors must be retried automatically; permanent errors must be surfaced immediately",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Transient errors must be retried automatically; permanent errors must be surfaced immediately.",
+      "type": "MUST"
+    },
+    {
+      "hash": "73929a5e40df",
+      "id": "b2d3cb1f699c",
+      "line": 3,
+      "norm": "the engine must validate all input data against the canonical schema before processing",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine must validate all input data against the canonical schema before processing.",
+      "type": "MUST"
+    },
+    {
+      "hash": "9ce493d390b5",
+      "id": "7b164714143b",
+      "line": 1,
+      "norm": "sql queries must use parameterised statements to prevent injection attacks",
+      "ptr": "/",
+      "scope": "/",
+      "text": "SQL queries must use parameterised statements to prevent injection attacks.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bf44069d1a18",
+      "id": "b3674495c56b",
+      "line": 2,
+      "norm": "the system must provide a human-readable explanation for every error code",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must provide a human-readable explanation for every error code.",
+      "type": "MUST"
+    },
+    {
+      "hash": "cc2fd3e21af0",
+      "id": "9f2b35c4bf29",
+      "line": 6,
+      "norm": "critical failures must be captured in a structured incident record",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Critical failures must be captured in a structured incident record.",
+      "type": "MUST"
+    },
+    {
+      "hash": "dbc6042e7874",
+      "id": "8d5bed1f9463",
+      "line": 4,
+      "norm": "all service-to-service calls must carry a signed jwt credential",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All service-to-service calls must carry a signed JWT credential.",
+      "type": "MUST"
+    },
+    {
+      "hash": "de648385b432",
+      "id": "93c4babd1c62",
+      "line": 5,
+      "norm": "the engine shall reject requests that lack a valid session token",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine shall reject requests that lack a valid session token.",
+      "type": "MUST"
+    },
+    {
+      "hash": "ea0e664dba70",
+      "id": "85f62b30cb12",
+      "line": 8,
+      "norm": "all checklist items must reference a requirement identifier",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All checklist items must reference a requirement identifier.",
+      "type": "MUST"
+    }
+  ]
+}

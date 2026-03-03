@@ -1104,11 +1104,11 @@ class ChecklistGenerator:
                 item["meta"]["ancestry"] = ancestry[item_id]
 
         # Register all IDs in global registry
-        from ._id_registry import create_registry
+        from .id_registry import create_registry
         create_registry(decorated)
 
         # Extract implicit dependencies
-        from ._implicit_deps import extract_implicit_deps
+        from .implicit_deps import extract_implicit_deps
         extract_implicit_deps(spec)
 
         # Check contract enforcement

@@ -1,0 +1,6 @@
+Metrics must be exported to the configured observability backend every 30 seconds.
+The system should log all events.
+The system must distinguish between client errors (4xx) and server errors (5xx).
+The API must return HTTP 400 for malformed request bodies.
+Audit events must be forwarded to the SIEM platform within 60 seconds.
+The system must validate Content-Type on all POST and PUT requests.

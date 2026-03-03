@@ -1,0 +1,8 @@
+The system must distinguish between client errors (4xx) and server errors (5xx).
+The system must scale horizontally to handle increased load without manual intervention.
+All service-to-service calls must carry a signed JWT credential.
+Build artifacts must be reproducible from the same inputs.
+Slow query logs must be enabled and reviewed weekly.
+Log levels must be configurable at runtime without a service restart.
+The system must reject payloads exceeding the configured size limit.
+Penetration testing must be performed at least once per quarter.

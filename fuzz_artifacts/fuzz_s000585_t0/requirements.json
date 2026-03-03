@@ -1,0 +1,84 @@
+{
+  "requirements": [
+    {
+      "hash": "23206a16ffeb",
+      "id": "94d1c91c46ce",
+      "line": 2,
+      "norm": "the system must provide an audit trail of all access to personal data",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must provide an audit trail of all access to personal data.",
+      "type": "MUST"
+    },
+    {
+      "hash": "3f6001e482df",
+      "id": "305be83b8bd2",
+      "line": 7,
+      "norm": "the system must provide a correlation id that links logs, traces, and metrics for a single request",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must provide a correlation ID that links logs, traces, and metrics for a single request.",
+      "type": "MUST"
+    },
+    {
+      "hash": "69b376d60e31",
+      "id": "046972df5c38",
+      "line": 1,
+      "norm": "the api must enforce rate limits and return http 429 when exceeded",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The API must enforce rate limits and return HTTP 429 when exceeded.",
+      "type": "MUST"
+    },
+    {
+      "hash": "8c1f28b8dde6",
+      "id": "b805712b6505",
+      "line": 6,
+      "norm": "input validation must be performed server-side for all user-supplied values",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Input validation must be performed server-side for all user-supplied values.",
+      "type": "MUST"
+    },
+    {
+      "hash": "9ce493d390b5",
+      "id": "7b164714143b",
+      "line": 8,
+      "norm": "sql queries must use parameterised statements to prevent injection attacks",
+      "ptr": "/",
+      "scope": "/",
+      "text": "SQL queries must use parameterised statements to prevent injection attacks.",
+      "type": "MUST"
+    },
+    {
+      "hash": "cc2fd3e21af0",
+      "id": "9f2b35c4bf29",
+      "line": 4,
+      "norm": "critical failures must be captured in a structured incident record",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Critical failures must be captured in a structured incident record.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f15c85ed3563",
+      "id": "5dd421924219",
+      "line": 5,
+      "norm": "build artifacts must be reproducible from the same inputs",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Build artifacts must be reproducible from the same inputs.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f4d23b671a16",
+      "id": "5e2d00514078",
+      "line": 3,
+      "norm": "the system must pre-warm caches on startup to avoid cold-start latency",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must pre-warm caches on startup to avoid cold-start latency.",
+      "type": "MUST"
+    }
+  ]
+}

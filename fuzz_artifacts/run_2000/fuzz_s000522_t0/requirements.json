@@ -1,0 +1,64 @@
+{
+  "requirements": [
+    {
+      "hash": "0d20cc15d8cc",
+      "id": "c2f6066477f7",
+      "line": 1,
+      "norm": "the system must expose a /metrics endpoint in prometheus exposition format",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must expose a /metrics endpoint in Prometheus exposition format.",
+      "type": "MUST"
+    },
+    {
+      "hash": "0dbd0a2e0ec2",
+      "id": "42ea0599cfe4",
+      "line": 6,
+      "norm": "metrics must be exported to the configured observability backend every 30 seconds",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Metrics must be exported to the configured observability backend every 30 seconds.",
+      "type": "MUST"
+    },
+    {
+      "hash": "3f6001e482df",
+      "id": "305be83b8bd2",
+      "line": 3,
+      "norm": "the system must provide a correlation id that links logs, traces, and metrics for a single request",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must provide a correlation ID that links logs, traces, and metrics for a single request.",
+      "type": "MUST"
+    },
+    {
+      "hash": "5008107bc746",
+      "id": "4bd399d495b1",
+      "line": 5,
+      "norm": "all database writes must be wrapped in a transaction with rollback on failure",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All database writes must be wrapped in a transaction with rollback on failure.",
+      "type": "MUST"
+    },
+    {
+      "hash": "de648385b432",
+      "id": "93c4babd1c62",
+      "line": 4,
+      "norm": "the engine shall reject requests that lack a valid session token",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine shall reject requests that lack a valid session token.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f6cae926ab0c",
+      "id": "891d78140cfc",
+      "line": 2,
+      "norm": "slow query logs must be enabled and reviewed weekly",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Slow query logs must be enabled and reviewed weekly.",
+      "type": "MUST"
+    }
+  ]
+}

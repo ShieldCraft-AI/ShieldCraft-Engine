@@ -1,0 +1,64 @@
+{
+  "requirements": [
+    {
+      "hash": "0ad3de1274f9",
+      "id": "a2bbb7bc09bd",
+      "line": 2,
+      "norm": "spec changes must be accompanied by a version bump",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Spec changes must be accompanied by a version bump.",
+      "type": "MUST"
+    },
+    {
+      "hash": "0ea8fee5873b",
+      "id": "7cb7976adb12",
+      "line": 5,
+      "norm": "the pipeline requires a passing sync before finalizing",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The pipeline requires a passing sync before finalizing.",
+      "type": "MUST"
+    },
+    {
+      "hash": "5978f5ae8a7a",
+      "id": "34c500bf0ecb",
+      "line": 3,
+      "norm": "transient errors must be retried automatically; permanent errors must be surfaced immediately",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Transient errors must be retried automatically; permanent errors must be surfaced immediately.",
+      "type": "MUST"
+    },
+    {
+      "hash": "9ce493d390b5",
+      "id": "7b164714143b",
+      "line": 6,
+      "norm": "sql queries must use parameterised statements to prevent injection attacks",
+      "ptr": "/",
+      "scope": "/",
+      "text": "SQL queries must use parameterised statements to prevent injection attacks.",
+      "type": "MUST"
+    },
+    {
+      "hash": "a116f169477f",
+      "id": "6cdde9a7a294",
+      "line": 1,
+      "norm": "api responses must include a request-id header for traceability",
+      "ptr": "/",
+      "scope": "/",
+      "text": "API responses must include a request-id header for traceability.",
+      "type": "MUST"
+    },
+    {
+      "hash": "e79e481751a8",
+      "id": "5d6a16a1c88f",
+      "line": 4,
+      "norm": "memory usage must not exceed the configured limit under peak throughput",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Memory usage must not exceed the configured limit under peak throughput.",
+      "type": "MUST"
+    }
+  ]
+}

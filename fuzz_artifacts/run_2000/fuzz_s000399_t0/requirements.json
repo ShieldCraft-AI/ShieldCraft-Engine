@@ -1,0 +1,84 @@
+{
+  "requirements": [
+    {
+      "hash": "261bdb8b71ea",
+      "id": "074ff0fcc217",
+      "line": 3,
+      "norm": "pagination must be supported for all list endpoints",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Pagination must be supported for all list endpoints.",
+      "type": "MUST"
+    },
+    {
+      "hash": "6100045f8e2f",
+      "id": "1d4eff4c883c",
+      "line": 6,
+      "norm": "errors in background jobs must not silently fail; they must be recorded and alerted",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Errors in background jobs must not silently fail; they must be recorded and alerted.",
+      "type": "MUST"
+    },
+    {
+      "hash": "785a6989e481",
+      "id": "bc2b67110a46",
+      "line": 8,
+      "norm": "the system must detect and block requests containing common attack payloads",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must detect and block requests containing common attack payloads.",
+      "type": "MUST"
+    },
+    {
+      "hash": "c5711b0238cf",
+      "id": "8c81dc7ebfd1",
+      "line": 5,
+      "norm": "all public api endpoints must be versioned",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All public API endpoints must be versioned.",
+      "type": "MUST"
+    },
+    {
+      "hash": "c8e47c5748bb",
+      "id": "cd724c09f283",
+      "line": 7,
+      "norm": "the output must never contain personally identifiable information",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The output must never contain personally identifiable information.",
+      "type": "MUST"
+    },
+    {
+      "hash": "de648385b432",
+      "id": "93c4babd1c62",
+      "line": 2,
+      "norm": "the engine shall reject requests that lack a valid session token",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine shall reject requests that lack a valid session token.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f6cae926ab0c",
+      "id": "891d78140cfc",
+      "line": 1,
+      "norm": "slow query logs must be enabled and reviewed weekly",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Slow query logs must be enabled and reviewed weekly.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f9eb91347686",
+      "id": "f7803b7e3275",
+      "line": 4,
+      "norm": "all data written to disk must be encrypted at rest using aes-256",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All data written to disk must be encrypted at rest using AES-256.",
+      "type": "MUST"
+    }
+  ]
+}

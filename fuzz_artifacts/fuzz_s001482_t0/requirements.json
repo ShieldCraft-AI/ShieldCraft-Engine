@@ -1,0 +1,64 @@
+{
+  "requirements": [
+    {
+      "hash": "4700ba4bd880",
+      "id": "fd5bdb1b0597",
+      "line": 1,
+      "norm": "data exports must include a sha-256 integrity hash",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Data exports must include a SHA-256 integrity hash.",
+      "type": "MUST"
+    },
+    {
+      "hash": "61c8eed7f775",
+      "id": "4f1c4e4edb96",
+      "line": 4,
+      "norm": "the system must comply with gdpr data minimisation principles",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must comply with GDPR data minimisation principles.",
+      "type": "MUST"
+    },
+    {
+      "hash": "a116f169477f",
+      "id": "6cdde9a7a294",
+      "line": 2,
+      "norm": "api responses must include a request-id header for traceability",
+      "ptr": "/",
+      "scope": "/",
+      "text": "API responses must include a request-id header for traceability.",
+      "type": "MUST"
+    },
+    {
+      "hash": "b3895382ca79",
+      "id": "2b3cf58d2b6e",
+      "line": 3,
+      "norm": "the api must return http 400 for malformed request bodies",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The API must return HTTP 400 for malformed request bodies.",
+      "type": "MUST"
+    },
+    {
+      "hash": "c9758aa02b30",
+      "id": "cd6645b955ce",
+      "line": 6,
+      "norm": "structured logs must be emitted in json format for machine parsing",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Structured logs must be emitted in JSON format for machine parsing.",
+      "type": "MUST"
+    },
+    {
+      "hash": "fd9d4e4b5735",
+      "id": "4c7f25be07ca",
+      "line": 5,
+      "norm": "recovery procedures must be documented and tested for each critical error scenario",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Recovery procedures must be documented and tested for each critical error scenario.",
+      "type": "MUST"
+    }
+  ]
+}

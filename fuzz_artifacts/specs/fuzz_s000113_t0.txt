@@ -1,0 +1,8 @@
+Policy violations must trigger an automated alert to the governance team.
+The engine shall reject requests that lack a valid session token.
+Secrets must never be committed to version control.
+The system must process 99% of requests within 500 ms under normal load.
+The system must produce a status report when any step exits with a non-zero code.
+Governance contracts must be honoured at all times.
+Anonymised data must be irreversibly de-identified.
+Authentication tokens must expire after 30 minutes of inactivity.

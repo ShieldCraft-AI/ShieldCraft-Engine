@@ -1,0 +1,75 @@
+{
+  "complete_pct": 1.0,
+  "convergence_status": "met",
+  "gaps": [
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item '2e0870c2e0fa' flagged as low-signal",
+      "gap_id": "low_signal:2e0870c2e0fa",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item '2e0870c2e0fa' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    },
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item '3146cbf656f3' flagged as low-signal",
+      "gap_id": "low_signal:3146cbf656f3",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item '3146cbf656f3' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    },
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item '4a9b38b4eabb' flagged as low-signal",
+      "gap_id": "low_signal:4a9b38b4eabb",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item '4a9b38b4eabb' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    },
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item '4baa3e9315b5' flagged as low-signal",
+      "gap_id": "low_signal:4baa3e9315b5",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item '4baa3e9315b5' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    },
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item '6594ccabea8a' flagged as low-signal",
+      "gap_id": "low_signal:6594ccabea8a",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item '6594ccabea8a' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    },
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item '8184d1184d17' flagged as low-signal",
+      "gap_id": "low_signal:8184d1184d17",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item '8184d1184d17' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    },
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item 'b3401f962c00' flagged as low-signal",
+      "gap_id": "low_signal:b3401f962c00",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item 'b3401f962c00' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    },
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item '3146cbf656f3' failed actionability check. Reasons: ['non_actionable']",
+      "gap_id": "invalid_actionability:3146cbf656f3",
+      "gap_type": "INVALID_ACTIONABILITY",
+      "suggested_action": "Expand COMMON_IMPERATIVE_VERBS in quality.py to include domain-specific imperative verbs, or rewrite the item claim to begin with an imperative verb."
+    }
+  ],
+  "outdir": "fuzz_artifacts/run_500/fuzz_s000049_t0",
+  "quality_ratio": 0.8571,
+  "readiness_grade": "B",
+  "spec_path": "fuzz_artifacts/run_500/specs/fuzz_s000049_t0.txt",
+  "total_score": 0.8964
+}

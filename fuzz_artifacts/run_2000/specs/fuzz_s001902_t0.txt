@@ -1,0 +1,6 @@
+Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.
+Secrets must never be committed to version control.
+The system must validate Content-Type on all POST and PUT requests.
+The system must enforce HTTPS for all external communication.
+Data exports must include a SHA-256 integrity hash.
+Errors must be reported with structured error codes.

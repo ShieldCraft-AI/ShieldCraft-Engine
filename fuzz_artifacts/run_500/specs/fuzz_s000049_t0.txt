@@ -1,0 +1,6 @@
+Sensitive fields must be redacted from all log output.
+Every build must pass all unit tests before being promoted.
+Log levels must be configurable at runtime without a service restart.
+The system must process 99% of requests within 500 ms under normal load.
+Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.
+Failed authentication attempts must be rate-limited to prevent brute-force attacks.

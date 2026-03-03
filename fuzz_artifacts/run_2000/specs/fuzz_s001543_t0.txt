@@ -1,0 +1,7 @@
+The system must never store plaintext passwords.
+Error messages must not expose internal stack traces to end users.
+Distributed traces must be propagated across all service calls.
+SQL queries must use parameterised statements to prevent injection attacks.
+Privacy impact assessments must be completed before launching new data features.
+Secrets must never be committed to version control.
+The engine shall reject requests that lack a valid session token.

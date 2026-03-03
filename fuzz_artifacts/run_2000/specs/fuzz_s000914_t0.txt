@@ -1,0 +1,8 @@
+Session identifiers must be regenerated after privilege escalation.
+The engine must complete spec validation in under 2 seconds.
+API responses must include a request-id header for traceability.
+Health check endpoints must respond within 200 ms.
+Intermediate artifacts must be deleted after successful pipeline completion.
+All unhandled exceptions must be captured and reported to the error tracking system.
+The system must enforce HTTPS for all external communication.
+The engine must complete within the configured execution timeout.

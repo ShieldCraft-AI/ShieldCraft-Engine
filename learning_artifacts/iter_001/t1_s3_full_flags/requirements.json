@@ -1,0 +1,32 @@
+{
+  "requirements": [
+    {
+      "id": "d5c4d99f1ca3",
+      "text": "The system must enforce authentication on every request."
+    },
+    {
+      "id": "64769c582784",
+      "text": "Every run must produce a deterministic output artifact."
+    },
+    {
+      "id": "d9d63dd24f70",
+      "text": "The engine shall refuse to execute without a valid spec."
+    },
+    {
+      "id": "74ecf21069f8",
+      "text": "agent agent.reviewer code_reviewer"
+    },
+    {
+      "id": "c896be993a67",
+      "text": "agent agent.validator spec_validator"
+    },
+    {
+      "id": "5da2eed4dff4",
+      "text": "artifact checklist.json engine"
+    },
+    {
+      "id": "529353818a64",
+      "text": "artifact manifest.json engine"
+    }
+  ]
+}

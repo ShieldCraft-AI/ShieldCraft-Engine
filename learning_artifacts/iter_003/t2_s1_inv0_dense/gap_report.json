@@ -1,0 +1,27 @@
+{
+  "complete_pct": 1.0,
+  "convergence_status": "met",
+  "gaps": [
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item '028fa7a45bda' flagged as low-signal",
+      "gap_id": "low_signal:028fa7a45bda",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item '028fa7a45bda' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    },
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item 'df1824517f38' flagged as low-signal",
+      "gap_id": "low_signal:df1824517f38",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item 'df1824517f38' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    }
+  ],
+  "outdir": "learning_artifacts/iter_003/t2_s1_inv0_dense",
+  "quality_ratio": 1.0,
+  "readiness_grade": "A",
+  "spec_path": "spec_trials/generated/t2_s1_inv0_dense.json",
+  "total_score": 1.0
+}
