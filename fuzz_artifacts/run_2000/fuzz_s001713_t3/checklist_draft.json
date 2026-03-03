@@ -1,0 +1,462 @@
+{
+  "items": [
+    {
+      "action": "Ensure All external communication  use encrypted channels.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All external communication must use encrypted channels.",
+        "source": {
+          "line": 4710,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "59b6fc9404ad"
+      },
+      "id": "fa08fe31170b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All external communication must use encrypted channels.",
+      "value": "All external communication must use encrypted channels."
+    },
+    {
+      "action": "Ensure Deployments  be automated and repeatable.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Deployments must be automated and repeatable.",
+        "source": {
+          "line": 2436,
+          "ptr": "/sections/1/description"
+        },
+        "source_excerpt_hash": "77951b91dd05"
+      },
+      "id": "49e4aa77c555",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Deployments must be automated and repeatable.",
+      "value": "Deployments must be automated and repeatable."
+    },
+    {
+      "action": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true",
+        "source": {
+          "line": 8462,
+          "ptr": "/invariants/0"
+        }
+      },
+      "id": "ec944d8d28be",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true",
+      "value": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true"
+    },
+    {
+      "action": "Confirm agent 'agent.observer' fulfils the 'observability_agent' role.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.observer' fulfils the 'observability_agent' role.",
+        "source": {
+          "line": 3468,
+          "ptr": "/agents/0"
+        }
+      },
+      "id": "1175582061da",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.observer' fulfils the 'observability_agent' role.",
+      "value": "Confirm agent 'agent.observer' fulfils the 'observability_agent' role."
+    },
+    {
+      "action": "Confirm agent 'agent.deployer' fulfils the 'deployment_manager' role.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.deployer' fulfils the 'deployment_manager' role.",
+        "source": {
+          "line": 8945,
+          "ptr": "/agents/1"
+        }
+      },
+      "id": "2609244aae92",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.deployer' fulfils the 'deployment_manager' role.",
+      "value": "Confirm agent 'agent.deployer' fulfils the 'deployment_manager' role."
+    },
+    {
+      "action": "Confirm agent 'agent.validator' fulfils the 'spec_validator' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.validator' fulfils the 'spec_validator' role (mandatory).",
+        "source": {
+          "line": 9739,
+          "ptr": "/agents/2"
+        }
+      },
+      "id": "9e31c74b865c",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.validator' fulfils the 'spec_validator' role (mandatory).",
+      "value": "Confirm agent 'agent.validator' fulfils the 'spec_validator' role (mandatory)."
+    },
+    {
+      "action": "Execute step 'step.build': run 'python -m build' and confirm it exits successfully.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Execute step 'step.build': run 'python -m build' and confirm it exits successfully.",
+        "source": {
+          "line": 4252,
+          "ptr": "/execution/steps/0"
+        }
+      },
+      "id": "894e7bb6dd63",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/execution/steps/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Execute step 'step.build': run 'python -m build' and confirm it exits successfully.",
+      "value": "Execute step 'step.build': run 'python -m build' and confirm it exits successfully."
+    },
+    {
+      "action": "Execute step 'step.lint': run 'ruff check src/' and confirm it exits successfully.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Execute step 'step.lint': run 'ruff check src/' and confirm it exits successfully.",
+        "source": {
+          "line": 1955,
+          "ptr": "/execution/steps/1"
+        }
+      },
+      "id": "ac8892f7517b",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/execution/steps/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Execute step 'step.lint': run 'ruff check src/' and confirm it exits successfully.",
+      "value": "Execute step 'step.lint': run 'ruff check src/' and confirm it exits successfully."
+    },
+    {
+      "action": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Execute step 'step.verify': run 'python scripts/verify_determinism.py' and confirm it exits successfully.",
+        "source": {
+          "line": 2420,
+          "ptr": "/execution/steps/2"
+        }
+      },
+      "id": "ab7817048bb6",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/execution/steps/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Execute step 'step.verify': run 'python scripts/verify_determinism.py' and confirm it exits successfully.",
+      "value": "Execute step 'step.verify': run 'python scripts/verify_determinism.py' and confirm it exits successfully."
+    },
+    {
+      "action": "Execute step 'step.release': run 'python scripts/cut_release.py' and confirm it exits successfully.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Execute step 'step.release': run 'python scripts/cut_release.py' and confirm it exits successfully.",
+        "source": {
+          "line": 3668,
+          "ptr": "/execution/steps/3"
+        }
+      },
+      "id": "a401512b0e00",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/execution/steps/3",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Execute step 'step.release': run 'python scripts/cut_release.py' and confirm it exits successfully.",
+      "value": "Execute step 'step.release': run 'python scripts/cut_release.py' and confirm it exits successfully."
+    },
+    {
+      "action": "Complete instruction 'step.lint_instr': ruff check src/",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.lint_instr': ruff check src/",
+        "source": {
+          "line": 8753,
+          "ptr": "/instructions/0"
+        }
+      },
+      "id": "b2d810638131",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.lint_instr': ruff check src/",
+      "value": "Complete instruction 'step.lint_instr': ruff check src/"
+    },
+    {
+      "action": "Confirm codegen target 'default' produces valid go output.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "medium",
+      "confidence_meta": {
+        "justification": "explicit_fields",
+        "source": "derived"
+      },
+      "evidence": {
+        "quote": "Confirm codegen target 'default' produces valid go output.",
+        "source": {
+          "line": 4985,
+          "ptr": "/codegen_targets/0"
+        }
+      },
+      "id": "abc622f2427a",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "structural",
+        "justification": "explicit_fields",
+        "source": "derived",
+        "tier": "B"
+      },
+      "priority": "P2",
+      "ptr": "/codegen_targets/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm codegen target 'default' produces valid go output.",
+      "value": "Confirm codegen target 'default' produces valid go output."
+    },
+    {
+      "action": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_fields",
+        "source": "derived"
+      },
+      "evidence": {
+        "quote": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity.",
+        "source": {
+          "line": 7163,
+          "ptr": "/determinism"
+        }
+      },
+      "id": "fcd3973e4345",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "structural",
+        "justification": "explicit_fields",
+        "source": "derived",
+        "tier": "B"
+      },
+      "priority": "P2",
+      "ptr": "/determinism",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity.",
+      "value": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity."
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,235 @@
+{
+  "items": [
+    {
+      "action": "Ensure The system  support horizontal scaling without data loss.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must support horizontal scaling without data loss.",
+        "source": {
+          "line": 661,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "e720106012fa"
+      },
+      "id": "2f069bf61bf9",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must support horizontal scaling without data loss.",
+      "value": "The system must support horizontal scaling without data loss."
+    },
+    {
+      "action": "Ensure The API  follow the versioning contract.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The API must follow the versioning contract.",
+        "source": {
+          "line": 3742,
+          "ptr": "/sections/1/description"
+        },
+        "source_excerpt_hash": "dd50d8ab8fce"
+      },
+      "id": "8ac74d6d734b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The API must follow the versioning contract.",
+      "value": "The API must follow the versioning contract."
+    },
+    {
+      "action": "Ensure All external communication  use encrypted channels.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All external communication must use encrypted channels.",
+        "source": {
+          "line": 5750,
+          "ptr": "/sections/2/description"
+        },
+        "source_excerpt_hash": "59b6fc9404ad"
+      },
+      "id": "43feaac9051c",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/2/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/2/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All external communication must use encrypted channels.",
+      "value": "All external communication must use encrypted channels."
+    },
+    {
+      "action": "Ensure All code changes  be covered by automated tests.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All code changes must be covered by automated tests.",
+        "source": {
+          "line": 8384,
+          "ptr": "/sections/3/description"
+        },
+        "source_excerpt_hash": "f752fac86007"
+      },
+      "id": "be6f312f526f",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/3/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/3/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All code changes must be covered by automated tests.",
+      "value": "All code changes must be covered by automated tests."
+    },
+    {
+      "action": "Confirm agent 'agent.governance' fulfils the 'governance_enforcer' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.governance' fulfils the 'governance_enforcer' role (mandatory).",
+        "source": {
+          "line": 8802,
+          "ptr": "/agents/0"
+        }
+      },
+      "id": "ea30b5f01f42",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.governance' fulfils the 'governance_enforcer' role (mandatory).",
+      "value": "Confirm agent 'agent.governance' fulfils the 'governance_enforcer' role (mandatory)."
+    },
+    {
+      "action": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory).",
+        "source": {
+          "line": 4366,
+          "ptr": "/agents/1"
+        }
+      },
+      "id": "671d3349770d",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory).",
+      "value": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory)."
+    }
+  ],
+  "status": "draft"
+}

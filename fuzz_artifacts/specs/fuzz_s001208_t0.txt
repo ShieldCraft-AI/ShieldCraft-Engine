@@ -1,0 +1,8 @@
+Database connections must be pooled and must not exceed the configured maximum.
+The system must enforce HTTPS for all external communication.
+Policy violations must trigger an automated alert to the governance team.
+Errors must be reported with structured error codes.
+All dependencies must be scanned for known vulnerabilities before each release.
+Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.
+API responses must include a request-id header for traceability.
+The system must not transfer personal data outside the approved regions.

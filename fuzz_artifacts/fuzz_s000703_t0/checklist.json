@@ -1,0 +1,210 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Secrets must never be committed to version control. Error messages must not expose internal stack traces to end users. All mandatory requirements must be covered by checklist items. The system must not transfer personal data outside the approved regions.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Secrets must never be committed to version control. Error messages must not expose internal stack traces to end users. All mandatory requirements must be covered by checklist items. The system must no",
+        "source": {
+          "line": 2255,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "a47137815239"
+      },
+      "id": "c521f6592b5e",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Secrets must never be committed to version control. Error messages must not expose internal stack traces to end users. All mandatory requirements must be covered by checklist items. The system must not transfer personal data outside the approved regions.",
+      "value": "Secrets must never be committed to version control. Error messages must not expose internal stack traces to end users. All mandatory requirements must be covered by checklist items. The system must not transfer personal data outside the approved regions."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Secrets must never be committed to version control.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Secrets must never be committed to version control.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "b76371520c67"
+      },
+      "id": "036c08047a66",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Secrets must never be committed to version control.",
+      "value": "Secrets must never be committed to version control."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Error messages must not expose internal stack traces to end users.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Error messages must not expose internal stack traces to end users.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "0b99f6551e42"
+      },
+      "id": "b7f0cc724c66",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Error messages must not expose internal stack traces to end users.",
+      "value": "Error messages must not expose internal stack traces to end users."
+    },
+    {
+      "action": "Ensure All mandatory requirements  be covered by checklist items.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All mandatory requirements must be covered by checklist items.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "889a1289547c"
+      },
+      "id": "e4beab2a50ed",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All mandatory requirements must be covered by checklist items.",
+      "value": "All mandatory requirements must be covered by checklist items."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The system must not transfer personal data outside the approved regions.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must not transfer personal data outside the approved regions.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "32cd4dc8b194"
+      },
+      "id": "d3d396d884b8",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must not transfer personal data outside the approved regions.",
+      "value": "The system must not transfer personal data outside the approved regions."
+    }
+  ],
+  "status": "draft"
+}

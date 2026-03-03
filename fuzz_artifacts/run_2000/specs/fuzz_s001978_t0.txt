@@ -1,0 +1,5 @@
+Transient errors must be retried automatically; permanent errors must be surfaced immediately.
+The engine shall reject requests that lack a valid session token.
+Critical failures must be captured in a structured incident record.
+Errors must be reported with structured error codes.
+Pagination must be supported for all list endpoints.

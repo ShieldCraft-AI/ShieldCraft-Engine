@@ -1,0 +1,260 @@
+{
+  "items": [
+    {
+      "action": "Ensure The system  log all security-relevant events.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must log all security-relevant events.",
+        "source": {
+          "line": 661,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "46500dc5c8c8"
+      },
+      "id": "fbb8211d2f18",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must log all security-relevant events.",
+      "value": "The system must log all security-relevant events."
+    },
+    {
+      "action": "Ensure The system  support horizontal scaling without data loss.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must support horizontal scaling without data loss.",
+        "source": {
+          "line": 3742,
+          "ptr": "/sections/1/description"
+        },
+        "source_excerpt_hash": "e720106012fa"
+      },
+      "id": "6bb0ca10e68d",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must support horizontal scaling without data loss.",
+      "value": "The system must support horizontal scaling without data loss."
+    },
+    {
+      "action": "Ensure All external communication  use encrypted channels.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All external communication must use encrypted channels.",
+        "source": {
+          "line": 5750,
+          "ptr": "/sections/2/description"
+        },
+        "source_excerpt_hash": "59b6fc9404ad"
+      },
+      "id": "43feaac9051c",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/2/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/2/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All external communication must use encrypted channels.",
+      "value": "All external communication must use encrypted channels."
+    },
+    {
+      "action": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory).",
+        "source": {
+          "line": 8802,
+          "ptr": "/agents/0"
+        }
+      },
+      "id": "16590ce663c1",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory).",
+      "value": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory)."
+    },
+    {
+      "action": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification.",
+        "source": {
+          "line": 3494,
+          "ptr": "/artifact_contract/artifacts/0"
+        }
+      },
+      "id": "da9f5d377c43",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification.",
+      "value": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification."
+    },
+    {
+      "action": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+        "source": {
+          "line": 6928,
+          "ptr": "/artifact_contract/artifacts/1"
+        }
+      },
+      "id": "21c00f136c25",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+      "value": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification."
+    },
+    {
+      "action": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification.",
+        "source": {
+          "line": 9833,
+          "ptr": "/artifact_contract/artifacts/2"
+        }
+      },
+      "id": "00415f9003c6",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification.",
+      "value": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification."
+    }
+  ],
+  "status": "draft"
+}

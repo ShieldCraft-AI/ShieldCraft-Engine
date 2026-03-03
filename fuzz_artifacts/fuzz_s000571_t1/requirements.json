@@ -1,0 +1,28 @@
+{
+  "requirements": [
+    {
+      "id": "b40c091a965a",
+      "text": "Service performance must be monitored continuously."
+    },
+    {
+      "id": "6f268f65bcf0",
+      "text": "Compliance reports must be generated on every release."
+    },
+    {
+      "id": "289205615f4a",
+      "text": "Users must authenticate before accessing any protected resource."
+    },
+    {
+      "id": "7abbd280f6e3",
+      "text": "The pipeline must complete reliably under normal and degraded conditions."
+    },
+    {
+      "id": "750897caee75",
+      "text": "agent agent.deployer deployment_manager"
+    },
+    {
+      "id": "c896be993a67",
+      "text": "agent agent.validator spec_validator"
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Penetration testing must be performed at least once per quarter. The system must emit a counter metric for each distinct error type. The system must retry failed operations up to three times with exponential backoff. Cache hit rates must be monitored and must not fall below 80%. Intermediate artifacts must be deleted after successful pipeline completion.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Penetration testing must be performed at least once per quarter. The system must emit a counter metric for each distinct error type. The system must retry failed operations up to three times with expo",
+        "source": {
+          "line": 2255,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "545c87082dc6"
+      },
+      "id": "27f0356fd319",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Penetration testing must be performed at least once per quarter. The system must emit a counter metric for each distinct error type. The system must retry failed operations up to three times with exponential backoff. Cache hit rates must be monitored and must not fall below 80%. Intermediate artifacts must be deleted after successful pipeline completion.",
+      "value": "Penetration testing must be performed at least once per quarter. The system must emit a counter metric for each distinct error type. The system must retry failed operations up to three times with exponential backoff. Cache hit rates must be monitored and must not fall below 80%. Intermediate artifacts must be deleted after successful pipeline completion."
+    },
+    {
+      "action": "Ensure Penetration testing  be performed at least once per quarter.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Penetration testing must be performed at least once per quarter.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "75e6b9d7d7c1"
+      },
+      "id": "ded805822965",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Penetration testing must be performed at least once per quarter.",
+      "value": "Penetration testing must be performed at least once per quarter."
+    },
+    {
+      "action": "Ensure The system  emit a counter metric for each distinct error type.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must emit a counter metric for each distinct error type.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "159f684a9560"
+      },
+      "id": "12cb6d3dea6b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must emit a counter metric for each distinct error type.",
+      "value": "The system must emit a counter metric for each distinct error type."
+    },
+    {
+      "action": "Ensure The system  retry failed operations up to three times with exponential backoff.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must retry failed operations up to three times with exponential backoff.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "6e6cdb9b5912"
+      },
+      "id": "1c4124aa8d76",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must retry failed operations up to three times with exponential backoff.",
+      "value": "The system must retry failed operations up to three times with exponential backoff."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Cache hit rates must be monitored and must not fall below 80%.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Cache hit rates must be monitored and must not fall below 80%.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "5487cd20a1b5"
+      },
+      "id": "8a12b7ed82b2",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Cache hit rates must be monitored and must not fall below 80%.",
+      "value": "Cache hit rates must be monitored and must not fall below 80%."
+    },
+    {
+      "action": "Ensure Intermediate artifacts  be deleted after successful pipeline completion.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Intermediate artifacts must be deleted after successful pipeline completion.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "181647754ea2"
+      },
+      "id": "91d11641102e",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Intermediate artifacts must be deleted after successful pipeline completion.",
+      "value": "Intermediate artifacts must be deleted after successful pipeline completion."
+    }
+  ],
+  "status": "draft"
+}

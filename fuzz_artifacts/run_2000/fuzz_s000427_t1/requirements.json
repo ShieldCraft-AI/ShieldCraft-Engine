@@ -1,0 +1,40 @@
+{
+  "requirements": [
+    {
+      "id": "a9060ad275e7",
+      "text": "All code changes must be covered by automated tests."
+    },
+    {
+      "id": "b40c091a965a",
+      "text": "Service performance must be monitored continuously."
+    },
+    {
+      "id": "6ee8778345b5",
+      "text": "Configuration values must never be hardcoded in source code."
+    },
+    {
+      "id": "edb7e5924d38",
+      "text": "Incident response procedures must be documented and rehearsed."
+    },
+    {
+      "id": "26575362f605",
+      "text": "agent agent.tester test_runner"
+    },
+    {
+      "id": "ac554668b737",
+      "text": "agent agent.governance governance_enforcer"
+    },
+    {
+      "id": "040cf01c3134",
+      "text": "agent agent.auditor compliance_auditor"
+    },
+    {
+      "id": "68405ed5ebfe",
+      "text": "artifact gap_report.json engine"
+    },
+    {
+      "id": "d43557e26254",
+      "text": "artifact coverage_report.json engine"
+    }
+  ]
+}

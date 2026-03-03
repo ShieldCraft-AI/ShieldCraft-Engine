@@ -1,0 +1,186 @@
+{
+  "items": [
+    {
+      "action": "Ensure The pipeline  complete reliably under normal and degraded conditions.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The pipeline must complete reliably under normal and degraded conditions.",
+        "source": {
+          "line": 661,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "9c07d96eec3a"
+      },
+      "id": "d8880c55a806",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The pipeline must complete reliably under normal and degraded conditions.",
+      "value": "The pipeline must complete reliably under normal and degraded conditions."
+    },
+    {
+      "action": "Ensure Compliance reports  be generated on every release.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Compliance reports must be generated on every release.",
+        "source": {
+          "line": 3742,
+          "ptr": "/sections/1/description"
+        },
+        "source_excerpt_hash": "442ecbd49ce1"
+      },
+      "id": "9f62deaa4455",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Compliance reports must be generated on every release.",
+      "value": "Compliance reports must be generated on every release."
+    },
+    {
+      "action": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification.",
+        "source": {
+          "line": 3494,
+          "ptr": "/artifact_contract/artifacts/0"
+        }
+      },
+      "id": "da9f5d377c43",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification.",
+      "value": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification."
+    },
+    {
+      "action": "Verify artifact 'audit_log.json' is produced by 'engine'.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'audit_log.json' is produced by 'engine'.",
+        "source": {
+          "line": 6928,
+          "ptr": "/artifact_contract/artifacts/1"
+        }
+      },
+      "id": "93dfc8a0eafc",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'audit_log.json' is produced by 'engine'.",
+      "value": "Verify artifact 'audit_log.json' is produced by 'engine'."
+    },
+    {
+      "action": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification.",
+        "source": {
+          "line": 9833,
+          "ptr": "/artifact_contract/artifacts/2"
+        }
+      },
+      "id": "00415f9003c6",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification.",
+      "value": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification."
+    }
+  ],
+  "status": "draft"
+}

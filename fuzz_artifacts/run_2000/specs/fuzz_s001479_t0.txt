@@ -1,0 +1,5 @@
+Background jobs must not consume more than 20% of available CPU.
+Every change to the spec must be reviewed and approved before deployment.
+The system must never store plaintext passwords.
+Log levels must be configurable at runtime without a service restart.
+The system must log the full error context including input values on validation failure.

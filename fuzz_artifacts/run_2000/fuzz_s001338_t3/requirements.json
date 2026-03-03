@@ -1,0 +1,44 @@
+{
+  "requirements": [
+    {
+      "id": "9dcfaa27084e",
+      "text": "All data must be validated before processing."
+    },
+    {
+      "id": "7abbd280f6e3",
+      "text": "The pipeline must complete reliably under normal and degraded conditions."
+    },
+    {
+      "id": "289205615f4a",
+      "text": "Users must authenticate before accessing any protected resource."
+    },
+    {
+      "id": "3c8a8369a4b4",
+      "text": "invariant inv.encryption_at_rest: storage[*].encrypted == true"
+    },
+    {
+      "id": "9dd4f71cd948",
+      "text": "artifact sbom.json security"
+    },
+    {
+      "id": "5af3874f7cbd",
+      "text": "execute step step.lint ruff check src/"
+    },
+    {
+      "id": "56e4d3122df7",
+      "text": "execute step step.build python -m build"
+    },
+    {
+      "id": "6bdb57167f75",
+      "text": "execute step step.release python scripts/cut_release.py"
+    },
+    {
+      "id": "2bb809fbdc39",
+      "text": "instruction step.verify_instr python scripts/verify_determinism.py"
+    },
+    {
+      "id": "86be9c592c7a",
+      "text": "determinism canonical json build"
+    }
+  ]
+}

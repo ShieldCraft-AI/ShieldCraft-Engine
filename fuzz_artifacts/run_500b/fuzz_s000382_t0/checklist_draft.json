@@ -1,0 +1,210 @@
+{
+  "items": [
+    {
+      "action": "Ensure Health check endpoints  respond within 200 ms. The API  return HTTP 400 for malformed request bodies. Security headers (CSP, HSTS, X-Frame-Options)  be set on all HTTP responses. The system  provide a correlation ID that links logs, traces, and metrics for a single request.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Health check endpoints must respond within 200 ms. The API must return HTTP 400 for malformed request bodies. Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses. The syste",
+        "source": {
+          "line": 4558,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "e04080f8753e"
+      },
+      "id": "192d0703cdeb",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Health check endpoints must respond within 200 ms. The API must return HTTP 400 for malformed request bodies. Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses. The system must provide a correlation ID that links logs, traces, and metrics for a single request.",
+      "value": "Health check endpoints must respond within 200 ms. The API must return HTTP 400 for malformed request bodies. Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses. The system must provide a correlation ID that links logs, traces, and metrics for a single request."
+    },
+    {
+      "action": "Ensure Health check endpoints  respond within 200 ms.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Health check endpoints must respond within 200 ms.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "fd405da0dd39"
+      },
+      "id": "a41abb0046d6",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Health check endpoints must respond within 200 ms.",
+      "value": "Health check endpoints must respond within 200 ms."
+    },
+    {
+      "action": "Ensure The API  return HTTP 400 for malformed request bodies.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The API must return HTTP 400 for malformed request bodies.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "a928fb5613f4"
+      },
+      "id": "5c054927ae74",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The API must return HTTP 400 for malformed request bodies.",
+      "value": "The API must return HTTP 400 for malformed request bodies."
+    },
+    {
+      "action": "Ensure Security headers (CSP, HSTS, X-Frame-Options)  be set on all HTTP responses.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "3a16fa9a65bd"
+      },
+      "id": "2943ab12b544",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.",
+      "value": "Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses."
+    },
+    {
+      "action": "Ensure The system  provide a correlation ID that links logs, traces, and metrics for a single request.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must provide a correlation ID that links logs, traces, and metrics for a single request.",
+        "source": {
+          "line": 917,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "c2468bb1810d"
+      },
+      "id": "7064bc55b688",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must provide a correlation ID that links logs, traces, and metrics for a single request.",
+      "value": "The system must provide a correlation ID that links logs, traces, and metrics for a single request."
+    }
+  ],
+  "status": "draft"
+}

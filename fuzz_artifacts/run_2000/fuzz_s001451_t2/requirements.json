@@ -1,0 +1,36 @@
+{
+  "requirements": [
+    {
+      "id": "7abbd280f6e3",
+      "text": "The pipeline must complete reliably under normal and degraded conditions."
+    },
+    {
+      "id": "a5a3d23355ab",
+      "text": "The system must support horizontal scaling without data loss."
+    },
+    {
+      "id": "0a93ad57d6bc",
+      "text": "invariant inv.no_pii: output[*].pii == false"
+    },
+    {
+      "id": "750897caee75",
+      "text": "agent agent.deployer deployment_manager"
+    },
+    {
+      "id": "c896be993a67",
+      "text": "agent agent.validator spec_validator"
+    },
+    {
+      "id": "74ecf21069f8",
+      "text": "agent agent.reviewer code_reviewer"
+    },
+    {
+      "id": "a32ee4f805bf",
+      "text": "instruction step.release_instr python scripts/cut_release.py"
+    },
+    {
+      "id": "c8db07a0d10a",
+      "text": "instruction step.docs_instr mkdocs build"
+    }
+  ]
+}

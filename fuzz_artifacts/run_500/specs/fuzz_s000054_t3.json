@@ -1,0 +1,85 @@
+{
+  "agents": [
+    {
+      "id": "agent.deployer",
+      "mandatory": false,
+      "role": "deployment_manager"
+    },
+    {
+      "id": "agent.governance",
+      "mandatory": true,
+      "role": "governance_enforcer"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 1
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "mkdocs build",
+        "id": "step.docs"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.verify_instr",
+      "steps": [
+        "python scripts/verify_determinism.py"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.docs_instr",
+      "steps": [
+        "mkdocs build"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.encryption_at_rest",
+      "rule": "storage[*].encrypted == true"
+    },
+    {
+      "id": "inv.determinism",
+      "rule": "output.hash == replay.hash"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:06:45Z",
+    "product_id": "fuzz_s000054_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.8"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pipeline": {
+    "initial": "accepted",
+    "states": [
+      "accepted",
+      "validated",
+      "ready"
+    ],
+    "terminal": "ready"
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "Service performance must be monitored continuously.",
+      "id": "section_1",
+      "name": "configuration",
+      "tasks": [
+        "configuration"
+      ]
+    }
+  ]
+}

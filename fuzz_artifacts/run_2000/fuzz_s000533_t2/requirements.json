@@ -1,0 +1,40 @@
+{
+  "requirements": [
+    {
+      "id": "a5a3d23355ab",
+      "text": "The system must support horizontal scaling without data loss."
+    },
+    {
+      "id": "9dcfaa27084e",
+      "text": "All data must be validated before processing."
+    },
+    {
+      "id": "a85d862ab26a",
+      "text": "The API must follow the versioning contract."
+    },
+    {
+      "id": "3c8a8369a4b4",
+      "text": "invariant inv.encryption_at_rest: storage[*].encrypted == true"
+    },
+    {
+      "id": "040cf01c3134",
+      "text": "agent agent.auditor compliance_auditor"
+    },
+    {
+      "id": "5da2eed4dff4",
+      "text": "artifact checklist.json engine"
+    },
+    {
+      "id": "c8db07a0d10a",
+      "text": "instruction step.docs_instr mkdocs build"
+    },
+    {
+      "id": "b8c3172c953b",
+      "text": "instruction step.typecheck_instr mypy src/"
+    },
+    {
+      "id": "51112a874bdc",
+      "text": "instruction step.scan_instr trivy fs ."
+    }
+  ]
+}

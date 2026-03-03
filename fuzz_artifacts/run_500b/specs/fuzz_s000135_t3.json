@@ -1,0 +1,89 @@
+{
+  "agents": [
+    {
+      "id": "agent.governance",
+      "mandatory": true,
+      "role": "governance_enforcer"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 3
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "trivy fs .",
+        "id": "step.scan"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.release_instr",
+      "steps": [
+        "python scripts/cut_release.py"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.auth_required",
+      "rule": "every_request.authenticated == true"
+    },
+    {
+      "id": "inv.schema_valid",
+      "rule": "spec.schema_version >= 1"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:09:36Z",
+    "product_id": "fuzz_s000135_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.8"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pipeline": {
+    "initial": "accepted",
+    "states": [
+      "accepted",
+      "validated",
+      "ready"
+    ],
+    "terminal": "ready"
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "The API must follow the versioning contract.",
+      "id": "section_1",
+      "name": "reliability",
+      "tasks": [
+        "reliability"
+      ]
+    },
+    {
+      "description": "The pipeline must complete reliably under normal and degraded conditions.",
+      "id": "section_2",
+      "name": "authentication",
+      "tasks": [
+        "authentication"
+      ]
+    },
+    {
+      "description": "The system must support horizontal scaling without data loss.",
+      "id": "section_3",
+      "name": "data validation",
+      "tasks": [
+        "data validation"
+      ]
+    }
+  ]
+}

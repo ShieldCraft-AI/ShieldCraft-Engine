@@ -1,0 +1,252 @@
+{
+  "items": [
+    {
+      "action": "Ensure All data  be validated before processing.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All data must be validated before processing.",
+        "source": {
+          "line": 4710,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "818c314f23a4"
+      },
+      "id": "99681933cc74",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All data must be validated before processing.",
+      "value": "All data must be validated before processing."
+    },
+    {
+      "action": "Ensure Users  authenticate before accessing any protected resource.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Users must authenticate before accessing any protected resource.",
+        "source": {
+          "line": 2436,
+          "ptr": "/sections/1/description"
+        },
+        "source_excerpt_hash": "80a33ec6ab9e"
+      },
+      "id": "79068e5e9ac1",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Users must authenticate before accessing any protected resource.",
+      "value": "Users must authenticate before accessing any protected resource."
+    },
+    {
+      "action": "Verify artifact 'gap_report.json' is produced by 'engine'.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'gap_report.json' is produced by 'engine'.",
+        "source": {
+          "line": 5170,
+          "ptr": "/artifact_contract/artifacts/0"
+        }
+      },
+      "id": "a40f2076088a",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'gap_report.json' is produced by 'engine'.",
+      "value": "Verify artifact 'gap_report.json' is produced by 'engine'."
+    },
+    {
+      "action": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification.",
+        "source": {
+          "line": 4925,
+          "ptr": "/artifact_contract/artifacts/1"
+        }
+      },
+      "id": "d340c58a7f9b",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification.",
+      "value": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification."
+    },
+    {
+      "action": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification.",
+        "source": {
+          "line": 3122,
+          "ptr": "/artifact_contract/artifacts/2"
+        }
+      },
+      "id": "6b799f28e768",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification.",
+      "value": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification."
+    },
+    {
+      "action": "Complete instruction 'step.docs_instr': mkdocs build",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.docs_instr': mkdocs build",
+        "source": {
+          "line": 8753,
+          "ptr": "/instructions/0"
+        }
+      },
+      "id": "9601e6479ee1",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.docs_instr': mkdocs build",
+      "value": "Complete instruction 'step.docs_instr': mkdocs build"
+    },
+    {
+      "action": "Complete instruction 'step.typecheck_instr': mypy src/",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.typecheck_instr': mypy src/",
+        "source": {
+          "line": 9742,
+          "ptr": "/instructions/1"
+        }
+      },
+      "id": "a1ebe2479990",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.typecheck_instr': mypy src/",
+      "value": "Complete instruction 'step.typecheck_instr': mypy src/"
+    }
+  ],
+  "status": "draft"
+}

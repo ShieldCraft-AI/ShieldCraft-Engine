@@ -1,0 +1,292 @@
+{
+  "items": [
+    {
+      "action": "Ensure The system  comply with GDPR data minimisation principles. All service-to-service calls  carry a signed JWT credential. The system  emit an alert when error rate exceeds 1% over a 5-minute window. Build artifacts  be reproducible from the same inputs. The system  emit a heartbeat signal every 60 seconds during long-running operations. Dashboards  display real-time error rate, latency, and throughput.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must comply with GDPR data minimisation principles. All service-to-service calls must carry a signed JWT credential. The system must emit an alert when error rate exceeds 1% over a 5-minute",
+        "source": {
+          "line": 2255,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "f2ad3795dfc2"
+      },
+      "id": "391cb256e238",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must comply with GDPR data minimisation principles. All service-to-service calls must carry a signed JWT credential. The system must emit an alert when error rate exceeds 1% over a 5-minute window. Build artifacts must be reproducible from the same inputs. The system must emit a heartbeat signal every 60 seconds during long-running operations. Dashboards must display real-time error rate, latency, and throughput.",
+      "value": "The system must comply with GDPR data minimisation principles. All service-to-service calls must carry a signed JWT credential. The system must emit an alert when error rate exceeds 1% over a 5-minute window. Build artifacts must be reproducible from the same inputs. The system must emit a heartbeat signal every 60 seconds during long-running operations. Dashboards must display real-time error rate, latency, and throughput."
+    },
+    {
+      "action": "Ensure The system  comply with GDPR data minimisation principles.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must comply with GDPR data minimisation principles.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "835f2382bd9b"
+      },
+      "id": "53c18e1150b0",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must comply with GDPR data minimisation principles.",
+      "value": "The system must comply with GDPR data minimisation principles."
+    },
+    {
+      "action": "Ensure All service-to-service calls  carry a signed JWT credential.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All service-to-service calls must carry a signed JWT credential.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "8dafe10c979d"
+      },
+      "id": "26ef60f1f642",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All service-to-service calls must carry a signed JWT credential.",
+      "value": "All service-to-service calls must carry a signed JWT credential."
+    },
+    {
+      "action": "Ensure The system  emit an alert when error rate exceeds 1% over a 5-minute window.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must emit an alert when error rate exceeds 1% over a 5-minute window.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "8503ef5c97a2"
+      },
+      "id": "50e7f7a86284",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must emit an alert when error rate exceeds 1% over a 5-minute window.",
+      "value": "The system must emit an alert when error rate exceeds 1% over a 5-minute window."
+    },
+    {
+      "action": "Build artifacts must be reproducible from the same inputs.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Build artifacts must be reproducible from the same inputs.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "bae26c6d7adc"
+      },
+      "id": "d7d83bef63fc",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Build artifacts must be reproducible from the same inputs.",
+      "value": "Build artifacts must be reproducible from the same inputs."
+    },
+    {
+      "action": "Ensure The system  emit a heartbeat signal every 60 seconds during long-running operations.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must emit a heartbeat signal every 60 seconds during long-running operations.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "c2cc41011631"
+      },
+      "id": "a25ca378326f",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must emit a heartbeat signal every 60 seconds during long-running operations.",
+      "value": "The system must emit a heartbeat signal every 60 seconds during long-running operations."
+    },
+    {
+      "action": "Ensure Dashboards  display real-time error rate, latency, and throughput.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Dashboards must display real-time error rate, latency, and throughput.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "c0eed3aa4b5d"
+      },
+      "id": "633547746807",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Dashboards must display real-time error rate, latency, and throughput.",
+      "value": "Dashboards must display real-time error rate, latency, and throughput."
+    }
+  ],
+  "status": "draft"
+}

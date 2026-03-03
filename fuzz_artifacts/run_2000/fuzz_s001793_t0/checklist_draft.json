@@ -1,0 +1,210 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Failed authentication attempts must be rate-limited to prevent brute-force attacks. Users must authenticate using multi-factor authentication before accessing sensitive data. The engine shall refuse to execute without a valid spec. The system must provide a human-readable explanation for every error code.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Failed authentication attempts must be rate-limited to prevent brute-force attacks. Users must authenticate using multi-factor authentication before accessing sensitive data. The engine shall refuse t",
+        "source": {
+          "line": 7142,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "ff1086ddf157"
+      },
+      "id": "db1d543f12f4",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Failed authentication attempts must be rate-limited to prevent brute-force attacks. Users must authenticate using multi-factor authentication before accessing sensitive data. The engine shall refuse to execute without a valid spec. The system must provide a human-readable explanation for every error code.",
+      "value": "Failed authentication attempts must be rate-limited to prevent brute-force attacks. Users must authenticate using multi-factor authentication before accessing sensitive data. The engine shall refuse to execute without a valid spec. The system must provide a human-readable explanation for every error code."
+    },
+    {
+      "action": "Ensure Failed authentication attempts  be rate-limited to prevent brute-force attacks.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Failed authentication attempts must be rate-limited to prevent brute-force attacks.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "a72e588a4a38"
+      },
+      "id": "390ae24025e0",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Failed authentication attempts must be rate-limited to prevent brute-force attacks.",
+      "value": "Failed authentication attempts must be rate-limited to prevent brute-force attacks."
+    },
+    {
+      "action": "Ensure Users  authenticate using multi-factor authentication before accessing sensitive data.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Users must authenticate using multi-factor authentication before accessing sensitive data.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "fb7717c12b8c"
+      },
+      "id": "18ce7f505d86",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Users must authenticate using multi-factor authentication before accessing sensitive data.",
+      "value": "Users must authenticate using multi-factor authentication before accessing sensitive data."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The engine shall refuse to execute without a valid spec.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The engine shall refuse to execute without a valid spec.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "f023d248a3c5"
+      },
+      "id": "315c2dc57cb2",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The engine shall refuse to execute without a valid spec.",
+      "value": "The engine shall refuse to execute without a valid spec."
+    },
+    {
+      "action": "Ensure The system  provide a human-readable explanation for every error code.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must provide a human-readable explanation for every error code.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "36f8f8a573de"
+      },
+      "id": "764e32bdac45",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must provide a human-readable explanation for every error code.",
+      "value": "The system must provide a human-readable explanation for every error code."
+    }
+  ],
+  "status": "draft"
+}

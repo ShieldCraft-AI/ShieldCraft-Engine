@@ -1,0 +1,7 @@
+The system must emit a counter metric for each distinct error type.
+The system must enforce HTTPS for all external communication.
+The engine shall reject requests that lack a valid session token.
+The system must produce a status report when any step exits with a non-zero code.
+Pagination must be supported for all list endpoints.
+The system must enforce authentication on every API request.
+Dashboards must display real-time error rate, latency, and throughput.

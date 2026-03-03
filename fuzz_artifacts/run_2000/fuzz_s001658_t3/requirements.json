@@ -1,0 +1,68 @@
+{
+  "requirements": [
+    {
+      "id": "a85d862ab26a",
+      "text": "The API must follow the versioning contract."
+    },
+    {
+      "id": "7abbd280f6e3",
+      "text": "The pipeline must complete reliably under normal and degraded conditions."
+    },
+    {
+      "id": "6fe0c7c2f196",
+      "text": "Errors must be handled gracefully and reported to the caller."
+    },
+    {
+      "id": "c6d8ba8acee5",
+      "text": "invariant inv.test_pass: tests.exit_code == 0"
+    },
+    {
+      "id": "6ab8151398e8",
+      "text": "invariant inv.no_empty_sections: sections[*].tasks > 0"
+    },
+    {
+      "id": "3c8a8369a4b4",
+      "text": "invariant inv.encryption_at_rest: storage[*].encrypted == true"
+    },
+    {
+      "id": "18b52f099454",
+      "text": "artifact compliance_report.json governance"
+    },
+    {
+      "id": "529353818a64",
+      "text": "artifact manifest.json engine"
+    },
+    {
+      "id": "5af3874f7cbd",
+      "text": "execute step step.lint ruff check src/"
+    },
+    {
+      "id": "637b0bd74541",
+      "text": "execute step step.test pytest tests/"
+    },
+    {
+      "id": "6bdb57167f75",
+      "text": "execute step step.release python scripts/cut_release.py"
+    },
+    {
+      "id": "56e4d3122df7",
+      "text": "execute step step.build python -m build"
+    },
+    {
+      "id": "0fb244ef0023",
+      "text": "instruction step.test_instr pytest tests/"
+    },
+    {
+      "id": "c8db07a0d10a",
+      "text": "instruction step.docs_instr mkdocs build"
+    },
+    {
+      "id": "79f9287a92ca",
+      "text": "codegen default go"
+    },
+    {
+      "id": "86be9c592c7a",
+      "text": "determinism canonical json build"
+    }
+  ]
+}

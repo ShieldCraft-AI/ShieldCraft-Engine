@@ -1,0 +1,285 @@
+{
+  "items": [
+    {
+      "action": "Ensure The system  support horizontal scaling without data loss.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must support horizontal scaling without data loss.",
+        "source": {
+          "line": 661,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "e720106012fa"
+      },
+      "id": "2f069bf61bf9",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must support horizontal scaling without data loss.",
+      "value": "The system must support horizontal scaling without data loss."
+    },
+    {
+      "action": "Ensure All data  be validated before processing.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All data must be validated before processing.",
+        "source": {
+          "line": 3742,
+          "ptr": "/sections/1/description"
+        },
+        "source_excerpt_hash": "818c314f23a4"
+      },
+      "id": "0231026206cb",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All data must be validated before processing.",
+      "value": "All data must be validated before processing."
+    },
+    {
+      "action": "Verify that invariant 'inv.rate_limit_active' holds: api.rate_limit_enabled == true",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.rate_limit_active' holds: api.rate_limit_enabled == true",
+        "source": {
+          "line": 7217,
+          "ptr": "/invariants/0"
+        }
+      },
+      "id": "f40bd3a1494d",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.rate_limit_active' holds: api.rate_limit_enabled == true",
+      "value": "Verify that invariant 'inv.rate_limit_active' holds: api.rate_limit_enabled == true"
+    },
+    {
+      "action": "Verify that invariant 'inv.no_empty_sections' holds: sections[*].tasks > 0",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.no_empty_sections' holds: sections[*].tasks > 0",
+        "source": {
+          "line": 8410,
+          "ptr": "/invariants/1"
+        }
+      },
+      "id": "45e4234a415b",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.no_empty_sections' holds: sections[*].tasks > 0",
+      "value": "Verify that invariant 'inv.no_empty_sections' holds: sections[*].tasks > 0"
+    },
+    {
+      "action": "Verify that invariant 'inv.retention_enforced' holds: data[*].age <= retention.max_days",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.retention_enforced' holds: data[*].age <= retention.max_days",
+        "source": {
+          "line": 6171,
+          "ptr": "/invariants/2"
+        }
+      },
+      "id": "b5c170a7dd79",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.retention_enforced' holds: data[*].age <= retention.max_days",
+      "value": "Verify that invariant 'inv.retention_enforced' holds: data[*].age <= retention.max_days"
+    },
+    {
+      "action": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+        "source": {
+          "line": 3494,
+          "ptr": "/artifact_contract/artifacts/0"
+        }
+      },
+      "id": "9b97c058225b",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+      "value": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification."
+    },
+    {
+      "action": "Verify build determinism by comparing repeated build outputs.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.verify_instr': python scripts/verify_determinism.py",
+        "source": {
+          "line": 9347,
+          "ptr": "/instructions/0"
+        }
+      },
+      "id": "07c0ae6752d7",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.verify_instr': python scripts/verify_determinism.py",
+      "value": "Complete instruction 'step.verify_instr': python scripts/verify_determinism.py"
+    },
+    {
+      "action": "Complete instruction 'step.test_instr': pytest tests/",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.test_instr': pytest tests/",
+        "source": {
+          "line": 7711,
+          "ptr": "/instructions/1"
+        }
+      },
+      "id": "5ff65f4fbca6",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.test_instr': pytest tests/",
+      "value": "Complete instruction 'step.test_instr': pytest tests/"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,293 @@
+{
+  "items": [
+    {
+      "action": "Ensure The system  support horizontal scaling without data loss.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must support horizontal scaling without data loss.",
+        "source": {
+          "line": 661,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "e720106012fa"
+      },
+      "id": "2f069bf61bf9",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must support horizontal scaling without data loss.",
+      "value": "The system must support horizontal scaling without data loss."
+    },
+    {
+      "action": "Ensure All external communication  use encrypted channels.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All external communication must use encrypted channels.",
+        "source": {
+          "line": 3742,
+          "ptr": "/sections/1/description"
+        },
+        "source_excerpt_hash": "59b6fc9404ad"
+      },
+      "id": "6affdaa9fe74",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All external communication must use encrypted channels.",
+      "value": "All external communication must use encrypted channels."
+    },
+    {
+      "action": "Ensure All data  be validated before processing.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All data must be validated before processing.",
+        "source": {
+          "line": 5750,
+          "ptr": "/sections/2/description"
+        },
+        "source_excerpt_hash": "818c314f23a4"
+      },
+      "id": "6f471decb23f",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/2/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/2/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All data must be validated before processing.",
+      "value": "All data must be validated before processing."
+    },
+    {
+      "action": "Confirm agent 'agent.observer' fulfils the 'observability_agent' role.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.observer' fulfils the 'observability_agent' role.",
+        "source": {
+          "line": 8802,
+          "ptr": "/agents/0"
+        }
+      },
+      "id": "1175582061da",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.observer' fulfils the 'observability_agent' role.",
+      "value": "Confirm agent 'agent.observer' fulfils the 'observability_agent' role."
+    },
+    {
+      "action": "Confirm agent 'agent.reviewer' fulfils the 'code_reviewer' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.reviewer' fulfils the 'code_reviewer' role (mandatory).",
+        "source": {
+          "line": 4366,
+          "ptr": "/agents/1"
+        }
+      },
+      "id": "875c1a94da7a",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.reviewer' fulfils the 'code_reviewer' role (mandatory).",
+      "value": "Confirm agent 'agent.reviewer' fulfils the 'code_reviewer' role (mandatory)."
+    },
+    {
+      "action": "Verify artifact 'coverage_report.json' is produced by 'engine' with canonical hash verification.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'coverage_report.json' is produced by 'engine' with canonical hash verification.",
+        "source": {
+          "line": 3494,
+          "ptr": "/artifact_contract/artifacts/0"
+        }
+      },
+      "id": "3bfb222ce166",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'coverage_report.json' is produced by 'engine' with canonical hash verification.",
+      "value": "Verify artifact 'coverage_report.json' is produced by 'engine' with canonical hash verification."
+    },
+    {
+      "action": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification.",
+        "source": {
+          "line": 6928,
+          "ptr": "/artifact_contract/artifacts/1"
+        }
+      },
+      "id": "d340c58a7f9b",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification.",
+      "value": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification."
+    },
+    {
+      "action": "Verify artifact 'audit_log.json' is produced by 'engine'.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'audit_log.json' is produced by 'engine'.",
+        "source": {
+          "line": 9833,
+          "ptr": "/artifact_contract/artifacts/2"
+        }
+      },
+      "id": "65b1de18bd30",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'audit_log.json' is produced by 'engine'.",
+      "value": "Verify artifact 'audit_log.json' is produced by 'engine'."
+    }
+  ],
+  "status": "draft"
+}

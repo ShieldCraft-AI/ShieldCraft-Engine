@@ -1,0 +1,4 @@
+The engine shall reject requests that lack a valid session token.
+Metrics must be exported to the configured observability backend every 30 seconds.
+The output must never contain personally identifiable information.
+The system must emit an alert when error rate exceeds 1% over a 5-minute window.

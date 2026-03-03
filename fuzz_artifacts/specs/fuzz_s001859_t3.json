@@ -1,0 +1,135 @@
+{
+  "agents": [
+    {
+      "id": "agent.tester",
+      "mandatory": true,
+      "role": "test_runner"
+    },
+    {
+      "id": "agent.auditor",
+      "mandatory": true,
+      "role": "compliance_auditor"
+    },
+    {
+      "id": "agent.deployer",
+      "mandatory": false,
+      "role": "deployment_manager"
+    }
+  ],
+  "codegen_targets": [
+    {
+      "language": "go",
+      "name": "default"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 3
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "trivy fs .",
+        "id": "step.scan"
+      },
+      {
+        "command": "mypy src/",
+        "id": "step.typecheck"
+      },
+      {
+        "command": "ruff check src/",
+        "id": "step.lint"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.build_instr",
+      "steps": [
+        "python -m build"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.scan_instr",
+      "steps": [
+        "trivy fs ."
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.release_instr",
+      "steps": [
+        "python scripts/cut_release.py"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.encryption_at_rest",
+      "rule": "storage[*].encrypted == true"
+    },
+    {
+      "id": "inv.schema_valid",
+      "rule": "spec.schema_version >= 1"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s001859_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.6"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pipeline": {
+    "initial": "accepted",
+    "states": [
+      "accepted",
+      "validated",
+      "ready"
+    ],
+    "terminal": "ready"
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "Service performance must be monitored continuously.",
+      "id": "section_1",
+      "name": "governance",
+      "tasks": [
+        "governance"
+      ]
+    },
+    {
+      "description": "The system should emit metrics for all observable operations.",
+      "id": "section_2",
+      "name": "authentication",
+      "tasks": [
+        "authentication"
+      ]
+    },
+    {
+      "description": "Compliance reports must be generated on every release.",
+      "id": "section_3",
+      "name": "deployment",
+      "tasks": [
+        "deployment"
+      ]
+    },
+    {
+      "description": "All code changes must be covered by automated tests.",
+      "id": "section_4",
+      "name": "security",
+      "tasks": [
+        "security"
+      ]
+    }
+  ]
+}

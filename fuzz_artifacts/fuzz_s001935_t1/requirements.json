@@ -1,0 +1,28 @@
+{
+  "requirements": [
+    {
+      "id": "9dcfaa27084e",
+      "text": "All data must be validated before processing."
+    },
+    {
+      "id": "55aa7895ded9",
+      "text": "The system must log all security-relevant events."
+    },
+    {
+      "id": "a85d862ab26a",
+      "text": "The API must follow the versioning contract."
+    },
+    {
+      "id": "750897caee75",
+      "text": "agent agent.deployer deployment_manager"
+    },
+    {
+      "id": "74ecf21069f8",
+      "text": "agent agent.reviewer code_reviewer"
+    },
+    {
+      "id": "26575362f605",
+      "text": "agent agent.tester test_runner"
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The governance module must verify the spec signature before processing. Database connections must be pooled and must not exceed the configured maximum. All service-to-service calls must carry a signed JWT credential. The system must retry failed operations up to three times with exponential backoff. The system must provide an audit trail of all access to personal data.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The governance module must verify the spec signature before processing. Database connections must be pooled and must not exceed the configured maximum. All service-to-service calls must carry a signed",
+        "source": {
+          "line": 2255,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "21f474570147"
+      },
+      "id": "dd83f77201cf",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The governance module must verify the spec signature before processing. Database connections must be pooled and must not exceed the configured maximum. All service-to-service calls must carry a signed JWT credential. The system must retry failed operations up to three times with exponential backoff. The system must provide an audit trail of all access to personal data.",
+      "value": "The governance module must verify the spec signature before processing. Database connections must be pooled and must not exceed the configured maximum. All service-to-service calls must carry a signed JWT credential. The system must retry failed operations up to three times with exponential backoff. The system must provide an audit trail of all access to personal data."
+    },
+    {
+      "action": "Ensure The governance module  verify the spec signature before processing.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The governance module must verify the spec signature before processing.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "26469edd2f3e"
+      },
+      "id": "6763afe4b76d",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The governance module must verify the spec signature before processing.",
+      "value": "The governance module must verify the spec signature before processing."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Database connections must be pooled and must not exceed the configured maximum.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Database connections must be pooled and must not exceed the configured maximum.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "9396800e443f"
+      },
+      "id": "093b762432e1",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Database connections must be pooled and must not exceed the configured maximum.",
+      "value": "Database connections must be pooled and must not exceed the configured maximum."
+    },
+    {
+      "action": "Ensure All service-to-service calls  carry a signed JWT credential.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All service-to-service calls must carry a signed JWT credential.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "8dafe10c979d"
+      },
+      "id": "bbf72a8453fe",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All service-to-service calls must carry a signed JWT credential.",
+      "value": "All service-to-service calls must carry a signed JWT credential."
+    },
+    {
+      "action": "Ensure The system  retry failed operations up to three times with exponential backoff.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must retry failed operations up to three times with exponential backoff.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "6e6cdb9b5912"
+      },
+      "id": "bb725f3023cf",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must retry failed operations up to three times with exponential backoff.",
+      "value": "The system must retry failed operations up to three times with exponential backoff."
+    },
+    {
+      "action": "Ensure The system  provide an audit trail of all access to personal data.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must provide an audit trail of all access to personal data.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "08cdeaf02cd5"
+      },
+      "id": "453a8b713614",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must provide an audit trail of all access to personal data.",
+      "value": "The system must provide an audit trail of all access to personal data."
+    }
+  ],
+  "status": "draft"
+}

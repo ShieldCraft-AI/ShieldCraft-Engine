@@ -1,0 +1,96 @@
+{
+  "agents": [
+    {
+      "id": "agent.governance",
+      "mandatory": true,
+      "role": "governance_enforcer"
+    },
+    {
+      "id": "agent.reviewer",
+      "mandatory": true,
+      "role": "code_reviewer"
+    }
+  ],
+  "instructions": [
+    {
+      "id": "step.typecheck_instr",
+      "steps": [
+        "mypy src/"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.release_instr",
+      "steps": [
+        "python scripts/cut_release.py"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.scan_instr",
+      "steps": [
+        "trivy fs ."
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.log_all_events",
+      "rule": "events[*].logged == true"
+    },
+    {
+      "id": "inv.encryption_at_rest",
+      "rule": "storage[*].encrypted == true"
+    },
+    {
+      "id": "inv.test_pass",
+      "rule": "tests.exit_code == 0"
+    },
+    {
+      "id": "inv.no_plaintext_secrets",
+      "rule": "config[*].secret_plaintext == false"
+    },
+    {
+      "id": "inv.retention_enforced",
+      "rule": "data[*].age <= retention.max_days"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s001668_t2",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.1"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "sections": [
+    {
+      "description": "The pipeline must complete reliably under normal and degraded conditions.",
+      "id": "section_1",
+      "name": "compliance",
+      "tasks": [
+        "compliance"
+      ]
+    },
+    {
+      "description": "Personal data must be handled in accordance with the privacy policy.",
+      "id": "section_2",
+      "name": "configuration",
+      "tasks": [
+        "configuration"
+      ]
+    },
+    {
+      "description": "All code changes must be covered by automated tests.",
+      "id": "section_3",
+      "name": "data validation",
+      "tasks": [
+        "data validation"
+      ]
+    }
+  ]
+}

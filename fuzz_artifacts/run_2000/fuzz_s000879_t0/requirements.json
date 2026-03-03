@@ -1,0 +1,74 @@
+{
+  "requirements": [
+    {
+      "hash": "005d093c2226",
+      "id": "4d03c31c143b",
+      "line": 3,
+      "norm": "users must authenticate using multi-factor authentication before accessing sensitive data",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Users must authenticate using multi-factor authentication before accessing sensitive data.",
+      "type": "MUST"
+    },
+    {
+      "hash": "0582aa0b4cb1",
+      "id": "a1d5fa6196bf",
+      "line": 2,
+      "norm": "intermediate artifacts must be deleted after successful pipeline completion",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Intermediate artifacts must be deleted after successful pipeline completion.",
+      "type": "MUST"
+    },
+    {
+      "hash": "69b376d60e31",
+      "id": "046972df5c38",
+      "line": 4,
+      "norm": "the api must enforce rate limits and return http 429 when exceeded",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The API must enforce rate limits and return HTTP 429 when exceeded.",
+      "type": "MUST"
+    },
+    {
+      "hash": "7b53989b03fd",
+      "id": "632cb3522992",
+      "line": 5,
+      "norm": "the engine must produce canonical json output with sorted keys",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine must produce canonical JSON output with sorted keys.",
+      "type": "MUST"
+    },
+    {
+      "hash": "a72c50a1e5ec",
+      "id": "6c25c052d792",
+      "line": 1,
+      "norm": "the engine must complete within the configured execution timeout",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine must complete within the configured execution timeout.",
+      "type": "MUST"
+    },
+    {
+      "hash": "b628ddf79b0d",
+      "id": "f4eacb27608c",
+      "line": 6,
+      "norm": "every build must pass all unit tests before being promoted",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Every build must pass all unit tests before being promoted.",
+      "type": "MUST"
+    },
+    {
+      "hash": "ca59f9edb664",
+      "id": "8fdb78694fb2",
+      "line": 7,
+      "norm": "sensitive fields must be redacted from all log output",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Sensitive fields must be redacted from all log output.",
+      "type": "MUST"
+    }
+  ]
+}

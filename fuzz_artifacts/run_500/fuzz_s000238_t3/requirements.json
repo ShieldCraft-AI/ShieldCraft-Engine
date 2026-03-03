@@ -1,0 +1,52 @@
+{
+  "requirements": [
+    {
+      "id": "9dcfaa27084e",
+      "text": "All data must be validated before processing."
+    },
+    {
+      "id": "7ed748461ef0",
+      "text": "invariant inv.log_all_events: events[*].logged == true"
+    },
+    {
+      "id": "6037b15fe7dd",
+      "text": "invariant inv.no_plaintext_secrets: config[*].secret_plaintext == false"
+    },
+    {
+      "id": "6257d1e85664",
+      "text": "invariant inv.retention_enforced: data[*].age <= retention.max_days"
+    },
+    {
+      "id": "74ecf21069f8",
+      "text": "agent agent.reviewer code_reviewer"
+    },
+    {
+      "id": "c896be993a67",
+      "text": "agent agent.validator spec_validator"
+    },
+    {
+      "id": "18b52f099454",
+      "text": "artifact compliance_report.json governance"
+    },
+    {
+      "id": "9dd4f71cd948",
+      "text": "artifact sbom.json security"
+    },
+    {
+      "id": "4bace917c4a9",
+      "text": "execute step step.typecheck mypy src/"
+    },
+    {
+      "id": "a32ee4f805bf",
+      "text": "instruction step.release_instr python scripts/cut_release.py"
+    },
+    {
+      "id": "b8c3172c953b",
+      "text": "instruction step.typecheck_instr mypy src/"
+    },
+    {
+      "id": "86be9c592c7a",
+      "text": "determinism canonical json build"
+    }
+  ]
+}

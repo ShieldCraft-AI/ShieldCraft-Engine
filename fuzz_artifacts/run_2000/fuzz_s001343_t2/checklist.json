@@ -1,0 +1,219 @@
+{
+  "items": [
+    {
+      "action": "Ensure The pipeline  complete reliably under normal and degraded conditions.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The pipeline must complete reliably under normal and degraded conditions.",
+        "source": {
+          "line": 4710,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "9c07d96eec3a"
+      },
+      "id": "d8880c55a806",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The pipeline must complete reliably under normal and degraded conditions.",
+      "value": "The pipeline must complete reliably under normal and degraded conditions."
+    },
+    {
+      "action": "Ensure Errors  be handled gracefully and reported to the caller.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Errors must be handled gracefully and reported to the caller.",
+        "source": {
+          "line": 2436,
+          "ptr": "/sections/1/description"
+        },
+        "source_excerpt_hash": "6f2615f38cb8"
+      },
+      "id": "8ef7bd10f55c",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Errors must be handled gracefully and reported to the caller.",
+      "value": "Errors must be handled gracefully and reported to the caller."
+    },
+    {
+      "action": "Verify that invariant 'inv.no_plaintext_secrets' holds: config[*].secret_plaintext == false",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.no_plaintext_secrets' holds: config[*].secret_plaintext == false",
+        "source": {
+          "line": 8462,
+          "ptr": "/invariants/0"
+        }
+      },
+      "id": "77de9c903266",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.no_plaintext_secrets' holds: config[*].secret_plaintext == false",
+      "value": "Verify that invariant 'inv.no_plaintext_secrets' holds: config[*].secret_plaintext == false"
+    },
+    {
+      "action": "Complete instruction 'step.typecheck_instr': mypy src/",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.typecheck_instr': mypy src/",
+        "source": {
+          "line": 8753,
+          "ptr": "/instructions/0"
+        }
+      },
+      "id": "ba06c3291700",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.typecheck_instr': mypy src/",
+      "value": "Complete instruction 'step.typecheck_instr': mypy src/"
+    },
+    {
+      "action": "Complete instruction 'step.build_instr': python -m build",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.build_instr': python -m build",
+        "source": {
+          "line": 9742,
+          "ptr": "/instructions/1"
+        }
+      },
+      "id": "a92380b4c489",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.build_instr': python -m build",
+      "value": "Complete instruction 'step.build_instr': python -m build"
+    },
+    {
+      "action": "Verify build determinism by running repeated builds and comparing artifacts for bitwise identity.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.verify_instr': python scripts/verify_determinism.py",
+        "source": {
+          "line": 2052,
+          "ptr": "/instructions/2"
+        }
+      },
+      "id": "ad8e292699b2",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.verify_instr': python scripts/verify_determinism.py",
+      "value": "Complete instruction 'step.verify_instr': python scripts/verify_determinism.py"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,334 @@
+{
+  "items": [
+    {
+      "action": "Ensure Compliance reports  be generated on every release.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Compliance reports must be generated on every release.",
+        "source": {
+          "line": 4710,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "442ecbd49ce1"
+      },
+      "id": "841d3520b37c",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Compliance reports must be generated on every release.",
+      "value": "Compliance reports must be generated on every release."
+    },
+    {
+      "action": "Ensure Incident response procedures  be documented and rehearsed.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Incident response procedures must be documented and rehearsed.",
+        "source": {
+          "line": 2436,
+          "ptr": "/sections/1/description"
+        },
+        "source_excerpt_hash": "1c8110287e6c"
+      },
+      "id": "b323a664725b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Incident response procedures must be documented and rehearsed.",
+      "value": "Incident response procedures must be documented and rehearsed."
+    },
+    {
+      "action": "Ensure Users  authenticate before accessing any protected resource.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Users must authenticate before accessing any protected resource.",
+        "source": {
+          "line": 8067,
+          "ptr": "/sections/2/description"
+        },
+        "source_excerpt_hash": "80a33ec6ab9e"
+      },
+      "id": "a4073704effe",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/2/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/2/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Users must authenticate before accessing any protected resource.",
+      "value": "Users must authenticate before accessing any protected resource."
+    },
+    {
+      "action": "Ensure All external communication  use encrypted channels.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All external communication must use encrypted channels.",
+        "source": {
+          "line": 4474,
+          "ptr": "/sections/3/description"
+        },
+        "source_excerpt_hash": "59b6fc9404ad"
+      },
+      "id": "21891f19c6b8",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/3/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/3/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All external communication must use encrypted channels.",
+      "value": "All external communication must use encrypted channels."
+    },
+    {
+      "action": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory).",
+        "source": {
+          "line": 3468,
+          "ptr": "/agents/0"
+        }
+      },
+      "id": "16590ce663c1",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory).",
+      "value": "Confirm agent 'agent.tester' fulfils the 'test_runner' role (mandatory)."
+    },
+    {
+      "action": "Confirm agent 'agent.deployer' fulfils the 'deployment_manager' role.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.deployer' fulfils the 'deployment_manager' role.",
+        "source": {
+          "line": 8945,
+          "ptr": "/agents/1"
+        }
+      },
+      "id": "2609244aae92",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.deployer' fulfils the 'deployment_manager' role.",
+      "value": "Confirm agent 'agent.deployer' fulfils the 'deployment_manager' role."
+    },
+    {
+      "action": "Confirm agent 'agent.auditor' fulfils the 'compliance_auditor' role (mandatory).",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Confirm agent 'agent.auditor' fulfils the 'compliance_auditor' role (mandatory).",
+        "source": {
+          "line": 9739,
+          "ptr": "/agents/2"
+        }
+      },
+      "id": "727b4727cc41",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/agents/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm agent 'agent.auditor' fulfils the 'compliance_auditor' role (mandatory).",
+      "value": "Confirm agent 'agent.auditor' fulfils the 'compliance_auditor' role (mandatory)."
+    },
+    {
+      "action": "Complete instruction 'step.build_instr': python -m build",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.build_instr': python -m build",
+        "source": {
+          "line": 8753,
+          "ptr": "/instructions/0"
+        }
+      },
+      "id": "98035a78d362",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.build_instr': python -m build",
+      "value": "Complete instruction 'step.build_instr': python -m build"
+    },
+    {
+      "action": "Complete instruction 'step.test_instr': pytest tests/",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.test_instr': pytest tests/",
+        "source": {
+          "line": 9742,
+          "ptr": "/instructions/1"
+        }
+      },
+      "id": "5ff65f4fbca6",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.test_instr': pytest tests/",
+      "value": "Complete instruction 'step.test_instr': pytest tests/"
+    }
+  ],
+  "status": "draft"
+}

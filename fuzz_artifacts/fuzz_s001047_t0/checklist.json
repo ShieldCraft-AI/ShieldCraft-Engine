@@ -1,0 +1,292 @@
+{
+  "items": [
+    {
+      "action": "Ensure Every change to the spec  be reviewed and approved before deployment. The retention policy  automatically purge expired personal data. User consent  be recorded before collecting any personal data. All dependencies  be scanned for known vulnerabilities before each release. Deprecated endpoints  respond with a Deprecation header and sunset date. The engine  complete within the configured execution timeout.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Every change to the spec must be reviewed and approved before deployment. The retention policy must automatically purge expired personal data. User consent must be recorded before collecting any perso",
+        "source": {
+          "line": 2255,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "345a2e09c657"
+      },
+      "id": "1ee68bee54ae",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Every change to the spec must be reviewed and approved before deployment. The retention policy must automatically purge expired personal data. User consent must be recorded before collecting any personal data. All dependencies must be scanned for known vulnerabilities before each release. Deprecated endpoints must respond with a Deprecation header and sunset date. The engine must complete within the configured execution timeout.",
+      "value": "Every change to the spec must be reviewed and approved before deployment. The retention policy must automatically purge expired personal data. User consent must be recorded before collecting any personal data. All dependencies must be scanned for known vulnerabilities before each release. Deprecated endpoints must respond with a Deprecation header and sunset date. The engine must complete within the configured execution timeout."
+    },
+    {
+      "action": "Ensure Every change to the spec  be reviewed and approved before deployment.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Every change to the spec must be reviewed and approved before deployment.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "0f963aec8ecc"
+      },
+      "id": "ec7ca9f35093",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Every change to the spec must be reviewed and approved before deployment.",
+      "value": "Every change to the spec must be reviewed and approved before deployment."
+    },
+    {
+      "action": "Ensure The retention policy  automatically purge expired personal data.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The retention policy must automatically purge expired personal data.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "58c70c301c5a"
+      },
+      "id": "2e0e13e26d0c",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The retention policy must automatically purge expired personal data.",
+      "value": "The retention policy must automatically purge expired personal data."
+    },
+    {
+      "action": "Ensure User consent  be recorded before collecting any personal data.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "User consent must be recorded before collecting any personal data.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "c3d1726115e0"
+      },
+      "id": "2090eec321e6",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "User consent must be recorded before collecting any personal data.",
+      "value": "User consent must be recorded before collecting any personal data."
+    },
+    {
+      "action": "Ensure All dependencies  be scanned for known vulnerabilities before each release.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All dependencies must be scanned for known vulnerabilities before each release.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "9df704bdd4fe"
+      },
+      "id": "1d0dee9bb156",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All dependencies must be scanned for known vulnerabilities before each release.",
+      "value": "All dependencies must be scanned for known vulnerabilities before each release."
+    },
+    {
+      "action": "Ensure Deprecated endpoints  respond with a Deprecation header and sunset date.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Deprecated endpoints must respond with a Deprecation header and sunset date.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "b47f4e5bd34f"
+      },
+      "id": "27bb94f05491",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Deprecated endpoints must respond with a Deprecation header and sunset date.",
+      "value": "Deprecated endpoints must respond with a Deprecation header and sunset date."
+    },
+    {
+      "action": "Ensure The engine  complete within the configured execution timeout.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The engine must complete within the configured execution timeout.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "292bc958d56b"
+      },
+      "id": "3f12bb035cee",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The engine must complete within the configured execution timeout.",
+      "value": "The engine must complete within the configured execution timeout."
+    }
+  ],
+  "status": "draft"
+}

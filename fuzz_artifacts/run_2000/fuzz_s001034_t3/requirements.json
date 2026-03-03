@@ -1,0 +1,56 @@
+{
+  "requirements": [
+    {
+      "id": "b40c091a965a",
+      "text": "Service performance must be monitored continuously."
+    },
+    {
+      "id": "289205615f4a",
+      "text": "Users must authenticate before accessing any protected resource."
+    },
+    {
+      "id": "1e9a6405d893",
+      "text": "Governance rules must be enforced on every build."
+    },
+    {
+      "id": "74ecf21069f8",
+      "text": "agent agent.reviewer code_reviewer"
+    },
+    {
+      "id": "ac554668b737",
+      "text": "agent agent.governance governance_enforcer"
+    },
+    {
+      "id": "040cf01c3134",
+      "text": "agent agent.auditor compliance_auditor"
+    },
+    {
+      "id": "27bdf0755962",
+      "text": "artifact audit_log.json engine"
+    },
+    {
+      "id": "5da2eed4dff4",
+      "text": "artifact checklist.json engine"
+    },
+    {
+      "id": "529353818a64",
+      "text": "artifact manifest.json engine"
+    },
+    {
+      "id": "2db46738a512",
+      "text": "execute step step.scan trivy fs ."
+    },
+    {
+      "id": "21bd7aa20c01",
+      "text": "execute step step.docs mkdocs build"
+    },
+    {
+      "id": "51112a874bdc",
+      "text": "instruction step.scan_instr trivy fs ."
+    },
+    {
+      "id": "86be9c592c7a",
+      "text": "determinism canonical json build"
+    }
+  ]
+}

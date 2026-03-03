@@ -1,0 +1,372 @@
+{
+  "items": [
+    {
+      "action": "Ensure The engine shall reject requests that lack a valid session token. Critical failures  be captured in a structured incident record. Transient errors  be retried automatically; permanent errors  be surfaced immediately. The system  return structured error responses with a machine-readable error code. Audit events  be forwarded to the SIEM platform within 60 seconds. Every change to the spec  be reviewed and approved before deployment. Governance contracts  be honoured at all times. Health check endpoints  respond within 200 ms.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The engine shall reject requests that lack a valid session token. Critical failures must be captured in a structured incident record. Transient errors must be retried automatically; permanent errors m",
+        "source": {
+          "line": 2255,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "7e2bbc9aa597"
+      },
+      "id": "7351959e63b3",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The engine shall reject requests that lack a valid session token. Critical failures must be captured in a structured incident record. Transient errors must be retried automatically; permanent errors must be surfaced immediately. The system must return structured error responses with a machine-readable error code. Audit events must be forwarded to the SIEM platform within 60 seconds. Every change to the spec must be reviewed and approved before deployment. Governance contracts must be honoured at all times. Health check endpoints must respond within 200 ms.",
+      "value": "The engine shall reject requests that lack a valid session token. Critical failures must be captured in a structured incident record. Transient errors must be retried automatically; permanent errors must be surfaced immediately. The system must return structured error responses with a machine-readable error code. Audit events must be forwarded to the SIEM platform within 60 seconds. Every change to the spec must be reviewed and approved before deployment. Governance contracts must be honoured at all times. Health check endpoints must respond within 200 ms."
+    },
+    {
+      "action": "Ensure The engine shall reject requests that lack a valid session token.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "medium",
+      "confidence_meta": {
+        "justification": "explicit_fields",
+        "source": "derived"
+      },
+      "evidence": {
+        "quote": "The engine shall reject requests that lack a valid session token.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        }
+      },
+      "id": "c8f941bc3345",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "structural",
+        "justification": "explicit_fields",
+        "source": "derived",
+        "tier": "B"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The engine shall reject requests that lack a valid session token.",
+      "value": "The engine shall reject requests that lack a valid session token."
+    },
+    {
+      "action": "Ensure Critical failures  be captured in a structured incident record.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Critical failures must be captured in a structured incident record.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "f7129674b91d"
+      },
+      "id": "ba7997f24c67",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Critical failures must be captured in a structured incident record.",
+      "value": "Critical failures must be captured in a structured incident record."
+    },
+    {
+      "action": "Ensure Transient errors  be retried automatically; permanent errors  be surfaced immediately.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Transient errors must be retried automatically; permanent errors must be surfaced immediately.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "649e14acfc32"
+      },
+      "id": "fe5023bec32b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Transient errors must be retried automatically; permanent errors must be surfaced immediately.",
+      "value": "Transient errors must be retried automatically; permanent errors must be surfaced immediately."
+    },
+    {
+      "action": "Ensure The system  return structured error responses with a machine-readable error code.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must return structured error responses with a machine-readable error code.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "850b6aa755a5"
+      },
+      "id": "d033512a4af8",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must return structured error responses with a machine-readable error code.",
+      "value": "The system must return structured error responses with a machine-readable error code."
+    },
+    {
+      "action": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "bfb40b7e3223"
+      },
+      "id": "528efbc46c9f",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "value": "Audit events must be forwarded to the SIEM platform within 60 seconds."
+    },
+    {
+      "action": "Ensure Every change to the spec  be reviewed and approved before deployment.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Every change to the spec must be reviewed and approved before deployment.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "0f963aec8ecc"
+      },
+      "id": "4850da66306f",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Every change to the spec must be reviewed and approved before deployment.",
+      "value": "Every change to the spec must be reviewed and approved before deployment."
+    },
+    {
+      "action": "Ensure Governance contracts  be honoured at all times.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Governance contracts must be honoured at all times.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "930ec8c6d555"
+      },
+      "id": "cdbba9401675",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Governance contracts must be honoured at all times.",
+      "value": "Governance contracts must be honoured at all times."
+    },
+    {
+      "action": "Ensure Health check endpoints  respond within 200 ms.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Health check endpoints must respond within 200 ms.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "fd405da0dd39"
+      },
+      "id": "f8bb6dc1ae6b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Health check endpoints must respond within 200 ms.",
+      "value": "Health check endpoints must respond within 200 ms."
+    }
+  ],
+  "status": "draft"
+}

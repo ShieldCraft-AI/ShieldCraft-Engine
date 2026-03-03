@@ -1,0 +1,133 @@
+{
+  "agents": [
+    {
+      "id": "agent.reviewer",
+      "mandatory": true,
+      "role": "code_reviewer"
+    },
+    {
+      "id": "agent.auditor",
+      "mandatory": true,
+      "role": "compliance_auditor"
+    },
+    {
+      "id": "agent.tester",
+      "mandatory": true,
+      "role": "test_runner"
+    }
+  ],
+  "codegen_targets": [
+    {
+      "language": "rust",
+      "name": "default"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 2
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "pytest tests/",
+        "id": "step.test"
+      },
+      {
+        "command": "ruff check src/",
+        "id": "step.lint"
+      },
+      {
+        "command": "python scripts/verify_determinism.py",
+        "id": "step.verify"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.scan_instr",
+      "steps": [
+        "trivy fs ."
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.release_instr",
+      "steps": [
+        "python scripts/cut_release.py"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.docs_instr",
+      "steps": [
+        "mkdocs build"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [],
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s000002_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.3"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "Dependencies must be kept up to date and free of known vulnerabilities.",
+      "id": "section_1",
+      "name": "reliability",
+      "tasks": [
+        "reliability"
+      ]
+    },
+    {
+      "description": "Incident response procedures must be documented and rehearsed.",
+      "id": "section_2",
+      "name": "observability",
+      "tasks": [
+        "observability"
+      ]
+    },
+    {
+      "description": "The API must follow the versioning contract.",
+      "id": "section_3",
+      "name": "governance",
+      "tasks": [
+        "governance"
+      ]
+    },
+    {
+      "description": "All code changes must be covered by automated tests.",
+      "id": "section_4",
+      "name": "logging",
+      "tasks": [
+        "logging"
+      ]
+    },
+    {
+      "description": "The pipeline must complete reliably under normal and degraded conditions.",
+      "id": "section_5",
+      "name": "error handling",
+      "tasks": [
+        "error handling"
+      ]
+    },
+    {
+      "description": "Retention schedules must be defined and enforced for all data classes.",
+      "id": "section_6",
+      "name": "incident response",
+      "tasks": [
+        "incident response"
+      ]
+    }
+  ]
+}

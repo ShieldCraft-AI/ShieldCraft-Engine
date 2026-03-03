@@ -1,0 +1,40 @@
+{
+  "requirements": [
+    {
+      "id": "9dcfaa27084e",
+      "text": "All data must be validated before processing."
+    },
+    {
+      "id": "a9060ad275e7",
+      "text": "All code changes must be covered by automated tests."
+    },
+    {
+      "id": "8ed18cfa501a",
+      "text": "invariant inv.rate_limit_active: api.rate_limit_enabled == true"
+    },
+    {
+      "id": "0804797dc5cc",
+      "text": "agent agent.observer observability_agent"
+    },
+    {
+      "id": "74ecf21069f8",
+      "text": "agent agent.reviewer code_reviewer"
+    },
+    {
+      "id": "ac554668b737",
+      "text": "agent agent.governance governance_enforcer"
+    },
+    {
+      "id": "b8c3172c953b",
+      "text": "instruction step.typecheck_instr mypy src/"
+    },
+    {
+      "id": "a192bd9837c4",
+      "text": "instruction step.build_instr python -m build"
+    },
+    {
+      "id": "7f94f6a5a6e3",
+      "text": "instruction step.lint_instr ruff check src/"
+    }
+  ]
+}

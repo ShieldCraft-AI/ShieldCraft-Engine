@@ -1,0 +1,40 @@
+{
+  "requirements": [
+    {
+      "id": "6f268f65bcf0",
+      "text": "Compliance reports must be generated on every release."
+    },
+    {
+      "id": "8bb7be92da79",
+      "text": "invariant inv.determinism: output.hash == replay.hash"
+    },
+    {
+      "id": "8ed18cfa501a",
+      "text": "invariant inv.rate_limit_active: api.rate_limit_enabled == true"
+    },
+    {
+      "id": "c6d8ba8acee5",
+      "text": "invariant inv.test_pass: tests.exit_code == 0"
+    },
+    {
+      "id": "26575362f605",
+      "text": "agent agent.tester test_runner"
+    },
+    {
+      "id": "74ecf21069f8",
+      "text": "agent agent.reviewer code_reviewer"
+    },
+    {
+      "id": "0804797dc5cc",
+      "text": "agent agent.observer observability_agent"
+    },
+    {
+      "id": "0fb244ef0023",
+      "text": "instruction step.test_instr pytest tests/"
+    },
+    {
+      "id": "a192bd9837c4",
+      "text": "instruction step.build_instr python -m build"
+    }
+  ]
+}

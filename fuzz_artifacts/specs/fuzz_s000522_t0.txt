@@ -1,0 +1,6 @@
+The system must expose a /metrics endpoint in Prometheus exposition format.
+Slow query logs must be enabled and reviewed weekly.
+The system must provide a correlation ID that links logs, traces, and metrics for a single request.
+The engine shall reject requests that lack a valid session token.
+All database writes must be wrapped in a transaction with rollback on failure.
+Metrics must be exported to the configured observability backend every 30 seconds.

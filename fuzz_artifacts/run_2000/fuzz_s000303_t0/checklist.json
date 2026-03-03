@@ -1,0 +1,374 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The API must enforce rate limits and return HTTP 429 when exceeded. The output must never contain personally identifiable information. The engine must complete spec validation in under 2 seconds. The system must pre-warm caches on startup to avoid cold-start latency. Every change to the spec must be reviewed and approved before deployment. Penetration testing must be performed at least once per quarter. The system must comply with GDPR data minimisation principles. All public API endpoints must be versioned.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The API must enforce rate limits and return HTTP 429 when exceeded. The output must never contain personally identifiable information. The engine must complete spec validation in under 2 seconds. The ",
+        "source": {
+          "line": 7142,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "14df9bd846c0"
+      },
+      "id": "2823c89da44a",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The API must enforce rate limits and return HTTP 429 when exceeded. The output must never contain personally identifiable information. The engine must complete spec validation in under 2 seconds. The system must pre-warm caches on startup to avoid cold-start latency. Every change to the spec must be reviewed and approved before deployment. Penetration testing must be performed at least once per quarter. The system must comply with GDPR data minimisation principles. All public API endpoints must be versioned.",
+      "value": "The API must enforce rate limits and return HTTP 429 when exceeded. The output must never contain personally identifiable information. The engine must complete spec validation in under 2 seconds. The system must pre-warm caches on startup to avoid cold-start latency. Every change to the spec must be reviewed and approved before deployment. Penetration testing must be performed at least once per quarter. The system must comply with GDPR data minimisation principles. All public API endpoints must be versioned."
+    },
+    {
+      "action": "Ensure The API  enforce rate limits and return HTTP 429 when exceeded.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The API must enforce rate limits and return HTTP 429 when exceeded.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "3a975733c4fe"
+      },
+      "id": "0f06d8733c40",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The API must enforce rate limits and return HTTP 429 when exceeded.",
+      "value": "The API must enforce rate limits and return HTTP 429 when exceeded."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The output must never contain personally identifiable information.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The output must never contain personally identifiable information.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "e7ff22263244"
+      },
+      "id": "843da0e80c44",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The output must never contain personally identifiable information.",
+      "value": "The output must never contain personally identifiable information."
+    },
+    {
+      "action": "Ensure The engine  complete spec validation in under 2 seconds.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The engine must complete spec validation in under 2 seconds.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "7bd1d025e1ab"
+      },
+      "id": "114dad48c5bf",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The engine must complete spec validation in under 2 seconds.",
+      "value": "The engine must complete spec validation in under 2 seconds."
+    },
+    {
+      "action": "Ensure The system  pre-warm caches on startup to avoid cold-start latency.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must pre-warm caches on startup to avoid cold-start latency.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "42f55437c56c"
+      },
+      "id": "31233c630f2c",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must pre-warm caches on startup to avoid cold-start latency.",
+      "value": "The system must pre-warm caches on startup to avoid cold-start latency."
+    },
+    {
+      "action": "Ensure Every change to the spec  be reviewed and approved before deployment.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Every change to the spec must be reviewed and approved before deployment.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "0f963aec8ecc"
+      },
+      "id": "27d25760348c",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Every change to the spec must be reviewed and approved before deployment.",
+      "value": "Every change to the spec must be reviewed and approved before deployment."
+    },
+    {
+      "action": "Ensure Penetration testing  be performed at least once per quarter.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Penetration testing must be performed at least once per quarter.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "75e6b9d7d7c1"
+      },
+      "id": "74488ae5922b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Penetration testing must be performed at least once per quarter.",
+      "value": "Penetration testing must be performed at least once per quarter."
+    },
+    {
+      "action": "Ensure The system  comply with GDPR data minimisation principles.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must comply with GDPR data minimisation principles.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "835f2382bd9b"
+      },
+      "id": "ee13771e1c5e",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must comply with GDPR data minimisation principles.",
+      "value": "The system must comply with GDPR data minimisation principles."
+    },
+    {
+      "action": "Ensure All public API endpoints  be versioned.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All public API endpoints must be versioned.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "a9563e23dec3"
+      },
+      "id": "69da75009365",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All public API endpoints must be versioned.",
+      "value": "All public API endpoints must be versioned."
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,45 @@
+{
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": true,
+        "id": "compliance_report.json",
+        "provenance": "governance"
+      },
+      {
+        "canonical_hash": false,
+        "id": "gap_report.json",
+        "provenance": "engine"
+      }
+    ]
+  },
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s001960_t1",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.4"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "sections": [
+    {
+      "description": "The API must follow the versioning contract.",
+      "id": "section_1",
+      "name": "dependency management",
+      "tasks": [
+        "dependency management"
+      ]
+    },
+    {
+      "description": "Personal data must be handled in accordance with the privacy policy.",
+      "id": "section_2",
+      "name": "data retention",
+      "tasks": [
+        "data retention"
+      ]
+    }
+  ]
+}

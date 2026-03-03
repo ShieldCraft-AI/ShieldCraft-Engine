@@ -1,0 +1,44 @@
+{
+  "requirements": [
+    {
+      "id": "6f268f65bcf0",
+      "text": "Compliance reports must be generated on every release."
+    },
+    {
+      "id": "55aa7895ded9",
+      "text": "The system must log all security-relevant events."
+    },
+    {
+      "id": "7ed748461ef0",
+      "text": "invariant inv.log_all_events: events[*].logged == true"
+    },
+    {
+      "id": "6257d1e85664",
+      "text": "invariant inv.retention_enforced: data[*].age <= retention.max_days"
+    },
+    {
+      "id": "05cb3d975276",
+      "text": "invariant inv.auth_required: every_request.authenticated == true"
+    },
+    {
+      "id": "fb2e351fd1d7",
+      "text": "execute step step.verify python scripts/verify_determinism.py"
+    },
+    {
+      "id": "4bace917c4a9",
+      "text": "execute step step.typecheck mypy src/"
+    },
+    {
+      "id": "a192bd9837c4",
+      "text": "instruction step.build_instr python -m build"
+    },
+    {
+      "id": "95b260ad7559",
+      "text": "codegen default rust"
+    },
+    {
+      "id": "86be9c592c7a",
+      "text": "determinism canonical json build"
+    }
+  ]
+}

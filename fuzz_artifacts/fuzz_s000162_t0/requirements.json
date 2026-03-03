@@ -1,0 +1,84 @@
+{
+  "requirements": [
+    {
+      "hash": "1c818f7d9d6a",
+      "id": "cf07f51daef3",
+      "line": 3,
+      "norm": "all api calls must be logged with timestamp, caller identity, and response code",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All API calls must be logged with timestamp, caller identity, and response code.",
+      "type": "MUST"
+    },
+    {
+      "hash": "7c68eecb6e05",
+      "id": "378a174560c1",
+      "line": 4,
+      "norm": "data subjects must be able to request deletion of their data within 30 days",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Data subjects must be able to request deletion of their data within 30 days.",
+      "type": "MUST"
+    },
+    {
+      "hash": "811df3d8db7b",
+      "id": "f68e97dd597a",
+      "line": 6,
+      "norm": "audit events must be forwarded to the siem platform within 60 seconds",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "type": "MUST"
+    },
+    {
+      "hash": "9ce493d390b5",
+      "id": "7b164714143b",
+      "line": 5,
+      "norm": "sql queries must use parameterised statements to prevent injection attacks",
+      "ptr": "/",
+      "scope": "/",
+      "text": "SQL queries must use parameterised statements to prevent injection attacks.",
+      "type": "MUST"
+    },
+    {
+      "hash": "9eb9113990eb",
+      "id": "315134fc8412",
+      "line": 2,
+      "norm": "the system must apply the principle of least privilege to all service accounts",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must apply the principle of least privilege to all service accounts.",
+      "type": "MUST"
+    },
+    {
+      "hash": "aa1d332ae6ee",
+      "id": "fccbcb70686b",
+      "line": 8,
+      "norm": "the system must generate a compliance report on every build",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must generate a compliance report on every build.",
+      "type": "MUST"
+    },
+    {
+      "hash": "b5eac71e3f41",
+      "id": "0346886f9122",
+      "line": 1,
+      "norm": "the system must validate content-type on all post and put requests",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must validate Content-Type on all POST and PUT requests.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f6cae926ab0c",
+      "id": "891d78140cfc",
+      "line": 7,
+      "norm": "slow query logs must be enabled and reviewed weekly",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Slow query logs must be enabled and reviewed weekly.",
+      "type": "MUST"
+    }
+  ]
+}

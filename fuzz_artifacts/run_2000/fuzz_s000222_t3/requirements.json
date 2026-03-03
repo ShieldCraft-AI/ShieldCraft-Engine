@@ -1,0 +1,60 @@
+{
+  "requirements": [
+    {
+      "id": "83a5e5bbfc8c",
+      "text": "Users may configure settings via the admin panel."
+    },
+    {
+      "id": "289205615f4a",
+      "text": "Users must authenticate before accessing any protected resource."
+    },
+    {
+      "id": "6ab8151398e8",
+      "text": "invariant inv.no_empty_sections: sections[*].tasks > 0"
+    },
+    {
+      "id": "e5c051349835",
+      "text": "agent agent.security security_scanner"
+    },
+    {
+      "id": "74ecf21069f8",
+      "text": "agent agent.reviewer code_reviewer"
+    },
+    {
+      "id": "529353818a64",
+      "text": "artifact manifest.json engine"
+    },
+    {
+      "id": "27bdf0755962",
+      "text": "artifact audit_log.json engine"
+    },
+    {
+      "id": "56e4d3122df7",
+      "text": "execute step step.build python -m build"
+    },
+    {
+      "id": "4bace917c4a9",
+      "text": "execute step step.typecheck mypy src/"
+    },
+    {
+      "id": "7f94f6a5a6e3",
+      "text": "instruction step.lint_instr ruff check src/"
+    },
+    {
+      "id": "51112a874bdc",
+      "text": "instruction step.scan_instr trivy fs ."
+    },
+    {
+      "id": "2bb809fbdc39",
+      "text": "instruction step.verify_instr python scripts/verify_determinism.py"
+    },
+    {
+      "id": "0e2f0a0c605c",
+      "text": "codegen default typescript"
+    },
+    {
+      "id": "86be9c592c7a",
+      "text": "determinism canonical json build"
+    }
+  ]
+}

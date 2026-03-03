@@ -1,0 +1,44 @@
+{
+  "requirements": [
+    {
+      "id": "1e9a6405d893",
+      "text": "Governance rules must be enforced on every build."
+    },
+    {
+      "id": "8407abdd3901",
+      "text": "Retention schedules must be defined and enforced for all data classes."
+    },
+    {
+      "id": "b40c091a965a",
+      "text": "Service performance must be monitored continuously."
+    },
+    {
+      "id": "6257d1e85664",
+      "text": "invariant inv.retention_enforced: data[*].age <= retention.max_days"
+    },
+    {
+      "id": "6037b15fe7dd",
+      "text": "invariant inv.no_plaintext_secrets: config[*].secret_plaintext == false"
+    },
+    {
+      "id": "18b52f099454",
+      "text": "artifact compliance_report.json governance"
+    },
+    {
+      "id": "68405ed5ebfe",
+      "text": "artifact gap_report.json engine"
+    },
+    {
+      "id": "d43557e26254",
+      "text": "artifact coverage_report.json engine"
+    },
+    {
+      "id": "c8db07a0d10a",
+      "text": "instruction step.docs_instr mkdocs build"
+    },
+    {
+      "id": "a32ee4f805bf",
+      "text": "instruction step.release_instr python scripts/cut_release.py"
+    }
+  ]
+}

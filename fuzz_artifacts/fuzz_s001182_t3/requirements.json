@@ -1,0 +1,36 @@
+{
+  "requirements": [
+    {
+      "id": "6f268f65bcf0",
+      "text": "Compliance reports must be generated on every release."
+    },
+    {
+      "id": "57bd89a30785",
+      "text": "All external communication must use encrypted channels."
+    },
+    {
+      "id": "74ecf21069f8",
+      "text": "agent agent.reviewer code_reviewer"
+    },
+    {
+      "id": "529353818a64",
+      "text": "artifact manifest.json engine"
+    },
+    {
+      "id": "2db46738a512",
+      "text": "execute step step.scan trivy fs ."
+    },
+    {
+      "id": "b8c3172c953b",
+      "text": "instruction step.typecheck_instr mypy src/"
+    },
+    {
+      "id": "95b260ad7559",
+      "text": "codegen default rust"
+    },
+    {
+      "id": "86be9c592c7a",
+      "text": "determinism canonical json build"
+    }
+  ]
+}

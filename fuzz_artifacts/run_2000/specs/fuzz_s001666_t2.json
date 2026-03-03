@@ -1,0 +1,99 @@
+{
+  "agents": [
+    {
+      "id": "agent.validator",
+      "mandatory": true,
+      "role": "spec_validator"
+    },
+    {
+      "id": "agent.tester",
+      "mandatory": true,
+      "role": "test_runner"
+    },
+    {
+      "id": "agent.deployer",
+      "mandatory": false,
+      "role": "deployment_manager"
+    }
+  ],
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": true,
+        "id": "checklist.json",
+        "provenance": "engine"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.scan_instr",
+      "steps": [
+        "trivy fs ."
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.release_instr",
+      "steps": [
+        "python scripts/cut_release.py"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.no_plaintext_secrets",
+      "rule": "config[*].secret_plaintext == false"
+    },
+    {
+      "id": "inv.no_empty_sections",
+      "rule": "sections[*].tasks > 0"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:09:48Z",
+    "product_id": "fuzz_s001666_t2",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.7"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "sections": [
+    {
+      "description": "All data must be validated before processing.",
+      "id": "section_1",
+      "name": "observability",
+      "tasks": [
+        "observability"
+      ]
+    },
+    {
+      "description": "Compliance reports must be generated on every release.",
+      "id": "section_2",
+      "name": "authentication",
+      "tasks": [
+        "authentication"
+      ]
+    },
+    {
+      "description": "All external communication must use encrypted channels.",
+      "id": "section_3",
+      "name": "reliability",
+      "tasks": [
+        "reliability"
+      ]
+    },
+    {
+      "description": "Personal data must be handled in accordance with the privacy policy.",
+      "id": "section_4",
+      "name": "security",
+      "tasks": [
+        "security"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "requirements": [
+    {
+      "id": "57bd89a30785",
+      "text": "All external communication must use encrypted channels."
+    },
+    {
+      "id": "a85d862ab26a",
+      "text": "The API must follow the versioning contract."
+    },
+    {
+      "id": "638930a6a611",
+      "text": "The system should emit metrics for all observable operations."
+    },
+    {
+      "id": "6ab8151398e8",
+      "text": "invariant inv.no_empty_sections: sections[*].tasks > 0"
+    },
+    {
+      "id": "b83fae6e6769",
+      "text": "invariant inv.schema_valid: spec.schema_version >= 1"
+    },
+    {
+      "id": "74ecf21069f8",
+      "text": "agent agent.reviewer code_reviewer"
+    },
+    {
+      "id": "c896be993a67",
+      "text": "agent agent.validator spec_validator"
+    },
+    {
+      "id": "e5c051349835",
+      "text": "agent agent.security security_scanner"
+    },
+    {
+      "id": "0fb244ef0023",
+      "text": "instruction step.test_instr pytest tests/"
+    }
+  ]
+}

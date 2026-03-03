@@ -1,0 +1,20 @@
+{
+  "requirements": [
+    {
+      "id": "7abbd280f6e3",
+      "text": "The pipeline must complete reliably under normal and degraded conditions."
+    },
+    {
+      "id": "ac554668b737",
+      "text": "agent agent.governance governance_enforcer"
+    },
+    {
+      "id": "0804797dc5cc",
+      "text": "agent agent.observer observability_agent"
+    },
+    {
+      "id": "18b52f099454",
+      "text": "artifact compliance_report.json governance"
+    }
+  ]
+}

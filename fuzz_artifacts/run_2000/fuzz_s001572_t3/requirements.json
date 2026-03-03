@@ -1,0 +1,44 @@
+{
+  "requirements": [
+    {
+      "id": "a5a3d23355ab",
+      "text": "The system must support horizontal scaling without data loss."
+    },
+    {
+      "id": "289205615f4a",
+      "text": "Users must authenticate before accessing any protected resource."
+    },
+    {
+      "id": "6fe0c7c2f196",
+      "text": "Errors must be handled gracefully and reported to the caller."
+    },
+    {
+      "id": "ba8e8d14ff9f",
+      "text": "Personal data must be handled in accordance with the privacy policy."
+    },
+    {
+      "id": "b83fae6e6769",
+      "text": "invariant inv.schema_valid: spec.schema_version >= 1"
+    },
+    {
+      "id": "5af3874f7cbd",
+      "text": "execute step step.lint ruff check src/"
+    },
+    {
+      "id": "0fb244ef0023",
+      "text": "instruction step.test_instr pytest tests/"
+    },
+    {
+      "id": "c8db07a0d10a",
+      "text": "instruction step.docs_instr mkdocs build"
+    },
+    {
+      "id": "2ec5c8e24c29",
+      "text": "codegen default python"
+    },
+    {
+      "id": "86be9c592c7a",
+      "text": "determinism canonical json build"
+    }
+  ]
+}

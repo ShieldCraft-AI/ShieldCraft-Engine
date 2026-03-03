@@ -1,0 +1,48 @@
+{
+  "requirements": [
+    {
+      "id": "a9060ad275e7",
+      "text": "All code changes must be covered by automated tests."
+    },
+    {
+      "id": "1e9a6405d893",
+      "text": "Governance rules must be enforced on every build."
+    },
+    {
+      "id": "6f268f65bcf0",
+      "text": "Compliance reports must be generated on every release."
+    },
+    {
+      "id": "0a93ad57d6bc",
+      "text": "invariant inv.no_pii: output[*].pii == false"
+    },
+    {
+      "id": "6037b15fe7dd",
+      "text": "invariant inv.no_plaintext_secrets: config[*].secret_plaintext == false"
+    },
+    {
+      "id": "e5c051349835",
+      "text": "agent agent.security security_scanner"
+    },
+    {
+      "id": "c896be993a67",
+      "text": "agent agent.validator spec_validator"
+    },
+    {
+      "id": "2db46738a512",
+      "text": "execute step step.scan trivy fs ."
+    },
+    {
+      "id": "a32ee4f805bf",
+      "text": "instruction step.release_instr python scripts/cut_release.py"
+    },
+    {
+      "id": "51112a874bdc",
+      "text": "instruction step.scan_instr trivy fs ."
+    },
+    {
+      "id": "86be9c592c7a",
+      "text": "determinism canonical json build"
+    }
+  ]
+}

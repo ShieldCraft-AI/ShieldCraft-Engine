@@ -1,0 +1,104 @@
+{
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": false,
+        "id": "gap_report.json",
+        "provenance": "engine"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.release_instr",
+      "steps": [
+        "python scripts/cut_release.py"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.rate_limit_active",
+      "rule": "api.rate_limit_enabled == true"
+    },
+    {
+      "id": "inv.auth_required",
+      "rule": "every_request.authenticated == true"
+    },
+    {
+      "id": "inv.schema_valid",
+      "rule": "spec.schema_version >= 1"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s000885_t2",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.8"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pipeline": {
+    "initial": "accepted",
+    "states": [
+      "accepted",
+      "validated",
+      "ready"
+    ],
+    "terminal": "ready"
+  },
+  "sections": [
+    {
+      "description": "Incident response procedures must be documented and rehearsed.",
+      "id": "section_1",
+      "name": "data validation",
+      "tasks": [
+        "data validation"
+      ]
+    },
+    {
+      "description": "Personal data must be handled in accordance with the privacy policy.",
+      "id": "section_2",
+      "name": "reliability",
+      "tasks": [
+        "reliability"
+      ]
+    },
+    {
+      "description": "Compliance reports must be generated on every release.",
+      "id": "section_3",
+      "name": "session management",
+      "tasks": [
+        "session management"
+      ]
+    },
+    {
+      "description": "All data must be validated before processing.",
+      "id": "section_4",
+      "name": "incident response",
+      "tasks": [
+        "incident response"
+      ]
+    },
+    {
+      "description": "Users may configure settings via the admin panel.",
+      "id": "section_5",
+      "name": "deployment",
+      "tasks": [
+        "deployment"
+      ]
+    },
+    {
+      "description": "Configuration values must never be hardcoded in source code.",
+      "id": "section_6",
+      "name": "performance",
+      "tasks": [
+        "performance"
+      ]
+    }
+  ]
+}

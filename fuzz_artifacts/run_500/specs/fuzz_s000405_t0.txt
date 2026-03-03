@@ -1,0 +1,8 @@
+Distributed traces must be propagated across all service calls.
+Cookies must be classified and disclosed in the privacy notice.
+All data written to disk must be encrypted at rest using AES-256.
+The system must emit a counter metric for each distinct error type.
+Slow query logs must be enabled and reviewed weekly.
+Batch operations must not block the main request thread.
+Transient errors must be retried automatically; permanent errors must be surfaced immediately.
+Memory usage must not exceed the configured limit under peak throughput.

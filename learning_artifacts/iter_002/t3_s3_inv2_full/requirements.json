@@ -1,0 +1,56 @@
+{
+  "requirements": [
+    {
+      "id": "d5c4d99f1ca3",
+      "text": "The system must enforce authentication on every request."
+    },
+    {
+      "id": "64769c582784",
+      "text": "Every run must produce a deterministic output artifact."
+    },
+    {
+      "id": "d9d63dd24f70",
+      "text": "The engine shall refuse to execute without a valid spec."
+    },
+    {
+      "id": "6ab8151398e8",
+      "text": "invariant inv.no_empty_sections: sections[*].tasks > 0"
+    },
+    {
+      "id": "8bb7be92da79",
+      "text": "invariant inv.determinism: output.hash == replay.hash"
+    },
+    {
+      "id": "74ecf21069f8",
+      "text": "agent agent.reviewer code_reviewer"
+    },
+    {
+      "id": "c896be993a67",
+      "text": "agent agent.validator spec_validator"
+    },
+    {
+      "id": "5da2eed4dff4",
+      "text": "artifact checklist.json engine"
+    },
+    {
+      "id": "529353818a64",
+      "text": "artifact manifest.json engine"
+    },
+    {
+      "id": "95cba9b6b4be",
+      "text": "execute step step1 pytest"
+    },
+    {
+      "id": "9f8c3b18405b",
+      "text": "instruction i.run_tests pytest tests/"
+    },
+    {
+      "id": "2ec5c8e24c29",
+      "text": "codegen default python"
+    },
+    {
+      "id": "86be9c592c7a",
+      "text": "determinism canonical json build"
+    }
+  ]
+}

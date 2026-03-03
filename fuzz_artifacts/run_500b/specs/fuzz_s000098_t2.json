@@ -1,0 +1,93 @@
+{
+  "agents": [
+    {
+      "id": "agent.validator",
+      "mandatory": true,
+      "role": "spec_validator"
+    },
+    {
+      "id": "agent.tester",
+      "mandatory": true,
+      "role": "test_runner"
+    }
+  ],
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": true,
+        "id": "checklist.json",
+        "provenance": "engine"
+      },
+      {
+        "canonical_hash": true,
+        "id": "compliance_report.json",
+        "provenance": "governance"
+      },
+      {
+        "canonical_hash": true,
+        "id": "sbom.json",
+        "provenance": "security"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.verify_instr",
+      "steps": [
+        "python scripts/verify_determinism.py"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.test_pass",
+      "rule": "tests.exit_code == 0"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:09:36Z",
+    "product_id": "fuzz_s000098_t2",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.6"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "sections": [
+    {
+      "description": "Dependencies must be kept up to date and free of known vulnerabilities.",
+      "id": "section_1",
+      "name": "incident response",
+      "tasks": [
+        "incident response"
+      ]
+    },
+    {
+      "description": "The system must log all security-relevant events.",
+      "id": "section_2",
+      "name": "authorization",
+      "tasks": [
+        "authorization"
+      ]
+    },
+    {
+      "description": "The API must follow the versioning contract.",
+      "id": "section_3",
+      "name": "testing",
+      "tasks": [
+        "testing"
+      ]
+    },
+    {
+      "description": "Users must authenticate before accessing any protected resource.",
+      "id": "section_4",
+      "name": "governance",
+      "tasks": [
+        "governance"
+      ]
+    }
+  ]
+}

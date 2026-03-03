@@ -1,0 +1,153 @@
+{
+  "items": [
+    {
+      "action": "Ensure Governance rules  be enforced on every build.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Governance rules must be enforced on every build.",
+        "source": {
+          "line": 568,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "93806dad75fb"
+      },
+      "id": "3f081fe2cf48",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Governance rules must be enforced on every build.",
+      "value": "Governance rules must be enforced on every build."
+    },
+    {
+      "action": "Ensure Incident response procedures  be documented and rehearsed.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Incident response procedures must be documented and rehearsed.",
+        "source": {
+          "line": 7931,
+          "ptr": "/sections/1/description"
+        },
+        "source_excerpt_hash": "1c8110287e6c"
+      },
+      "id": "b323a664725b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Incident response procedures must be documented and rehearsed.",
+      "value": "Incident response procedures must be documented and rehearsed."
+    },
+    {
+      "action": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+        "source": {
+          "line": 7129,
+          "ptr": "/artifact_contract/artifacts/0"
+        }
+      },
+      "id": "9b97c058225b",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+      "value": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification."
+    },
+    {
+      "action": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification.",
+        "source": {
+          "line": 1829,
+          "ptr": "/artifact_contract/artifacts/1"
+        }
+      },
+      "id": "0c1a91233b5b",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification.",
+      "value": "Verify artifact 'checklist.json' is produced by 'engine' with canonical hash verification."
+    }
+  ],
+  "status": "draft"
+}

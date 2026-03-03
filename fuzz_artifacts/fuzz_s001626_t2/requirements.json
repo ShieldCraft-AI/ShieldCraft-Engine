@@ -1,0 +1,36 @@
+{
+  "requirements": [
+    {
+      "id": "a9060ad275e7",
+      "text": "All code changes must be covered by automated tests."
+    },
+    {
+      "id": "6ab8151398e8",
+      "text": "invariant inv.no_empty_sections: sections[*].tasks > 0"
+    },
+    {
+      "id": "8ed18cfa501a",
+      "text": "invariant inv.rate_limit_active: api.rate_limit_enabled == true"
+    },
+    {
+      "id": "26575362f605",
+      "text": "agent agent.tester test_runner"
+    },
+    {
+      "id": "74ecf21069f8",
+      "text": "agent agent.reviewer code_reviewer"
+    },
+    {
+      "id": "040cf01c3134",
+      "text": "agent agent.auditor compliance_auditor"
+    },
+    {
+      "id": "7f94f6a5a6e3",
+      "text": "instruction step.lint_instr ruff check src/"
+    },
+    {
+      "id": "a192bd9837c4",
+      "text": "instruction step.build_instr python -m build"
+    }
+  ]
+}

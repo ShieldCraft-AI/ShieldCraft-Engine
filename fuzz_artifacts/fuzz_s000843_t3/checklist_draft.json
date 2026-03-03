@@ -1,0 +1,536 @@
+{
+  "items": [
+    {
+      "action": "Ensure Errors  be handled gracefully and reported to the caller.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Errors must be handled gracefully and reported to the caller.",
+        "source": {
+          "line": 661,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "6f2615f38cb8"
+      },
+      "id": "30bb99fe6e43",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Errors must be handled gracefully and reported to the caller.",
+      "value": "Errors must be handled gracefully and reported to the caller."
+    },
+    {
+      "action": "Ensure All code changes  be covered by automated tests.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All code changes must be covered by automated tests.",
+        "source": {
+          "line": 3742,
+          "ptr": "/sections/1/description"
+        },
+        "source_excerpt_hash": "f752fac86007"
+      },
+      "id": "6bbb28f65980",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All code changes must be covered by automated tests.",
+      "value": "All code changes must be covered by automated tests."
+    },
+    {
+      "action": "Ensure All external communication  use encrypted channels.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All external communication must use encrypted channels.",
+        "source": {
+          "line": 5750,
+          "ptr": "/sections/2/description"
+        },
+        "source_excerpt_hash": "59b6fc9404ad"
+      },
+      "id": "43feaac9051c",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/2/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/2/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All external communication must use encrypted channels.",
+      "value": "All external communication must use encrypted channels."
+    },
+    {
+      "action": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true",
+        "source": {
+          "line": 7217,
+          "ptr": "/invariants/0"
+        }
+      },
+      "id": "ec944d8d28be",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true",
+      "value": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true"
+    },
+    {
+      "action": "Verify that invariant 'inv.retention_enforced' holds: data[*].age <= retention.max_days",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.retention_enforced' holds: data[*].age <= retention.max_days",
+        "source": {
+          "line": 8410,
+          "ptr": "/invariants/1"
+        }
+      },
+      "id": "65dd87b0b68b",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.retention_enforced' holds: data[*].age <= retention.max_days",
+      "value": "Verify that invariant 'inv.retention_enforced' holds: data[*].age <= retention.max_days"
+    },
+    {
+      "action": "Verify that invariant 'inv.coverage_complete' holds: checklist.coverage_pct == 1.0",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.coverage_complete' holds: checklist.coverage_pct == 1.0",
+        "source": {
+          "line": 6171,
+          "ptr": "/invariants/2"
+        }
+      },
+      "id": "872542b3a82b",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.coverage_complete' holds: checklist.coverage_pct == 1.0",
+      "value": "Verify that invariant 'inv.coverage_complete' holds: checklist.coverage_pct == 1.0"
+    },
+    {
+      "action": "Execute step 'step.typecheck': run 'mypy src/' and confirm it exits successfully.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Execute step 'step.typecheck': run 'mypy src/' and confirm it exits successfully.",
+        "source": {
+          "line": 5773,
+          "ptr": "/execution/steps/0"
+        }
+      },
+      "id": "6bf4564febbc",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/execution/steps/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Execute step 'step.typecheck': run 'mypy src/' and confirm it exits successfully.",
+      "value": "Execute step 'step.typecheck': run 'mypy src/' and confirm it exits successfully."
+    },
+    {
+      "action": "Execute step 'step.release': run 'python scripts/cut_release.py' and confirm it exits successfully.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Execute step 'step.release': run 'python scripts/cut_release.py' and confirm it exits successfully.",
+        "source": {
+          "line": 9670,
+          "ptr": "/execution/steps/1"
+        }
+      },
+      "id": "de2e81709a18",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/execution/steps/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Execute step 'step.release': run 'python scripts/cut_release.py' and confirm it exits successfully.",
+      "value": "Execute step 'step.release': run 'python scripts/cut_release.py' and confirm it exits successfully."
+    },
+    {
+      "action": "Execute step 'step.build': run 'python -m build' and confirm it exits successfully.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Execute step 'step.build': run 'python -m build' and confirm it exits successfully.",
+        "source": {
+          "line": 4730,
+          "ptr": "/execution/steps/2"
+        }
+      },
+      "id": "02773dc17394",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/execution/steps/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Execute step 'step.build': run 'python -m build' and confirm it exits successfully.",
+      "value": "Execute step 'step.build': run 'python -m build' and confirm it exits successfully."
+    },
+    {
+      "action": "Execute step 'step.lint': run 'ruff check src/' and confirm it exits successfully.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Execute step 'step.lint': run 'ruff check src/' and confirm it exits successfully.",
+        "source": {
+          "line": 4500,
+          "ptr": "/execution/steps/3"
+        }
+      },
+      "id": "e33a18a2a5ae",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/execution/steps/3",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Execute step 'step.lint': run 'ruff check src/' and confirm it exits successfully.",
+      "value": "Execute step 'step.lint': run 'ruff check src/' and confirm it exits successfully."
+    },
+    {
+      "action": "Complete instruction 'step.test_instr': pytest tests/",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.test_instr': pytest tests/",
+        "source": {
+          "line": 9347,
+          "ptr": "/instructions/0"
+        }
+      },
+      "id": "a30d4382900e",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.test_instr': pytest tests/",
+      "value": "Complete instruction 'step.test_instr': pytest tests/"
+    },
+    {
+      "action": "Complete instruction 'step.lint_instr': ruff check src/",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.lint_instr': ruff check src/",
+        "source": {
+          "line": 7711,
+          "ptr": "/instructions/1"
+        }
+      },
+      "id": "fe2944e66b4c",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.lint_instr': ruff check src/",
+      "value": "Complete instruction 'step.lint_instr': ruff check src/"
+    },
+    {
+      "action": "Complete instruction 'step.scan_instr': trivy fs .",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.scan_instr': trivy fs .",
+        "source": {
+          "line": 3238,
+          "ptr": "/instructions/2"
+        }
+      },
+      "id": "92139fb09bf7",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.scan_instr': trivy fs .",
+      "value": "Complete instruction 'step.scan_instr': trivy fs ."
+    },
+    {
+      "action": "Confirm codegen target 'default' produces valid java output.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "medium",
+      "confidence_meta": {
+        "justification": "explicit_fields",
+        "source": "derived"
+      },
+      "evidence": {
+        "quote": "Confirm codegen target 'default' produces valid java output.",
+        "source": {
+          "line": 1558,
+          "ptr": "/codegen_targets/0"
+        }
+      },
+      "id": "9bb75d961cb2",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "structural",
+        "justification": "explicit_fields",
+        "source": "derived",
+        "tier": "B"
+      },
+      "priority": "P2",
+      "ptr": "/codegen_targets/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm codegen target 'default' produces valid java output.",
+      "value": "Confirm codegen target 'default' produces valid java output."
+    },
+    {
+      "action": "Verify canonical JSON build determinism by comparing repeated build outputs.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_fields",
+        "source": "derived"
+      },
+      "evidence": {
+        "quote": "Verify canonical JSON build determinism by comparing repeated build outputs.",
+        "source": {
+          "line": 1429,
+          "ptr": "/determinism"
+        }
+      },
+      "id": "64bf6a4e6535",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "structural",
+        "justification": "explicit_fields",
+        "source": "derived",
+        "tier": "B"
+      },
+      "priority": "P2",
+      "ptr": "/determinism",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify canonical JSON build determinism by comparing repeated build outputs.",
+      "value": "Verify canonical JSON build determinism by comparing repeated build outputs."
+    }
+  ],
+  "status": "draft"
+}

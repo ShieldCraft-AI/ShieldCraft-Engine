@@ -1,0 +1,333 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Input validation must be performed server-side for all user-supplied values. Privacy impact assessments must be completed before launching new data features. The system must never store plaintext passwords. All mandatory requirements must be covered by checklist items. All service-to-service calls must carry a signed JWT credential. All data written to disk must be encrypted at rest using AES-256. Memory usage must not exceed the configured limit under peak throughput.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Input validation must be performed server-side for all user-supplied values. Privacy impact assessments must be completed before launching new data features. The system must never store plaintext pass",
+        "source": {
+          "line": 7142,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "96a52ce63306"
+      },
+      "id": "79df3b6ca48f",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Input validation must be performed server-side for all user-supplied values. Privacy impact assessments must be completed before launching new data features. The system must never store plaintext passwords. All mandatory requirements must be covered by checklist items. All service-to-service calls must carry a signed JWT credential. All data written to disk must be encrypted at rest using AES-256. Memory usage must not exceed the configured limit under peak throughput.",
+      "value": "Input validation must be performed server-side for all user-supplied values. Privacy impact assessments must be completed before launching new data features. The system must never store plaintext passwords. All mandatory requirements must be covered by checklist items. All service-to-service calls must carry a signed JWT credential. All data written to disk must be encrypted at rest using AES-256. Memory usage must not exceed the configured limit under peak throughput."
+    },
+    {
+      "action": "Ensure Input validation  be performed server-side for all user-supplied values.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Input validation must be performed server-side for all user-supplied values.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "4162c4da2dce"
+      },
+      "id": "d0af00b7fca8",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Input validation must be performed server-side for all user-supplied values.",
+      "value": "Input validation must be performed server-side for all user-supplied values."
+    },
+    {
+      "action": "Ensure Privacy impact assessments  be completed before launching new data features.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Privacy impact assessments must be completed before launching new data features.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "8e4903798b21"
+      },
+      "id": "5df3ce37f46c",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Privacy impact assessments must be completed before launching new data features.",
+      "value": "Privacy impact assessments must be completed before launching new data features."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The system must never store plaintext passwords.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must never store plaintext passwords.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "58840f2f18ec"
+      },
+      "id": "70fad34f8e83",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must never store plaintext passwords.",
+      "value": "The system must never store plaintext passwords."
+    },
+    {
+      "action": "Ensure All mandatory requirements  be covered by checklist items.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All mandatory requirements must be covered by checklist items.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "889a1289547c"
+      },
+      "id": "270afad553ab",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All mandatory requirements must be covered by checklist items.",
+      "value": "All mandatory requirements must be covered by checklist items."
+    },
+    {
+      "action": "Ensure All service-to-service calls  carry a signed JWT credential.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All service-to-service calls must carry a signed JWT credential.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "8dafe10c979d"
+      },
+      "id": "fa7dc1ffe3b8",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All service-to-service calls must carry a signed JWT credential.",
+      "value": "All service-to-service calls must carry a signed JWT credential."
+    },
+    {
+      "action": "Ensure All data written to disk  be encrypted at rest using AES-256.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "All data written to disk must be encrypted at rest using AES-256.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "7364fc22264d"
+      },
+      "id": "6e475efabf53",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "All data written to disk must be encrypted at rest using AES-256.",
+      "value": "All data written to disk must be encrypted at rest using AES-256."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Memory usage must not exceed the configured limit under peak throughput.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Memory usage must not exceed the configured limit under peak throughput.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "468656f1d62d"
+      },
+      "id": "79a1db8212d7",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Memory usage must not exceed the configured limit under peak throughput.",
+      "value": "Memory usage must not exceed the configured limit under peak throughput."
+    }
+  ],
+  "status": "draft"
+}

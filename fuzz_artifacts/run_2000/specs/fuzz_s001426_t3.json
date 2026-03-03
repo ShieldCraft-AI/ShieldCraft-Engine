@@ -1,0 +1,122 @@
+{
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": true,
+        "id": "compliance_report.json",
+        "provenance": "governance"
+      },
+      {
+        "canonical_hash": true,
+        "id": "sbom.json",
+        "provenance": "security"
+      },
+      {
+        "canonical_hash": false,
+        "id": "audit_log.json",
+        "provenance": "engine"
+      }
+    ]
+  },
+  "codegen_targets": [
+    {
+      "language": "java",
+      "name": "default"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 3
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "python -m build",
+        "id": "step.build"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.scan_instr",
+      "steps": [
+        "trivy fs ."
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.no_pii",
+      "rule": "output[*].pii == false"
+    },
+    {
+      "id": "inv.determinism",
+      "rule": "output.hash == replay.hash"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:09:48Z",
+    "product_id": "fuzz_s001426_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.0"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "Compliance reports must be generated on every release.",
+      "id": "section_1",
+      "name": "incident response",
+      "tasks": [
+        "incident response"
+      ]
+    },
+    {
+      "description": "The system must log all security-relevant events.",
+      "id": "section_2",
+      "name": "security",
+      "tasks": [
+        "security"
+      ]
+    },
+    {
+      "description": "Users must authenticate before accessing any protected resource.",
+      "id": "section_3",
+      "name": "privacy",
+      "tasks": [
+        "privacy"
+      ]
+    },
+    {
+      "description": "All data must be validated before processing.",
+      "id": "section_4",
+      "name": "authentication",
+      "tasks": [
+        "authentication"
+      ]
+    },
+    {
+      "description": "Incident response procedures must be documented and rehearsed.",
+      "id": "section_5",
+      "name": "observability",
+      "tasks": [
+        "observability"
+      ]
+    },
+    {
+      "description": "Errors must be handled gracefully and reported to the caller.",
+      "id": "section_6",
+      "name": "error handling",
+      "tasks": [
+        "error handling"
+      ]
+    }
+  ]
+}

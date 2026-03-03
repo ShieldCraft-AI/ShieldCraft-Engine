@@ -1,0 +1,40 @@
+{
+  "requirements": [
+    {
+      "id": "1e9a6405d893",
+      "text": "Governance rules must be enforced on every build."
+    },
+    {
+      "id": "7ed748461ef0",
+      "text": "invariant inv.log_all_events: events[*].logged == true"
+    },
+    {
+      "id": "8ed18cfa501a",
+      "text": "invariant inv.rate_limit_active: api.rate_limit_enabled == true"
+    },
+    {
+      "id": "26575362f605",
+      "text": "agent agent.tester test_runner"
+    },
+    {
+      "id": "e5c051349835",
+      "text": "agent agent.security security_scanner"
+    },
+    {
+      "id": "68405ed5ebfe",
+      "text": "artifact gap_report.json engine"
+    },
+    {
+      "id": "5da2eed4dff4",
+      "text": "artifact checklist.json engine"
+    },
+    {
+      "id": "b8c3172c953b",
+      "text": "instruction step.typecheck_instr mypy src/"
+    },
+    {
+      "id": "51112a874bdc",
+      "text": "instruction step.scan_instr trivy fs ."
+    }
+  ]
+}

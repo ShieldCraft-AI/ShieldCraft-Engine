@@ -1,0 +1,76 @@
+{
+  "agents": [
+    {
+      "id": "agent.reviewer",
+      "mandatory": true,
+      "role": "code_reviewer"
+    }
+  ],
+  "instructions": [
+    {
+      "id": "step.verify_instr",
+      "steps": [
+        "python scripts/verify_determinism.py"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.docs_instr",
+      "steps": [
+        "mkdocs build"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.schema_valid",
+      "rule": "spec.schema_version >= 1"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:09:48Z",
+    "product_id": "fuzz_s001889_t2",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.3"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "sections": [
+    {
+      "description": "All data must be validated before processing.",
+      "id": "section_1",
+      "name": "authentication",
+      "tasks": [
+        "authentication"
+      ]
+    },
+    {
+      "description": "The system must support horizontal scaling without data loss.",
+      "id": "section_2",
+      "name": "api design",
+      "tasks": [
+        "api design"
+      ]
+    },
+    {
+      "description": "The API must follow the versioning contract.",
+      "id": "section_3",
+      "name": "privacy",
+      "tasks": [
+        "privacy"
+      ]
+    },
+    {
+      "description": "Compliance reports must be generated on every release.",
+      "id": "section_4",
+      "name": "logging",
+      "tasks": [
+        "logging"
+      ]
+    }
+  ]
+}

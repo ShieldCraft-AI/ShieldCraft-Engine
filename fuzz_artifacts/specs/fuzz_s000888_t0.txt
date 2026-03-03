@@ -1,0 +1,7 @@
+The system must provide an audit trail of all access to personal data.
+SQL queries must use parameterised statements to prevent injection attacks.
+Database connections must be pooled and must not exceed the configured maximum.
+Errors must be reported with structured error codes.
+Build artifacts must be reproducible from the same inputs.
+Encryption keys must be rotated on a defined schedule.
+The system must not transfer personal data outside the approved regions.

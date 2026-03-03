@@ -1,0 +1,128 @@
+{
+  "items": [
+    {
+      "action": "Ensure This product requires authentication.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "low",
+      "confidence_meta": {
+        "justification": "heuristic_prose_keyword_match",
+        "source": "heuristic:prose"
+      },
+      "evidence": {
+        "quote": "This product requires authentication.",
+        "source": {
+          "line": 8364,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "f95d92da4ad2"
+      },
+      "id": "ca686a806012",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "This product requires authentication.",
+      "value": "This product requires authentication."
+    },
+    {
+      "action": "Ensure The system  log all events.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "low",
+      "confidence_meta": {
+        "justification": "heuristic_prose_keyword_match",
+        "source": "heuristic:prose"
+      },
+      "evidence": {
+        "quote": "The system should log all events.",
+        "source": {
+          "line": 7539,
+          "ptr": "/sections/1/description"
+        },
+        "source_excerpt_hash": "f432a2fb2aae"
+      },
+      "id": "fed22386f7df",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system should log all events.",
+      "value": "The system should log all events."
+    },
+    {
+      "action": "Confirm section 'section_3': Users may configure settings.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "low",
+      "confidence_meta": {
+        "justification": "heuristic_prose_keyword_match",
+        "source": "heuristic:prose"
+      },
+      "evidence": {
+        "quote": "Confirm section 'section_3': Users may configure settings.",
+        "source": {
+          "line": 8813,
+          "ptr": "/sections/2"
+        },
+        "source_excerpt_hash": "abda769b8acb"
+      },
+      "id": "ee9e8cb51dea",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/2",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm section 'section_3': Users may configure settings.",
+      "value": "Confirm section 'section_3': Users may configure settings."
+    }
+  ],
+  "status": "draft"
+}

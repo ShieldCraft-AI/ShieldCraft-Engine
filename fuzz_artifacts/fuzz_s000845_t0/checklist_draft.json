@@ -1,0 +1,374 @@
+{
+  "items": [
+    {
+      "action": "Ensure OAuth 2.0 scopes  be validated on every resource access. The system  detect and block requests containing common attack payloads. The engine  produce canonical JSON output with sorted keys. The system  scale horizontally to handle increased load without manual intervention. Pagination  be supported for all list endpoints. Failed authentication attempts  be rate-limited to prevent brute-force attacks. Deprecated endpoints  respond with a Deprecation header and sunset date. Transient errors  be retried automatically; permanent errors  be surfaced immediately.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "OAuth 2.0 scopes must be validated on every resource access. The system must detect and block requests containing common attack payloads. The engine must produce canonical JSON output with sorted keys",
+        "source": {
+          "line": 2255,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "fba444c1a38e"
+      },
+      "id": "ae76cab1b308",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "OAuth 2.0 scopes must be validated on every resource access. The system must detect and block requests containing common attack payloads. The engine must produce canonical JSON output with sorted keys. The system must scale horizontally to handle increased load without manual intervention. Pagination must be supported for all list endpoints. Failed authentication attempts must be rate-limited to prevent brute-force attacks. Deprecated endpoints must respond with a Deprecation header and sunset date. Transient errors must be retried automatically; permanent errors must be surfaced immediately.",
+      "value": "OAuth 2.0 scopes must be validated on every resource access. The system must detect and block requests containing common attack payloads. The engine must produce canonical JSON output with sorted keys. The system must scale horizontally to handle increased load without manual intervention. Pagination must be supported for all list endpoints. Failed authentication attempts must be rate-limited to prevent brute-force attacks. Deprecated endpoints must respond with a Deprecation header and sunset date. Transient errors must be retried automatically; permanent errors must be surfaced immediately."
+    },
+    {
+      "action": "Ensure OAuth 2.0 scopes  be validated on every resource access.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "OAuth 2.0 scopes must be validated on every resource access.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "90c6ec136d21"
+      },
+      "id": "3a326374cc30",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "OAuth 2.0 scopes must be validated on every resource access.",
+      "value": "OAuth 2.0 scopes must be validated on every resource access."
+    },
+    {
+      "action": "Ensure The system  detect and block requests containing common attack payloads.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must detect and block requests containing common attack payloads.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "527a53ca9d72"
+      },
+      "id": "ae563cb04104",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must detect and block requests containing common attack payloads.",
+      "value": "The system must detect and block requests containing common attack payloads."
+    },
+    {
+      "action": "Ensure The engine  produce canonical JSON output with sorted keys.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The engine must produce canonical JSON output with sorted keys.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "5d9c63614eb0"
+      },
+      "id": "6198bc11e9a5",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The engine must produce canonical JSON output with sorted keys.",
+      "value": "The engine must produce canonical JSON output with sorted keys."
+    },
+    {
+      "action": "Ensure The system  scale horizontally to handle increased load without manual intervention.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must scale horizontally to handle increased load without manual intervention.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "dd8178014d9c"
+      },
+      "id": "5081cd97127e",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must scale horizontally to handle increased load without manual intervention.",
+      "value": "The system must scale horizontally to handle increased load without manual intervention."
+    },
+    {
+      "action": "Ensure Pagination  be supported for all list endpoints.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Pagination must be supported for all list endpoints.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "4b2557e9c967"
+      },
+      "id": "a255528204b0",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Pagination must be supported for all list endpoints.",
+      "value": "Pagination must be supported for all list endpoints."
+    },
+    {
+      "action": "Ensure Failed authentication attempts  be rate-limited to prevent brute-force attacks.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Failed authentication attempts must be rate-limited to prevent brute-force attacks.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "a72e588a4a38"
+      },
+      "id": "6594ccabea8a",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Failed authentication attempts must be rate-limited to prevent brute-force attacks.",
+      "value": "Failed authentication attempts must be rate-limited to prevent brute-force attacks."
+    },
+    {
+      "action": "Ensure Deprecated endpoints  respond with a Deprecation header and sunset date.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Deprecated endpoints must respond with a Deprecation header and sunset date.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "b47f4e5bd34f"
+      },
+      "id": "3d797e1d6052",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Deprecated endpoints must respond with a Deprecation header and sunset date.",
+      "value": "Deprecated endpoints must respond with a Deprecation header and sunset date."
+    },
+    {
+      "action": "Ensure Transient errors  be retried automatically; permanent errors  be surfaced immediately.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Transient errors must be retried automatically; permanent errors must be surfaced immediately.",
+        "source": {
+          "line": 3927,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "649e14acfc32"
+      },
+      "id": "bc27c5804dcb",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Transient errors must be retried automatically; permanent errors must be surfaced immediately.",
+      "value": "Transient errors must be retried automatically; permanent errors must be surfaced immediately."
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,40 @@
+{
+  "requirements": [
+    {
+      "id": "57bd89a30785",
+      "text": "All external communication must use encrypted channels."
+    },
+    {
+      "id": "83a5e5bbfc8c",
+      "text": "Users may configure settings via the admin panel."
+    },
+    {
+      "id": "8ed18cfa501a",
+      "text": "invariant inv.rate_limit_active: api.rate_limit_enabled == true"
+    },
+    {
+      "id": "55ace3ff4116",
+      "text": "invariant inv.coverage_complete: checklist.coverage_pct == 1.0"
+    },
+    {
+      "id": "b83fae6e6769",
+      "text": "invariant inv.schema_valid: spec.schema_version >= 1"
+    },
+    {
+      "id": "750897caee75",
+      "text": "agent agent.deployer deployment_manager"
+    },
+    {
+      "id": "d43557e26254",
+      "text": "artifact coverage_report.json engine"
+    },
+    {
+      "id": "0fb244ef0023",
+      "text": "instruction step.test_instr pytest tests/"
+    },
+    {
+      "id": "a32ee4f805bf",
+      "text": "instruction step.release_instr python scripts/cut_release.py"
+    }
+  ]
+}

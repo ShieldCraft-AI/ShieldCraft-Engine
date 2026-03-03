@@ -1,0 +1,84 @@
+{
+  "agents": [
+    {
+      "id": "agent.auditor",
+      "mandatory": true,
+      "role": "compliance_auditor"
+    },
+    {
+      "id": "agent.tester",
+      "mandatory": true,
+      "role": "test_runner"
+    },
+    {
+      "id": "agent.reviewer",
+      "mandatory": true,
+      "role": "code_reviewer"
+    }
+  ],
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": false,
+        "id": "gap_report.json",
+        "provenance": "engine"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.typecheck_instr",
+      "steps": [
+        "mypy src/"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.rate_limit_active",
+      "rule": "api.rate_limit_enabled == true"
+    },
+    {
+      "id": "inv.log_all_events",
+      "rule": "events[*].logged == true"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s001977_t2",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.6"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "sections": [
+    {
+      "description": "The system should emit metrics for all observable operations.",
+      "id": "section_1",
+      "name": "performance",
+      "tasks": [
+        "performance"
+      ]
+    },
+    {
+      "description": "Personal data must be handled in accordance with the privacy policy.",
+      "id": "section_2",
+      "name": "logging",
+      "tasks": [
+        "logging"
+      ]
+    },
+    {
+      "description": "All external communication must use encrypted channels.",
+      "id": "section_3",
+      "name": "data retention",
+      "tasks": [
+        "data retention"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "items": [
+    {
+      "action": "Ensure Errors  be handled gracefully and reported to the caller.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Errors must be handled gracefully and reported to the caller.",
+        "source": {
+          "line": 6557,
+          "ptr": "/sections/0/description"
+        },
+        "source_excerpt_hash": "6f2615f38cb8"
+      },
+      "id": "30bb99fe6e43",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Errors must be handled gracefully and reported to the caller.",
+      "value": "Errors must be handled gracefully and reported to the caller."
+    },
+    {
+      "action": "Ensure Compliance reports  be generated on every release.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Compliance reports must be generated on every release.",
+        "source": {
+          "line": 1934,
+          "ptr": "/sections/2/description"
+        },
+        "source_excerpt_hash": "442ecbd49ce1"
+      },
+      "id": "4278cee7d243",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/2/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/2/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Compliance reports must be generated on every release.",
+      "value": "Compliance reports must be generated on every release."
+    },
+    {
+      "action": "Confirm section 'section_2': Users may configure settings via the admin panel.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "low",
+      "confidence_meta": {
+        "justification": "heuristic_prose_keyword_match",
+        "source": "heuristic:prose"
+      },
+      "evidence": {
+        "quote": "Confirm section 'section_2': Users may configure settings via the admin panel.",
+        "source": {
+          "line": 327,
+          "ptr": "/sections/1"
+        },
+        "source_excerpt_hash": "11a0b1db8435"
+      },
+      "id": "703665d322dc",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm section 'section_2': Users may configure settings via the admin panel.",
+      "value": "Confirm section 'section_2': Users may configure settings via the admin panel."
+    },
+    {
+      "action": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification.",
+        "source": {
+          "line": 7398,
+          "ptr": "/artifact_contract/artifacts/0"
+        }
+      },
+      "id": "f8f77038e6be",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification.",
+      "value": "Verify artifact 'sbom.json' is produced by 'security' with canonical hash verification."
+    },
+    {
+      "action": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+        "source": {
+          "line": 4214,
+          "ptr": "/artifact_contract/artifacts/1"
+        }
+      },
+      "id": "21c00f136c25",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+      "value": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification."
+    }
+  ],
+  "status": "draft"
+}

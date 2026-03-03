@@ -1,0 +1,292 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Audit events must be forwarded to the SIEM platform within 60 seconds. The engine must complete within the configured execution timeout. Errors in background jobs must not silently fail; they must be recorded and alerted. Batch operations must not block the main request thread. The system must produce a status report when any step exits with a non-zero code. Dashboards must display real-time error rate, latency, and throughput.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Audit events must be forwarded to the SIEM platform within 60 seconds. The engine must complete within the configured execution timeout. Errors in background jobs must not silently fail; they must be ",
+        "source": {
+          "line": 7142,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "daa8a594e161"
+      },
+      "id": "23a657b22610",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Audit events must be forwarded to the SIEM platform within 60 seconds. The engine must complete within the configured execution timeout. Errors in background jobs must not silently fail; they must be recorded and alerted. Batch operations must not block the main request thread. The system must produce a status report when any step exits with a non-zero code. Dashboards must display real-time error rate, latency, and throughput.",
+      "value": "Audit events must be forwarded to the SIEM platform within 60 seconds. The engine must complete within the configured execution timeout. Errors in background jobs must not silently fail; they must be recorded and alerted. Batch operations must not block the main request thread. The system must produce a status report when any step exits with a non-zero code. Dashboards must display real-time error rate, latency, and throughput."
+    },
+    {
+      "action": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "bfb40b7e3223"
+      },
+      "id": "d9ce71f05c42",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "value": "Audit events must be forwarded to the SIEM platform within 60 seconds."
+    },
+    {
+      "action": "Ensure The engine  complete within the configured execution timeout.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The engine must complete within the configured execution timeout.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "292bc958d56b"
+      },
+      "id": "b9293aa6a6fc",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The engine must complete within the configured execution timeout.",
+      "value": "The engine must complete within the configured execution timeout."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Errors in background jobs must not silently fail; they must be recorded and alerted.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Errors in background jobs must not silently fail; they must be recorded and alerted.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "3cc088764ee3"
+      },
+      "id": "3dbe8c919a11",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Errors in background jobs must not silently fail; they must be recorded and alerted.",
+      "value": "Errors in background jobs must not silently fail; they must be recorded and alerted."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Batch operations must not block the main request thread.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Batch operations must not block the main request thread.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "a1562ee145f1"
+      },
+      "id": "9b0049c21cd4",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Batch operations must not block the main request thread.",
+      "value": "Batch operations must not block the main request thread."
+    },
+    {
+      "action": "Ensure The system  produce a status report when any step exits with a non-zero code.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must produce a status report when any step exits with a non-zero code.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "3f5cbb6e9d3b"
+      },
+      "id": "7a92321f14c7",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must produce a status report when any step exits with a non-zero code.",
+      "value": "The system must produce a status report when any step exits with a non-zero code."
+    },
+    {
+      "action": "Ensure Dashboards  display real-time error rate, latency, and throughput.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Dashboards must display real-time error rate, latency, and throughput.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "c0eed3aa4b5d"
+      },
+      "id": "633547746807",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Dashboards must display real-time error rate, latency, and throughput.",
+      "value": "Dashboards must display real-time error rate, latency, and throughput."
+    }
+  ],
+  "status": "draft"
+}

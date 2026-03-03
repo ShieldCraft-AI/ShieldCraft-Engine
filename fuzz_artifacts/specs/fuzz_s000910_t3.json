@@ -1,0 +1,113 @@
+{
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": true,
+        "id": "coverage_report.json",
+        "provenance": "engine"
+      }
+    ]
+  },
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 3
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "python scripts/cut_release.py",
+        "id": "step.release"
+      },
+      {
+        "command": "trivy fs .",
+        "id": "step.scan"
+      },
+      {
+        "command": "python scripts/verify_determinism.py",
+        "id": "step.verify"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.scan_instr",
+      "steps": [
+        "trivy fs ."
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.release_instr",
+      "steps": [
+        "python scripts/cut_release.py"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.build_instr",
+      "steps": [
+        "python -m build"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.no_plaintext_secrets",
+      "rule": "config[*].secret_plaintext == false"
+    },
+    {
+      "id": "inv.schema_valid",
+      "rule": "spec.schema_version >= 1"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s000910_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.4"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pipeline": {
+    "initial": "accepted",
+    "states": [
+      "accepted",
+      "validated",
+      "ready"
+    ],
+    "terminal": "ready"
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "Governance rules must be enforced on every build.",
+      "id": "section_1",
+      "name": "configuration",
+      "tasks": [
+        "configuration"
+      ]
+    },
+    {
+      "description": "Personal data must be handled in accordance with the privacy policy.",
+      "id": "section_2",
+      "name": "data validation",
+      "tasks": [
+        "data validation"
+      ]
+    },
+    {
+      "description": "Retention schedules must be defined and enforced for all data classes.",
+      "id": "section_3",
+      "name": "incident response",
+      "tasks": [
+        "incident response"
+      ]
+    }
+  ]
+}

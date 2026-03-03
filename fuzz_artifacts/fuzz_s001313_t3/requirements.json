@@ -1,0 +1,60 @@
+{
+  "requirements": [
+    {
+      "id": "b40c091a965a",
+      "text": "Service performance must be monitored continuously."
+    },
+    {
+      "id": "1e9a6405d893",
+      "text": "Governance rules must be enforced on every build."
+    },
+    {
+      "id": "8407abdd3901",
+      "text": "Retention schedules must be defined and enforced for all data classes."
+    },
+    {
+      "id": "73efab0fbafa",
+      "text": "Deployments must be automated and repeatable."
+    },
+    {
+      "id": "6257d1e85664",
+      "text": "invariant inv.retention_enforced: data[*].age <= retention.max_days"
+    },
+    {
+      "id": "6ab8151398e8",
+      "text": "invariant inv.no_empty_sections: sections[*].tasks > 0"
+    },
+    {
+      "id": "56e4d3122df7",
+      "text": "execute step step.build python -m build"
+    },
+    {
+      "id": "fb2e351fd1d7",
+      "text": "execute step step.verify python scripts/verify_determinism.py"
+    },
+    {
+      "id": "21bd7aa20c01",
+      "text": "execute step step.docs mkdocs build"
+    },
+    {
+      "id": "4bace917c4a9",
+      "text": "execute step step.typecheck mypy src/"
+    },
+    {
+      "id": "2bb809fbdc39",
+      "text": "instruction step.verify_instr python scripts/verify_determinism.py"
+    },
+    {
+      "id": "a192bd9837c4",
+      "text": "instruction step.build_instr python -m build"
+    },
+    {
+      "id": "0e2f0a0c605c",
+      "text": "codegen default typescript"
+    },
+    {
+      "id": "86be9c592c7a",
+      "text": "determinism canonical json build"
+    }
+  ]
+}

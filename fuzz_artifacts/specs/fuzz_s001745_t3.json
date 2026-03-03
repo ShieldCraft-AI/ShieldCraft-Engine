@@ -1,0 +1,106 @@
+{
+  "agents": [
+    {
+      "id": "agent.tester",
+      "mandatory": true,
+      "role": "test_runner"
+    },
+    {
+      "id": "agent.governance",
+      "mandatory": true,
+      "role": "governance_enforcer"
+    },
+    {
+      "id": "agent.validator",
+      "mandatory": true,
+      "role": "spec_validator"
+    }
+  ],
+  "codegen_targets": [
+    {
+      "language": "java",
+      "name": "default"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 1
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "python -m build",
+        "id": "step.build"
+      },
+      {
+        "command": "mypy src/",
+        "id": "step.typecheck"
+      },
+      {
+        "command": "mkdocs build",
+        "id": "step.docs"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.verify_instr",
+      "steps": [
+        "python scripts/verify_determinism.py"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.docs_instr",
+      "steps": [
+        "mkdocs build"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.build_instr",
+      "steps": [
+        "python -m build"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.test_pass",
+      "rule": "tests.exit_code == 0"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s001745_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.5"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "The system must support horizontal scaling without data loss.",
+      "id": "section_1",
+      "name": "dependency management",
+      "tasks": [
+        "dependency management"
+      ]
+    },
+    {
+      "description": "The pipeline must complete reliably under normal and degraded conditions.",
+      "id": "section_2",
+      "name": "api design",
+      "tasks": [
+        "api design"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": true,
+        "id": "manifest.json",
+        "provenance": "engine"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.release_instr",
+      "steps": [
+        "python scripts/cut_release.py"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.no_pii",
+      "rule": "output[*].pii == false"
+    },
+    {
+      "id": "inv.encryption_at_rest",
+      "rule": "storage[*].encrypted == true"
+    },
+    {
+      "id": "inv.test_pass",
+      "rule": "tests.exit_code == 0"
+    },
+    {
+      "id": "inv.retention_enforced",
+      "rule": "data[*].age <= retention.max_days"
+    },
+    {
+      "id": "inv.schema_valid",
+      "rule": "spec.schema_version >= 1"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s001106_t2",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.1"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "sections": [
+    {
+      "description": "Users may configure settings via the admin panel.",
+      "id": "section_1",
+      "name": "governance",
+      "tasks": [
+        "governance"
+      ]
+    },
+    {
+      "description": "Errors must be handled gracefully and reported to the caller.",
+      "id": "section_2",
+      "name": "session management",
+      "tasks": [
+        "session management"
+      ]
+    }
+  ]
+}

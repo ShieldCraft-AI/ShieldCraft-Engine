@@ -1,0 +1,318 @@
+{
+  "items": [
+    {
+      "action": "Ensure Errors  be handled gracefully and reported to the caller.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Errors must be handled gracefully and reported to the caller.",
+        "source": {
+          "line": 2436,
+          "ptr": "/sections/1/description"
+        },
+        "source_excerpt_hash": "6f2615f38cb8"
+      },
+      "id": "8ef7bd10f55c",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/1/description",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/1/description",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Errors must be handled gracefully and reported to the caller.",
+      "value": "Errors must be handled gracefully and reported to the caller."
+    },
+    {
+      "action": "Verify that invariant 'inv.no_pii' holds: output[*].pii == false",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.no_pii' holds: output[*].pii == false",
+        "source": {
+          "line": 8462,
+          "ptr": "/invariants/0"
+        }
+      },
+      "id": "251fa786c568",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.no_pii' holds: output[*].pii == false",
+      "value": "Verify that invariant 'inv.no_pii' holds: output[*].pii == false"
+    },
+    {
+      "action": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true",
+        "source": {
+          "line": 8348,
+          "ptr": "/invariants/1"
+        }
+      },
+      "id": "12d89f26eb5d",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/1",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true",
+      "value": "Verify that invariant 'inv.encryption_at_rest' holds: storage[*].encrypted == true"
+    },
+    {
+      "action": "Verify that invariant 'inv.test_pass' holds: tests.exit_code == 0",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.test_pass' holds: tests.exit_code == 0",
+        "source": {
+          "line": 7992,
+          "ptr": "/invariants/2"
+        }
+      },
+      "id": "62e91c81ae0f",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/2",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.test_pass' holds: tests.exit_code == 0",
+      "value": "Verify that invariant 'inv.test_pass' holds: tests.exit_code == 0"
+    },
+    {
+      "action": "Verify that invariant 'inv.retention_enforced' holds: data[*].age <= retention.max_days",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.retention_enforced' holds: data[*].age <= retention.max_days",
+        "source": {
+          "line": 5069,
+          "ptr": "/invariants/3"
+        }
+      },
+      "id": "bfc64c49273f",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/3",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.retention_enforced' holds: data[*].age <= retention.max_days",
+      "value": "Verify that invariant 'inv.retention_enforced' holds: data[*].age <= retention.max_days"
+    },
+    {
+      "action": "Verify that invariant 'inv.schema_valid' holds: spec.schema_version >= 1",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify that invariant 'inv.schema_valid' holds: spec.schema_version >= 1",
+        "source": {
+          "line": 9137,
+          "ptr": "/invariants/4"
+        }
+      },
+      "id": "521a0fe51159",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/invariants/4",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify that invariant 'inv.schema_valid' holds: spec.schema_version >= 1",
+      "value": "Verify that invariant 'inv.schema_valid' holds: spec.schema_version >= 1"
+    },
+    {
+      "action": "Confirm section 'section_1': Users may configure settings via the admin panel.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "low",
+      "confidence_meta": {
+        "justification": "heuristic_prose_keyword_match",
+        "source": "heuristic:prose"
+      },
+      "evidence": {
+        "quote": "Confirm section 'section_1': Users may configure settings via the admin panel.",
+        "source": {
+          "line": 6106,
+          "ptr": "/sections/0"
+        },
+        "source_excerpt_hash": "165d5527bbb0"
+      },
+      "id": "7c436844d585",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/sections/0",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/sections/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Confirm section 'section_1': Users may configure settings via the admin panel.",
+      "value": "Confirm section 'section_1': Users may configure settings via the admin panel."
+    },
+    {
+      "action": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+        "source": {
+          "line": 5170,
+          "ptr": "/artifact_contract/artifacts/0"
+        }
+      },
+      "id": "9b97c058225b",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/artifact_contract/artifacts/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification.",
+      "value": "Verify artifact 'manifest.json' is produced by 'engine' with canonical hash verification."
+    },
+    {
+      "action": "Complete instruction 'step.release_instr': python scripts/cut_release.py",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "explicit_instruction_or_invariant",
+        "source": "instruction"
+      },
+      "evidence": {
+        "quote": "Complete instruction 'step.release_instr': python scripts/cut_release.py",
+        "source": {
+          "line": 8753,
+          "ptr": "/instructions/0"
+        }
+      },
+      "id": "69e1f50125e8",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "priority": "P2",
+      "ptr": "/instructions/0",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Complete instruction 'step.release_instr': python scripts/cut_release.py",
+      "value": "Complete instruction 'step.release_instr': python scripts/cut_release.py"
+    }
+  ],
+  "status": "draft"
+}

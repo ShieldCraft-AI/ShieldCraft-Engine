@@ -1,0 +1,6 @@
+Distributed traces must be propagated across all service calls.
+The output must never contain personally identifiable information.
+Background jobs must not consume more than 20% of available CPU.
+SQL queries must use parameterised statements to prevent injection attacks.
+User consent must be recorded before collecting any personal data.
+The system must process 99% of requests within 500 ms under normal load.

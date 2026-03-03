@@ -1,0 +1,58 @@
+{
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": true,
+        "id": "compliance_report.json",
+        "provenance": "governance"
+      },
+      {
+        "canonical_hash": false,
+        "id": "gap_report.json",
+        "provenance": "engine"
+      },
+      {
+        "canonical_hash": true,
+        "id": "manifest.json",
+        "provenance": "engine"
+      }
+    ]
+  },
+  "metadata": {
+    "created_at": "2026-03-03T10:21:30Z",
+    "product_id": "fuzz_s000829_t1",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.4"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "sections": [
+    {
+      "description": "Retention schedules must be defined and enforced for all data classes.",
+      "id": "section_1",
+      "name": "logging",
+      "tasks": [
+        "logging"
+      ]
+    },
+    {
+      "description": "Incident response procedures must be documented and rehearsed.",
+      "id": "section_2",
+      "name": "deployment",
+      "tasks": [
+        "deployment"
+      ]
+    },
+    {
+      "description": "Users may configure settings via the admin panel.",
+      "id": "section_3",
+      "name": "api design",
+      "tasks": [
+        "api design"
+      ]
+    }
+  ]
+}

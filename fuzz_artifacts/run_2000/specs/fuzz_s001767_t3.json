@@ -1,0 +1,140 @@
+{
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": true,
+        "id": "checklist.json",
+        "provenance": "engine"
+      },
+      {
+        "canonical_hash": true,
+        "id": "compliance_report.json",
+        "provenance": "governance"
+      }
+    ]
+  },
+  "codegen_targets": [
+    {
+      "language": "typescript",
+      "name": "default"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 2
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "python scripts/cut_release.py",
+        "id": "step.release"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.verify_instr",
+      "steps": [
+        "python scripts/verify_determinism.py"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.scan_instr",
+      "steps": [
+        "trivy fs ."
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.build_instr",
+      "steps": [
+        "python -m build"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.test_pass",
+      "rule": "tests.exit_code == 0"
+    },
+    {
+      "id": "inv.schema_valid",
+      "rule": "spec.schema_version >= 1"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:09:48Z",
+    "product_id": "fuzz_s001767_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.1"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pipeline": {
+    "initial": "accepted",
+    "states": [
+      "accepted",
+      "validated",
+      "ready"
+    ],
+    "terminal": "ready"
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "All data must be validated before processing.",
+      "id": "section_1",
+      "name": "incident response",
+      "tasks": [
+        "incident response"
+      ]
+    },
+    {
+      "description": "The pipeline must complete reliably under normal and degraded conditions.",
+      "id": "section_2",
+      "name": "performance",
+      "tasks": [
+        "performance"
+      ]
+    },
+    {
+      "description": "Deployments must be automated and repeatable.",
+      "id": "section_3",
+      "name": "configuration",
+      "tasks": [
+        "configuration"
+      ]
+    },
+    {
+      "description": "Errors must be handled gracefully and reported to the caller.",
+      "id": "section_4",
+      "name": "session management",
+      "tasks": [
+        "session management"
+      ]
+    },
+    {
+      "description": "Users must authenticate before accessing any protected resource.",
+      "id": "section_5",
+      "name": "security",
+      "tasks": [
+        "security"
+      ]
+    },
+    {
+      "description": "Dependencies must be kept up to date and free of known vulnerabilities.",
+      "id": "section_6",
+      "name": "data validation",
+      "tasks": [
+        "data validation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Anonymised data must be irreversibly de-identified.
+The system must detect and block requests containing common attack payloads.
+Errors must be reported with structured error codes.
+Data exports must include a SHA-256 integrity hash.
+The output must never contain personally identifiable information.
+Batch operations must not block the main request thread.

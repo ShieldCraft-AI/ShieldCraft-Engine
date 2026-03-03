@@ -89,9 +89,13 @@ def test_engine_validation_errors():
     schema = "src/shieldcraft/dsl/schema/se_dsl.schema.json"
 
     with tempfile.NamedTemporaryFile(mode='w', delete=False, suffix=".json") as tmp:
+        # sections[].requirements must be an array; None violates the schema.
+        # load_spec can load this dict but validate_spec_against_schema rejects
+        # it, so the engine should return type="schema_error".
         spec = {
-            "metadata": {"product_id": "test-invalid"}
-            # Missing required 'model' and 'sections'
+            "metadata": {"product_id": "test-invalid"},
+            "model": {},
+            "sections": [{"id": "s1", "requirements": None}]
         }
         json.dump(spec, tmp)
         tmp_path = tmp.name

@@ -1,0 +1,374 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The system must provide an audit trail of all access to personal data. The engine must validate all input data against the canonical schema before processing. Background jobs must not consume more than 20% of available CPU. The system must enforce HTTPS for all external communication. The system must emit a heartbeat signal every 60 seconds during long-running operations. Database connections must be pooled and must not exceed the configured maximum. Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses. Session identifiers must be regenerated after privilege escalation.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must provide an audit trail of all access to personal data. The engine must validate all input data against the canonical schema before processing. Background jobs must not consume more tha",
+        "source": {
+          "line": 7142,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "60b5bba3090e"
+      },
+      "id": "cfe6eb7d41c7",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must provide an audit trail of all access to personal data. The engine must validate all input data against the canonical schema before processing. Background jobs must not consume more than 20% of available CPU. The system must enforce HTTPS for all external communication. The system must emit a heartbeat signal every 60 seconds during long-running operations. Database connections must be pooled and must not exceed the configured maximum. Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses. Session identifiers must be regenerated after privilege escalation.",
+      "value": "The system must provide an audit trail of all access to personal data. The engine must validate all input data against the canonical schema before processing. Background jobs must not consume more than 20% of available CPU. The system must enforce HTTPS for all external communication. The system must emit a heartbeat signal every 60 seconds during long-running operations. Database connections must be pooled and must not exceed the configured maximum. Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses. Session identifiers must be regenerated after privilege escalation."
+    },
+    {
+      "action": "Ensure The system  provide an audit trail of all access to personal data.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must provide an audit trail of all access to personal data.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "08cdeaf02cd5"
+      },
+      "id": "d2e7b7fc9412",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must provide an audit trail of all access to personal data.",
+      "value": "The system must provide an audit trail of all access to personal data."
+    },
+    {
+      "action": "Ensure The engine  validate all input data against the canonical schema before processing.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The engine must validate all input data against the canonical schema before processing.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "878dc802b259"
+      },
+      "id": "2ab94d5f895e",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The engine must validate all input data against the canonical schema before processing.",
+      "value": "The engine must validate all input data against the canonical schema before processing."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Background jobs must not consume more than 20% of available CPU.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Background jobs must not consume more than 20% of available CPU.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "7f45c0f7d455"
+      },
+      "id": "97e1df2c4b7c",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Background jobs must not consume more than 20% of available CPU.",
+      "value": "Background jobs must not consume more than 20% of available CPU."
+    },
+    {
+      "action": "Ensure The system  enforce HTTPS for all external communication.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must enforce HTTPS for all external communication.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "8ffa6cac99ac"
+      },
+      "id": "737c4b60bd0b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must enforce HTTPS for all external communication.",
+      "value": "The system must enforce HTTPS for all external communication."
+    },
+    {
+      "action": "Ensure The system  emit a heartbeat signal every 60 seconds during long-running operations.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must emit a heartbeat signal every 60 seconds during long-running operations.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "c2cc41011631"
+      },
+      "id": "a25ca378326f",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must emit a heartbeat signal every 60 seconds during long-running operations.",
+      "value": "The system must emit a heartbeat signal every 60 seconds during long-running operations."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Database connections must be pooled and must not exceed the configured maximum.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Database connections must be pooled and must not exceed the configured maximum.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "9396800e443f"
+      },
+      "id": "c60b554bd944",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Database connections must be pooled and must not exceed the configured maximum.",
+      "value": "Database connections must be pooled and must not exceed the configured maximum."
+    },
+    {
+      "action": "Ensure Security headers (CSP, HSTS, X-Frame-Options)  be set on all HTTP responses.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "3a16fa9a65bd"
+      },
+      "id": "d2b08324495e",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.",
+      "value": "Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses."
+    },
+    {
+      "action": "Ensure Session identifiers  be regenerated after privilege escalation.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Session identifiers must be regenerated after privilege escalation.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "a8f36f55ba7c"
+      },
+      "id": "cd704aedb61a",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Session identifiers must be regenerated after privilege escalation.",
+      "value": "Session identifiers must be regenerated after privilege escalation."
+    }
+  ],
+  "status": "draft"
+}

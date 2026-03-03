@@ -1,0 +1,6 @@
+Background jobs must not consume more than 20% of available CPU.
+CORS headers must only allow pre-approved origins.
+Authentication tokens must expire after 30 minutes of inactivity.
+The system must expose a /metrics endpoint in Prometheus exposition format.
+Every change to the spec must be reviewed and approved before deployment.
+Slow query logs must be enabled and reviewed weekly.

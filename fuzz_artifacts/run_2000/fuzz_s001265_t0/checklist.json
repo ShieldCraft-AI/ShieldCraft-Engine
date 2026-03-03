@@ -1,0 +1,333 @@
+{
+  "items": [
+    {
+      "action": "Ensure Recovery procedures  be documented and tested for each critical error scenario. Build artifacts  be reproducible from the same inputs. Health check endpoints  respond within 200 ms. Anonymised data  be irreversibly de-identified. The system  emit an alert when error rate exceeds 1% over a 5-minute window. Failed authentication attempts  be rate-limited to prevent brute-force attacks. Input validation  be performed server-side for all user-supplied values.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Recovery procedures must be documented and tested for each critical error scenario. Build artifacts must be reproducible from the same inputs. Health check endpoints must respond within 200 ms. Anonym",
+        "source": {
+          "line": 7142,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "d262020acc66"
+      },
+      "id": "175460abf339",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Recovery procedures must be documented and tested for each critical error scenario. Build artifacts must be reproducible from the same inputs. Health check endpoints must respond within 200 ms. Anonymised data must be irreversibly de-identified. The system must emit an alert when error rate exceeds 1% over a 5-minute window. Failed authentication attempts must be rate-limited to prevent brute-force attacks. Input validation must be performed server-side for all user-supplied values.",
+      "value": "Recovery procedures must be documented and tested for each critical error scenario. Build artifacts must be reproducible from the same inputs. Health check endpoints must respond within 200 ms. Anonymised data must be irreversibly de-identified. The system must emit an alert when error rate exceeds 1% over a 5-minute window. Failed authentication attempts must be rate-limited to prevent brute-force attacks. Input validation must be performed server-side for all user-supplied values."
+    },
+    {
+      "action": "Ensure Recovery procedures  be documented and tested for each critical error scenario.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Recovery procedures must be documented and tested for each critical error scenario.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "bfb04e3a5e6c"
+      },
+      "id": "b2ef773aa0d2",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Recovery procedures must be documented and tested for each critical error scenario.",
+      "value": "Recovery procedures must be documented and tested for each critical error scenario."
+    },
+    {
+      "action": "Build artifacts must be reproducible from the same inputs.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Build artifacts must be reproducible from the same inputs.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "bae26c6d7adc"
+      },
+      "id": "fef9eeab7ba4",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Build artifacts must be reproducible from the same inputs.",
+      "value": "Build artifacts must be reproducible from the same inputs."
+    },
+    {
+      "action": "Ensure Health check endpoints  respond within 200 ms.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Health check endpoints must respond within 200 ms.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "fd405da0dd39"
+      },
+      "id": "44ab9b190979",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Health check endpoints must respond within 200 ms.",
+      "value": "Health check endpoints must respond within 200 ms."
+    },
+    {
+      "action": "Ensure Anonymised data  be irreversibly de-identified.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Anonymised data must be irreversibly de-identified.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "aac04b718b40"
+      },
+      "id": "e095684565a0",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Anonymised data must be irreversibly de-identified.",
+      "value": "Anonymised data must be irreversibly de-identified."
+    },
+    {
+      "action": "Ensure The system  emit an alert when error rate exceeds 1% over a 5-minute window.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must emit an alert when error rate exceeds 1% over a 5-minute window.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "8503ef5c97a2"
+      },
+      "id": "bf1075a4725e",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must emit an alert when error rate exceeds 1% over a 5-minute window.",
+      "value": "The system must emit an alert when error rate exceeds 1% over a 5-minute window."
+    },
+    {
+      "action": "Ensure Failed authentication attempts  be rate-limited to prevent brute-force attacks.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Failed authentication attempts must be rate-limited to prevent brute-force attacks.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "a72e588a4a38"
+      },
+      "id": "6594ccabea8a",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Failed authentication attempts must be rate-limited to prevent brute-force attacks.",
+      "value": "Failed authentication attempts must be rate-limited to prevent brute-force attacks."
+    },
+    {
+      "action": "Ensure Input validation  be performed server-side for all user-supplied values.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Input validation must be performed server-side for all user-supplied values.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "4162c4da2dce"
+      },
+      "id": "c61b0037ac4e",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Input validation must be performed server-side for all user-supplied values.",
+      "value": "Input validation must be performed server-side for all user-supplied values."
+    }
+  ],
+  "status": "draft"
+}

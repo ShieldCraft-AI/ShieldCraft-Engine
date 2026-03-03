@@ -1,0 +1,8 @@
+The system must expose a /metrics endpoint in Prometheus exposition format.
+The system must reject payloads exceeding the configured size limit.
+The pipeline requires a passing sync before finalizing.
+The system must scale horizontally to handle increased load without manual intervention.
+The engine must complete within the configured execution timeout.
+Marketing communications must include an unsubscribe mechanism.
+Audit events must be forwarded to the SIEM platform within 60 seconds.
+The system must produce a status report when any step exits with a non-zero code.

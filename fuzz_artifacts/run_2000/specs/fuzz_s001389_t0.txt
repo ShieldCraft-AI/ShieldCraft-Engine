@@ -1,0 +1,7 @@
+The system must return structured error responses with a machine-readable error code.
+Privacy impact assessments must be completed before launching new data features.
+Pagination must be supported for all list endpoints.
+The engine shall reject requests that lack a valid session token.
+The system must provide a correlation ID that links logs, traces, and metrics for a single request.
+The engine must complete within the configured execution timeout.
+Errors in background jobs must not silently fail; they must be recorded and alerted.

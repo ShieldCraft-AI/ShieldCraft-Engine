@@ -1,0 +1,7 @@
+The engine must complete within the configured execution timeout.
+Health check endpoints must respond within 200 ms.
+The governance module must verify the spec signature before processing.
+The system must shed load gracefully when throughput exceeds capacity.
+The system must emit a heartbeat signal every 60 seconds during long-running operations.
+The API must enforce rate limits and return HTTP 429 when exceeded.
+The system must emit a counter metric for each distinct error type.

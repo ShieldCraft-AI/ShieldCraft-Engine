@@ -1,0 +1,210 @@
+{
+  "items": [
+    {
+      "action": "Audit events must be forwarded to the SIEM platform within 60 seconds. OAuth 2.0 scopes must be validated on every resource access. The system must emit a heartbeat signal every 60 seconds during long-running operations. The system must scale horizontally to handle increased load without manual intervention.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Audit events must be forwarded to the SIEM platform within 60 seconds. OAuth 2.0 scopes must be validated on every resource access. The system must emit a heartbeat signal every 60 seconds during long",
+        "source": {
+          "line": 7142,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "35a96f3c88dd"
+      },
+      "id": "8a1c1431277a",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Audit events must be forwarded to the SIEM platform within 60 seconds. OAuth 2.0 scopes must be validated on every resource access. The system must emit a heartbeat signal every 60 seconds during long-running operations. The system must scale horizontally to handle increased load without manual intervention.",
+      "value": "Audit events must be forwarded to the SIEM platform within 60 seconds. OAuth 2.0 scopes must be validated on every resource access. The system must emit a heartbeat signal every 60 seconds during long-running operations. The system must scale horizontally to handle increased load without manual intervention."
+    },
+    {
+      "action": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "bfb40b7e3223"
+      },
+      "id": "d9ce71f05c42",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "value": "Audit events must be forwarded to the SIEM platform within 60 seconds."
+    },
+    {
+      "action": "Ensure OAuth 2.0 scopes  be validated on every resource access.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "OAuth 2.0 scopes must be validated on every resource access.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "90c6ec136d21"
+      },
+      "id": "0648ccf38265",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "OAuth 2.0 scopes must be validated on every resource access.",
+      "value": "OAuth 2.0 scopes must be validated on every resource access."
+    },
+    {
+      "action": "Ensure The system  emit a heartbeat signal every 60 seconds during long-running operations.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must emit a heartbeat signal every 60 seconds during long-running operations.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "c2cc41011631"
+      },
+      "id": "919afb6b9e1d",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must emit a heartbeat signal every 60 seconds during long-running operations.",
+      "value": "The system must emit a heartbeat signal every 60 seconds during long-running operations."
+    },
+    {
+      "action": "Ensure The system  scale horizontally to handle increased load without manual intervention.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must scale horizontally to handle increased load without manual intervention.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "dd8178014d9c"
+      },
+      "id": "5081cd97127e",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must scale horizontally to handle increased load without manual intervention.",
+      "value": "The system must scale horizontally to handle increased load without manual intervention."
+    }
+  ],
+  "status": "draft"
+}

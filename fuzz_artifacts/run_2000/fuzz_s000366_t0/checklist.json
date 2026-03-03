@@ -1,0 +1,374 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The system must expose a /metrics endpoint in Prometheus exposition format. Data exports must include a SHA-256 integrity hash. The engine must produce canonical JSON output with sorted keys. Input validation must be performed server-side for all user-supplied values. Database connections must be pooled and must not exceed the configured maximum. Errors in background jobs must not silently fail; they must be recorded and alerted. The system must emit a heartbeat signal every 60 seconds during long-running operations. Health check endpoints must respond within 200 ms.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must expose a /metrics endpoint in Prometheus exposition format. Data exports must include a SHA-256 integrity hash. The engine must produce canonical JSON output with sorted keys. Input va",
+        "source": {
+          "line": 7142,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "23f9037e494d"
+      },
+      "id": "6c769b514a7d",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must expose a /metrics endpoint in Prometheus exposition format. Data exports must include a SHA-256 integrity hash. The engine must produce canonical JSON output with sorted keys. Input validation must be performed server-side for all user-supplied values. Database connections must be pooled and must not exceed the configured maximum. Errors in background jobs must not silently fail; they must be recorded and alerted. The system must emit a heartbeat signal every 60 seconds during long-running operations. Health check endpoints must respond within 200 ms.",
+      "value": "The system must expose a /metrics endpoint in Prometheus exposition format. Data exports must include a SHA-256 integrity hash. The engine must produce canonical JSON output with sorted keys. Input validation must be performed server-side for all user-supplied values. Database connections must be pooled and must not exceed the configured maximum. Errors in background jobs must not silently fail; they must be recorded and alerted. The system must emit a heartbeat signal every 60 seconds during long-running operations. Health check endpoints must respond within 200 ms."
+    },
+    {
+      "action": "Ensure The system  expose a /metrics endpoint in Prometheus exposition format.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must expose a /metrics endpoint in Prometheus exposition format.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "180f5eaf19f2"
+      },
+      "id": "2d81b8dc2a0f",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must expose a /metrics endpoint in Prometheus exposition format.",
+      "value": "The system must expose a /metrics endpoint in Prometheus exposition format."
+    },
+    {
+      "action": "Ensure Data exports  include a SHA-256 integrity hash.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Data exports must include a SHA-256 integrity hash.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "9a0449e6c80f"
+      },
+      "id": "a13b549dff5c",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Data exports must include a SHA-256 integrity hash.",
+      "value": "Data exports must include a SHA-256 integrity hash."
+    },
+    {
+      "action": "Ensure The engine  produce canonical JSON output with sorted keys.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The engine must produce canonical JSON output with sorted keys.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "5d9c63614eb0"
+      },
+      "id": "6198bc11e9a5",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The engine must produce canonical JSON output with sorted keys.",
+      "value": "The engine must produce canonical JSON output with sorted keys."
+    },
+    {
+      "action": "Ensure Input validation  be performed server-side for all user-supplied values.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Input validation must be performed server-side for all user-supplied values.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "4162c4da2dce"
+      },
+      "id": "21db087645d3",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Input validation must be performed server-side for all user-supplied values.",
+      "value": "Input validation must be performed server-side for all user-supplied values."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Database connections must be pooled and must not exceed the configured maximum.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Database connections must be pooled and must not exceed the configured maximum.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "9396800e443f"
+      },
+      "id": "7e6d34e98d60",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Database connections must be pooled and must not exceed the configured maximum.",
+      "value": "Database connections must be pooled and must not exceed the configured maximum."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"Errors in background jobs must not silently fail; they must be recorded and alerted.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Errors in background jobs must not silently fail; they must be recorded and alerted.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "3cc088764ee3"
+      },
+      "id": "de2d3ad9da21",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Errors in background jobs must not silently fail; they must be recorded and alerted.",
+      "value": "Errors in background jobs must not silently fail; they must be recorded and alerted."
+    },
+    {
+      "action": "Ensure The system  emit a heartbeat signal every 60 seconds during long-running operations.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must emit a heartbeat signal every 60 seconds during long-running operations.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "c2cc41011631"
+      },
+      "id": "37470176f0ed",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must emit a heartbeat signal every 60 seconds during long-running operations.",
+      "value": "The system must emit a heartbeat signal every 60 seconds during long-running operations."
+    },
+    {
+      "action": "Ensure Health check endpoints  respond within 200 ms.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Health check endpoints must respond within 200 ms.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "fd405da0dd39"
+      },
+      "id": "f8bb6dc1ae6b",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Health check endpoints must respond within 200 ms.",
+      "value": "Health check endpoints must respond within 200 ms."
+    }
+  ],
+  "status": "draft"
+}

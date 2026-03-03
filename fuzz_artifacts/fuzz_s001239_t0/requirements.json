@@ -1,0 +1,64 @@
+{
+  "requirements": [
+    {
+      "hash": "0ac58628da84",
+      "id": "d90173727ffe",
+      "line": 1,
+      "norm": "authentication tokens must expire after 30 minutes of inactivity",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Authentication tokens must expire after 30 minutes of inactivity.",
+      "type": "MUST"
+    },
+    {
+      "hash": "6100045f8e2f",
+      "id": "1d4eff4c883c",
+      "line": 5,
+      "norm": "errors in background jobs must not silently fail; they must be recorded and alerted",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Errors in background jobs must not silently fail; they must be recorded and alerted.",
+      "type": "MUST"
+    },
+    {
+      "hash": "73929a5e40df",
+      "id": "b2d3cb1f699c",
+      "line": 3,
+      "norm": "the engine must validate all input data against the canonical schema before processing",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine must validate all input data against the canonical schema before processing.",
+      "type": "MUST"
+    },
+    {
+      "hash": "7f45d38ec40c",
+      "id": "86c5b08cbc69",
+      "line": 6,
+      "norm": "all unhandled exceptions must be captured and reported to the error tracking system",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All unhandled exceptions must be captured and reported to the error tracking system.",
+      "type": "MUST"
+    },
+    {
+      "hash": "ad273ddc219d",
+      "id": "fb95de039b7b",
+      "line": 2,
+      "norm": "failed authentication attempts must be rate-limited to prevent brute-force attacks",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Failed authentication attempts must be rate-limited to prevent brute-force attacks.",
+      "type": "MUST"
+    },
+    {
+      "hash": "fd15bf99f5a9",
+      "id": "3262de40ee10",
+      "line": 4,
+      "norm": "secrets must never be committed to version control",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Secrets must never be committed to version control.",
+      "type": "MUST"
+    }
+  ]
+}

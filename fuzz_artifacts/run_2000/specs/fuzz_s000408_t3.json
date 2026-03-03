@@ -1,0 +1,122 @@
+{
+  "agents": [
+    {
+      "id": "agent.security",
+      "mandatory": true,
+      "role": "security_scanner"
+    },
+    {
+      "id": "agent.governance",
+      "mandatory": true,
+      "role": "governance_enforcer"
+    },
+    {
+      "id": "agent.observer",
+      "mandatory": false,
+      "role": "observability_agent"
+    }
+  ],
+  "codegen_targets": [
+    {
+      "language": "go",
+      "name": "default"
+    }
+  ],
+  "determinism": {
+    "canonical_json": true,
+    "snapshot_runs": 3
+  },
+  "execution": {
+    "steps": [
+      {
+        "command": "mypy src/",
+        "id": "step.typecheck"
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "id": "step.scan_instr",
+      "steps": [
+        "trivy fs ."
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.verify_instr",
+      "steps": [
+        "python scripts/verify_determinism.py"
+      ],
+      "type": "command"
+    },
+    {
+      "id": "step.typecheck_instr",
+      "steps": [
+        "mypy src/"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.auth_required",
+      "rule": "every_request.authenticated == true"
+    },
+    {
+      "id": "inv.no_pii",
+      "rule": "output[*].pii == false"
+    },
+    {
+      "id": "inv.no_empty_sections",
+      "rule": "sections[*].tasks > 0"
+    },
+    {
+      "id": "inv.no_plaintext_secrets",
+      "rule": "config[*].secret_plaintext == false"
+    },
+    {
+      "id": "inv.schema_valid",
+      "rule": "spec.schema_version >= 1"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:09:48Z",
+    "product_id": "fuzz_s000408_t3",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.2"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "pointer_map": {
+    "map": []
+  },
+  "sections": [
+    {
+      "description": "All code changes must be covered by automated tests.",
+      "id": "section_1",
+      "name": "observability",
+      "tasks": [
+        "observability"
+      ]
+    },
+    {
+      "description": "Incident response procedures must be documented and rehearsed.",
+      "id": "section_2",
+      "name": "authorization",
+      "tasks": [
+        "authorization"
+      ]
+    },
+    {
+      "description": "Compliance reports must be generated on every release.",
+      "id": "section_3",
+      "name": "incident response",
+      "tasks": [
+        "incident response"
+      ]
+    }
+  ]
+}

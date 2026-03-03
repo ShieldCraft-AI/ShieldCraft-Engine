@@ -27,9 +27,9 @@
 - **Validation** — `validate_spec_against_schema(spec, schema_path)` in `engine.execute()` (schema: `spec/schemas/se_dsl_v1.schema.json`); instruction validation via `_validate_spec(spec)` in `engine.run_self_host()` and `engine.execute()`.
 - **Checklist synthesis** — `self.checklist_gen.build(spec, ast=ast, engine=self)` (implementation: `src/shieldcraft/services/checklist/generator.py`).
 - **Verification gates** — determinism snapshots via `src/shieldcraft/verification/seed_manager.py` (engine attaches `_determinism`); readiness via `src/shieldcraft/verification/readiness_evaluator.py` and `readiness_report.py`.
-- **Self-host preview** — `engine.run_self_host(spec, dry_run=True, emit_preview=...)` returns `preview`; validated by `src/shieldcraft/services/selfhost/preview_validator.py`.
-- **Artifact emission** — on non-dry-run: builds `.selfhost_outputs/{fingerprint}`, writes `bootstrap_manifest.json` and `repo_snapshot.json` (see `engine.run_self_host()`).
-- **Determinism comparison** — `scripts/canonical_full_run.py` canonicalizes previews and compares `canonical_preview.json`; regression test: `tests/ci/test_canonical_full_run_regression.py`.
+- **Self-host pipeline** — primary path: `main.run_self_host(spec_path, schema_path)` in `src/shieldcraft/main.py`, called with `SHIELDCRAFT_SELFBUILD_ALLOW_DIRTY=1` to bypass the repo sync gate. Class-method path `Engine.run_self_host()` is gated by the sync contract.
+- **Artifact emission** — engine writes `checklist_draft.json` and `refusal_report.json` to `.selfhost_outputs/`. Learning trial runner additionally produces `checklist_quality.json`, `requirement_completeness.json`, `spec_coverage.json`, `manifest.json` via evaluation modules.
+- **Determinism** — `scripts/canonical_full_run.py` performs canonical runs; regression test: `tests/ci/test_canonical_full_run_regression.py`.
 
 ## Persona Protocol (implementation facts)
 
@@ -61,8 +61,8 @@
 
 ## Known Gaps and Explicit Non-Goals
 
-- **Known gaps** (explicit in `docs/governance/progress.md`): formal progress/state file schema not defined; Phase 14 self-hosting validation failed and remediation is STARTED; specific failing tests classified as spec gaps (bootstrap artifacts, pointer map coverage, generator lockfile contract, checklist normalization).
-- **Explicit non-goals**: no feature implementation during foundation-alignment; one-RFC-per-PR and spec-first commit requirements (`docs/pr_structure_phase13.md`).
+- **Known gaps** (explicit in `docs/governance/progress.md`): some pre-existing test failures classified as spec gaps (bootstrap artifacts, pointer map coverage, generator lockfile contract, checklist normalization) — these predate v1 closure and are tracked separately.
+- **Explicit non-goals**: persona and self-hosting are opt-in paths; no runtime mutation; learning loop output is advisory only.
 
 ## Context Anchor v2 (single-screen snapshot)
 

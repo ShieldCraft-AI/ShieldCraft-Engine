@@ -1,0 +1,70 @@
+{
+  "instructions": [
+    {
+      "id": "step.lint_instr",
+      "steps": [
+        "ruff check src/"
+      ],
+      "type": "command"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "inv.auth_required",
+      "rule": "every_request.authenticated == true"
+    },
+    {
+      "id": "inv.coverage_complete",
+      "rule": "checklist.coverage_pct == 1.0"
+    },
+    {
+      "id": "inv.schema_valid",
+      "rule": "spec.schema_version >= 1"
+    },
+    {
+      "id": "inv.log_all_events",
+      "rule": "events[*].logged == true"
+    },
+    {
+      "id": "inv.rate_limit_active",
+      "rule": "api.rate_limit_enabled == true"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-03-03T09:06:45Z",
+    "product_id": "fuzz_s000242_t2",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.7"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "sections": [
+    {
+      "description": "Compliance reports must be generated on every release.",
+      "id": "section_1",
+      "name": "authentication",
+      "tasks": [
+        "authentication"
+      ]
+    },
+    {
+      "description": "Personal data must be handled in accordance with the privacy policy.",
+      "id": "section_2",
+      "name": "governance",
+      "tasks": [
+        "governance"
+      ]
+    },
+    {
+      "description": "Retention schedules must be defined and enforced for all data classes.",
+      "id": "section_3",
+      "name": "observability",
+      "tasks": [
+        "observability"
+      ]
+    }
+  ]
+}

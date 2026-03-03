@@ -1,0 +1,54 @@
+{
+  "requirements": [
+    {
+      "hash": "4fe95793449a",
+      "id": "f1f39c0c13cc",
+      "line": 4,
+      "norm": "all dependencies must be scanned for known vulnerabilities before each release",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All dependencies must be scanned for known vulnerabilities before each release.",
+      "type": "MUST"
+    },
+    {
+      "hash": "5008107bc746",
+      "id": "4bd399d495b1",
+      "line": 3,
+      "norm": "all database writes must be wrapped in a transaction with rollback on failure",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All database writes must be wrapped in a transaction with rollback on failure.",
+      "type": "MUST"
+    },
+    {
+      "hash": "7e3c879cf18b",
+      "id": "4a205b43c600",
+      "line": 2,
+      "norm": "governance contracts must be honoured at all times",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Governance contracts must be honoured at all times.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f6cae926ab0c",
+      "id": "891d78140cfc",
+      "line": 1,
+      "norm": "slow query logs must be enabled and reviewed weekly",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Slow query logs must be enabled and reviewed weekly.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f9eb91347686",
+      "id": "f7803b7e3275",
+      "line": 5,
+      "norm": "all data written to disk must be encrypted at rest using aes-256",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All data written to disk must be encrypted at rest using AES-256.",
+      "type": "MUST"
+    }
+  ]
+}

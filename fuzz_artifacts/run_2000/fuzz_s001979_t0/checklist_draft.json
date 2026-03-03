@@ -1,0 +1,208 @@
+{
+  "items": [
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The engine shall reject requests that lack a valid session token. Metrics must be exported to the configured observability backend every 30 seconds. The output must never contain personally identifiable information. The system must emit an alert when error rate exceeds 1% over a 5-minute window.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The engine shall reject requests that lack a valid session token. Metrics must be exported to the configured observability backend every 30 seconds. The output must never contain personally identifiab",
+        "source": {
+          "line": 7142,
+          "ptr": "/metadata/source_material"
+        },
+        "source_excerpt_hash": "ff4612c476ee"
+      },
+      "id": "007567fdd673",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/metadata/source_material",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/metadata/source_material",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The engine shall reject requests that lack a valid session token. Metrics must be exported to the configured observability backend every 30 seconds. The output must never contain personally identifiable information. The system must emit an alert when error rate exceeds 1% over a 5-minute window.",
+      "value": "The engine shall reject requests that lack a valid session token. Metrics must be exported to the configured observability backend every 30 seconds. The output must never contain personally identifiable information. The system must emit an alert when error rate exceeds 1% over a 5-minute window."
+    },
+    {
+      "action": "Ensure The engine shall reject requests that lack a valid session token.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "medium",
+      "confidence_meta": {
+        "justification": "explicit_fields",
+        "source": "derived"
+      },
+      "evidence": {
+        "quote": "The engine shall reject requests that lack a valid session token.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        }
+      },
+      "id": "c8f941bc3345",
+      "inferred_from_prose": false,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "structural",
+        "justification": "explicit_fields",
+        "source": "derived",
+        "tier": "B"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The engine shall reject requests that lack a valid session token.",
+      "value": "The engine shall reject requests that lack a valid session token."
+    },
+    {
+      "action": "Ensure Metrics  be exported to the configured observability backend every 30 seconds.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "Metrics must be exported to the configured observability backend every 30 seconds.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "cfec7c0b6e9f"
+      },
+      "id": "0739bac4c7dd",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "Metrics must be exported to the configured observability backend every 30 seconds.",
+      "value": "Metrics must be exported to the configured observability backend every 30 seconds."
+    },
+    {
+      "action": "Implement a refusal check to ensure the system rejects the operation described: \"The output must never contain personally identifiable information.\".",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The output must never contain personally identifiable information.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "e7ff22263244"
+      },
+      "id": "0ed56171d831",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The output must never contain personally identifiable information.",
+      "value": "The output must never contain personally identifiable information."
+    },
+    {
+      "action": "Ensure The system  emit an alert when error rate exceeds 1% over a 5-minute window.",
+      "applicable_states": [
+        "CONVERTIBLE",
+        "STRUCTURED",
+        "VALID",
+        "READY"
+      ],
+      "blocked_by": [],
+      "blocking": false,
+      "confidence": "high",
+      "confidence_meta": {
+        "justification": "strong_normative_keyword",
+        "source": "heuristic:strong_norm"
+      },
+      "evidence": {
+        "quote": "The system must emit an alert when error rate exceeds 1% over a 5-minute window.",
+        "source": {
+          "line": 837,
+          "ptr": "/interpreted"
+        },
+        "source_excerpt_hash": "8503ef5c97a2"
+      },
+      "id": "ca3afa5af5c1",
+      "inferred_from_prose": true,
+      "intent_category": "misc",
+      "meta": {
+        "inference_type": "heuristic",
+        "justification": "heuristic_prose_keyword_match",
+        "justification_ptr": "/interpreted",
+        "source": "inferred",
+        "tier": "C"
+      },
+      "priority": "P2",
+      "ptr": "/interpreted",
+      "readiness_impact": "neutral",
+      "relevance_reason": "routine",
+      "status": "ok",
+      "text": "The system must emit an alert when error rate exceeds 1% over a 5-minute window.",
+      "value": "The system must emit an alert when error rate exceeds 1% over a 5-minute window."
+    }
+  ],
+  "status": "draft"
+}

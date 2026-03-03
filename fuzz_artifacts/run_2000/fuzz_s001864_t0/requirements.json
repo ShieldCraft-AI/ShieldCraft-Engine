@@ -1,0 +1,54 @@
+{
+  "requirements": [
+    {
+      "hash": "0ad3de1274f9",
+      "id": "a2bbb7bc09bd",
+      "line": 3,
+      "norm": "spec changes must be accompanied by a version bump",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Spec changes must be accompanied by a version bump.",
+      "type": "MUST"
+    },
+    {
+      "hash": "3f6001e482df",
+      "id": "305be83b8bd2",
+      "line": 1,
+      "norm": "the system must provide a correlation id that links logs, traces, and metrics for a single request",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must provide a correlation ID that links logs, traces, and metrics for a single request.",
+      "type": "MUST"
+    },
+    {
+      "hash": "811df3d8db7b",
+      "id": "f68e97dd597a",
+      "line": 5,
+      "norm": "audit events must be forwarded to the siem platform within 60 seconds",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "type": "MUST"
+    },
+    {
+      "hash": "dbc6042e7874",
+      "id": "8d5bed1f9463",
+      "line": 2,
+      "norm": "all service-to-service calls must carry a signed jwt credential",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All service-to-service calls must carry a signed JWT credential.",
+      "type": "MUST"
+    },
+    {
+      "hash": "e79e481751a8",
+      "id": "5d6a16a1c88f",
+      "line": 4,
+      "norm": "memory usage must not exceed the configured limit under peak throughput",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Memory usage must not exceed the configured limit under peak throughput.",
+      "type": "MUST"
+    }
+  ]
+}

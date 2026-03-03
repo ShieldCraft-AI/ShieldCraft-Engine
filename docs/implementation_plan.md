@@ -1,3 +1,5 @@
+> **ARCHIVED** — This document records completed Phase 13 RFC implementation planning and is preserved for historical reference.
+
 # Implementation Plan for Approved RFCs (Phase 13 - Spec Implementation)
 
 This plan maps each approved RFC to specific spec, code, and test files that will be impacted. Implementation is blocked until PRs are created referencing these RFCs; these are the suggested changes for structured implementation only.

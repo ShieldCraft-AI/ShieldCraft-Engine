@@ -1,0 +1,8 @@
+The system must pre-warm caches on startup to avoid cold-start latency.
+The system must not transfer personal data outside the approved regions.
+Metrics must be exported to the configured observability backend every 30 seconds.
+Pagination must be supported for all list endpoints.
+Secrets must never be committed to version control.
+The system must detect and block requests containing common attack payloads.
+OAuth 2.0 scopes must be validated on every resource access.
+Slow query logs must be enabled and reviewed weekly.

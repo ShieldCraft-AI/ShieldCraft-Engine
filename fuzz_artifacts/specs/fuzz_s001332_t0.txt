@@ -1,0 +1,6 @@
+Deprecated endpoints must respond with a Deprecation header and sunset date.
+The system must emit a heartbeat signal every 60 seconds during long-running operations.
+The system must validate Content-Type on all POST and PUT requests.
+The system must enforce authentication on every API request.
+Governance contracts must be honoured at all times.
+The engine shall reject requests that lack a valid session token.

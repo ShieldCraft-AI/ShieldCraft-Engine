@@ -1,0 +1,6 @@
+Authentication tokens must expire after 30 minutes of inactivity.
+Failed authentication attempts must be rate-limited to prevent brute-force attacks.
+The engine must validate all input data against the canonical schema before processing.
+Secrets must never be committed to version control.
+Errors in background jobs must not silently fail; they must be recorded and alerted.
+All unhandled exceptions must be captured and reported to the error tracking system.

@@ -1,0 +1,64 @@
+{
+  "requirements": [
+    {
+      "hash": "0714e6d5982e",
+      "id": "3a33e0ea6cd7",
+      "line": 5,
+      "norm": "every change to the spec must be reviewed and approved before deployment",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Every change to the spec must be reviewed and approved before deployment.",
+      "type": "MUST"
+    },
+    {
+      "hash": "0ac58628da84",
+      "id": "d90173727ffe",
+      "line": 3,
+      "norm": "authentication tokens must expire after 30 minutes of inactivity",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Authentication tokens must expire after 30 minutes of inactivity.",
+      "type": "MUST"
+    },
+    {
+      "hash": "0d20cc15d8cc",
+      "id": "c2f6066477f7",
+      "line": 4,
+      "norm": "the system must expose a /metrics endpoint in prometheus exposition format",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must expose a /metrics endpoint in Prometheus exposition format.",
+      "type": "MUST"
+    },
+    {
+      "hash": "20e337d88058",
+      "id": "13056e5e78ce",
+      "line": 1,
+      "norm": "background jobs must not consume more than 20% of available cpu",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Background jobs must not consume more than 20% of available CPU.",
+      "type": "MUST"
+    },
+    {
+      "hash": "7fea9392081c",
+      "id": "8c622f6e30f0",
+      "line": 2,
+      "norm": "cors headers must only allow pre-approved origins",
+      "ptr": "/",
+      "scope": "/",
+      "text": "CORS headers must only allow pre-approved origins.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f6cae926ab0c",
+      "id": "891d78140cfc",
+      "line": 6,
+      "norm": "slow query logs must be enabled and reviewed weekly",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Slow query logs must be enabled and reviewed weekly.",
+      "type": "MUST"
+    }
+  ]
+}

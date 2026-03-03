@@ -1,0 +1,32 @@
+{
+  "artifact_contract": {
+    "artifacts": [
+      {
+        "canonical_hash": true,
+        "id": "sbom.json",
+        "provenance": "security"
+      }
+    ]
+  },
+  "metadata": {
+    "created_at": "2026-03-03T09:09:48Z",
+    "product_id": "fuzz_s000929_t1",
+    "self_host": true,
+    "spec_format": "canonical_json_v1",
+    "spec_version": "0.5"
+  },
+  "model": {
+    "components": [],
+    "nodes": {}
+  },
+  "sections": [
+    {
+      "description": "Retention schedules must be defined and enforced for all data classes.",
+      "id": "section_1",
+      "name": "configuration",
+      "tasks": [
+        "configuration"
+      ]
+    }
+  ]
+}

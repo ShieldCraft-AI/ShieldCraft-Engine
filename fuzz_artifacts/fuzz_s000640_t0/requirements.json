@@ -1,0 +1,64 @@
+{
+  "requirements": [
+    {
+      "hash": "3f6001e482df",
+      "id": "305be83b8bd2",
+      "line": 4,
+      "norm": "the system must provide a correlation id that links logs, traces, and metrics for a single request",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must provide a correlation ID that links logs, traces, and metrics for a single request.",
+      "type": "MUST"
+    },
+    {
+      "hash": "69b376d60e31",
+      "id": "046972df5c38",
+      "line": 5,
+      "norm": "the api must enforce rate limits and return http 429 when exceeded",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The API must enforce rate limits and return HTTP 429 when exceeded.",
+      "type": "MUST"
+    },
+    {
+      "hash": "a116f169477f",
+      "id": "6cdde9a7a294",
+      "line": 1,
+      "norm": "api responses must include a request-id header for traceability",
+      "ptr": "/",
+      "scope": "/",
+      "text": "API responses must include a request-id header for traceability.",
+      "type": "MUST"
+    },
+    {
+      "hash": "a72c50a1e5ec",
+      "id": "6c25c052d792",
+      "line": 3,
+      "norm": "the engine must complete within the configured execution timeout",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine must complete within the configured execution timeout.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bf44069d1a18",
+      "id": "b3674495c56b",
+      "line": 6,
+      "norm": "the system must provide a human-readable explanation for every error code",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must provide a human-readable explanation for every error code.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f150c01e3381",
+      "id": "285509991945",
+      "line": 2,
+      "norm": "the system must revoke all sessions on password change",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must revoke all sessions on password change.",
+      "type": "MUST"
+    }
+  ]
+}

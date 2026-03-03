@@ -1,0 +1,74 @@
+{
+  "requirements": [
+    {
+      "hash": "0dbd0a2e0ec2",
+      "id": "42ea0599cfe4",
+      "line": 4,
+      "norm": "metrics must be exported to the configured observability backend every 30 seconds",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Metrics must be exported to the configured observability backend every 30 seconds.",
+      "type": "MUST"
+    },
+    {
+      "hash": "1c818f7d9d6a",
+      "id": "cf07f51daef3",
+      "line": 6,
+      "norm": "all api calls must be logged with timestamp, caller identity, and response code",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All API calls must be logged with timestamp, caller identity, and response code.",
+      "type": "MUST"
+    },
+    {
+      "hash": "268a01ed1caa",
+      "id": "b081ac29c8ce",
+      "line": 7,
+      "norm": "session identifiers must be regenerated after privilege escalation",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Session identifiers must be regenerated after privilege escalation.",
+      "type": "MUST"
+    },
+    {
+      "hash": "69b376d60e31",
+      "id": "046972df5c38",
+      "line": 3,
+      "norm": "the api must enforce rate limits and return http 429 when exceeded",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The API must enforce rate limits and return HTTP 429 when exceeded.",
+      "type": "MUST"
+    },
+    {
+      "hash": "a970206a7750",
+      "id": "6f9b2fcb4282",
+      "line": 1,
+      "norm": "user consent must be recorded before collecting any personal data",
+      "ptr": "/",
+      "scope": "/",
+      "text": "User consent must be recorded before collecting any personal data.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bdcca0acf83c",
+      "id": "2df0d9dd044f",
+      "line": 2,
+      "norm": "database connections must be pooled and must not exceed the configured maximum",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Database connections must be pooled and must not exceed the configured maximum.",
+      "type": "MUST"
+    },
+    {
+      "hash": "fd9d4e4b5735",
+      "id": "4c7f25be07ca",
+      "line": 5,
+      "norm": "recovery procedures must be documented and tested for each critical error scenario",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Recovery procedures must be documented and tested for each critical error scenario.",
+      "type": "MUST"
+    }
+  ]
+}

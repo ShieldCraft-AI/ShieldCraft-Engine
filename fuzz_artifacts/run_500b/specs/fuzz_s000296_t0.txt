@@ -1,0 +1,5 @@
+Build artifacts must be reproducible from the same inputs.
+The system must apply the principle of least privilege to all service accounts.
+The system must log the full error context including input values on validation failure.
+All service-to-service calls must carry a signed JWT credential.
+Errors must be reported with structured error codes.

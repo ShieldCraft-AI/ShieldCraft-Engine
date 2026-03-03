@@ -1,0 +1,5 @@
+Deprecated endpoints must respond with a Deprecation header and sunset date.
+The system must reject payloads exceeding the configured size limit.
+Penetration testing must be performed at least once per quarter.
+Error messages must not expose internal stack traces to end users.
+Metrics must be exported to the configured observability backend every 30 seconds.

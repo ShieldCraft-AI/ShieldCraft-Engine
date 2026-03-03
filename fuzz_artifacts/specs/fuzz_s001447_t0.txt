@@ -1,0 +1,6 @@
+The system must distinguish between client errors (4xx) and server errors (5xx).
+Session identifiers must be regenerated after privilege escalation.
+Every run must produce a deterministic output artifact.
+The system must detect and block requests containing common attack payloads.
+Slow query logs must be enabled and reviewed weekly.
+Build artifacts must be reproducible from the same inputs.

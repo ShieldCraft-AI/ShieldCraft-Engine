@@ -1,0 +1,74 @@
+{
+  "requirements": [
+    {
+      "hash": "0ad3de1274f9",
+      "id": "a2bbb7bc09bd",
+      "line": 6,
+      "norm": "spec changes must be accompanied by a version bump",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Spec changes must be accompanied by a version bump.",
+      "type": "MUST"
+    },
+    {
+      "hash": "20e337d88058",
+      "id": "13056e5e78ce",
+      "line": 2,
+      "norm": "background jobs must not consume more than 20% of available cpu",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Background jobs must not consume more than 20% of available CPU.",
+      "type": "MUST"
+    },
+    {
+      "hash": "268a01ed1caa",
+      "id": "b081ac29c8ce",
+      "line": 3,
+      "norm": "session identifiers must be regenerated after privilege escalation",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Session identifiers must be regenerated after privilege escalation.",
+      "type": "MUST"
+    },
+    {
+      "hash": "5cd758ee4f6c",
+      "id": "90efeb7bb2f0",
+      "line": 1,
+      "norm": "the system must enforce https for all external communication",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must enforce HTTPS for all external communication.",
+      "type": "MUST"
+    },
+    {
+      "hash": "6100045f8e2f",
+      "id": "1d4eff4c883c",
+      "line": 7,
+      "norm": "errors in background jobs must not silently fail; they must be recorded and alerted",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Errors in background jobs must not silently fail; they must be recorded and alerted.",
+      "type": "MUST"
+    },
+    {
+      "hash": "ad273ddc219d",
+      "id": "fb95de039b7b",
+      "line": 5,
+      "norm": "failed authentication attempts must be rate-limited to prevent brute-force attacks",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Failed authentication attempts must be rate-limited to prevent brute-force attacks.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f150c01e3381",
+      "id": "285509991945",
+      "line": 4,
+      "norm": "the system must revoke all sessions on password change",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must revoke all sessions on password change.",
+      "type": "MUST"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+The API must return HTTP 400 for malformed request bodies.
+The system must produce a status report when any step exits with a non-zero code.
+The system must provide a human-readable explanation for every error code.
+The system must reject payloads exceeding the configured size limit.
+Intermediate artifacts must be deleted after successful pipeline completion.

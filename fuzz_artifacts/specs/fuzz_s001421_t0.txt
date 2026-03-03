@@ -1,0 +1,4 @@
+The API must enforce rate limits and return HTTP 429 when exceeded.
+Audit logs must be retained for a minimum of 90 days.
+All data written to disk must be encrypted at rest using AES-256.
+Batch operations must not block the main request thread.

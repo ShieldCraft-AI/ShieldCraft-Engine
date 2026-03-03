@@ -1,0 +1,28 @@
+{
+  "requirements": [
+    {
+      "id": "efd3f3fe095d",
+      "text": "This product requires authentication."
+    },
+    {
+      "id": "6ab8151398e8",
+      "text": "invariant inv.no_empty_sections: sections[*].tasks > 0"
+    },
+    {
+      "id": "8bb7be92da79",
+      "text": "invariant inv.determinism: output.hash == replay.hash"
+    },
+    {
+      "id": "74ecf21069f8",
+      "text": "agent agent.reviewer code_reviewer"
+    },
+    {
+      "id": "c896be993a67",
+      "text": "agent agent.validator spec_validator"
+    },
+    {
+      "id": "9f8c3b18405b",
+      "text": "instruction i.run_tests pytest tests/"
+    }
+  ]
+}

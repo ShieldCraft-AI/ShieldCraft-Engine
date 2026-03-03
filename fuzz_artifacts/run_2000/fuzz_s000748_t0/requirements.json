@@ -1,0 +1,54 @@
+{
+  "requirements": [
+    {
+      "hash": "1b2fbbf011e3",
+      "id": "a127a8b5d627",
+      "line": 4,
+      "norm": "the system must retry failed operations up to three times with exponential backoff",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must retry failed operations up to three times with exponential backoff.",
+      "type": "MUST"
+    },
+    {
+      "hash": "23206a16ffeb",
+      "id": "94d1c91c46ce",
+      "line": 5,
+      "norm": "the system must provide an audit trail of all access to personal data",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must provide an audit trail of all access to personal data.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bdcca0acf83c",
+      "id": "2df0d9dd044f",
+      "line": 2,
+      "norm": "database connections must be pooled and must not exceed the configured maximum",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Database connections must be pooled and must not exceed the configured maximum.",
+      "type": "MUST"
+    },
+    {
+      "hash": "c1b924d05599",
+      "id": "93a4944c2502",
+      "line": 1,
+      "norm": "the governance module must verify the spec signature before processing",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The governance module must verify the spec signature before processing.",
+      "type": "MUST"
+    },
+    {
+      "hash": "dbc6042e7874",
+      "id": "8d5bed1f9463",
+      "line": 3,
+      "norm": "all service-to-service calls must carry a signed jwt credential",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All service-to-service calls must carry a signed JWT credential.",
+      "type": "MUST"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "requirements": [
+    {
+      "hash": "005d093c2226",
+      "id": "4d03c31c143b",
+      "line": 6,
+      "norm": "users must authenticate using multi-factor authentication before accessing sensitive data",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Users must authenticate using multi-factor authentication before accessing sensitive data.",
+      "type": "MUST"
+    },
+    {
+      "hash": "261bdb8b71ea",
+      "id": "074ff0fcc217",
+      "line": 3,
+      "norm": "pagination must be supported for all list endpoints",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Pagination must be supported for all list endpoints.",
+      "type": "MUST"
+    },
+    {
+      "hash": "373d76ffaaae",
+      "id": "f74b62ac15dc",
+      "line": 5,
+      "norm": "the system must produce a status report when any step exits with a non-zero code",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must produce a status report when any step exits with a non-zero code.",
+      "type": "MUST"
+    },
+    {
+      "hash": "5cd758ee4f6c",
+      "id": "90efeb7bb2f0",
+      "line": 4,
+      "norm": "the system must enforce https for all external communication",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must enforce HTTPS for all external communication.",
+      "type": "MUST"
+    },
+    {
+      "hash": "69b376d60e31",
+      "id": "046972df5c38",
+      "line": 2,
+      "norm": "the api must enforce rate limits and return http 429 when exceeded",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The API must enforce rate limits and return HTTP 429 when exceeded.",
+      "type": "MUST"
+    },
+    {
+      "hash": "b628ddf79b0d",
+      "id": "f4eacb27608c",
+      "line": 1,
+      "norm": "every build must pass all unit tests before being promoted",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Every build must pass all unit tests before being promoted.",
+      "type": "MUST"
+    }
+  ]
+}

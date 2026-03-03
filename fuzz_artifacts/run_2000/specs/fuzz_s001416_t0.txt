@@ -1,0 +1,8 @@
+The system must provide an audit trail of all access to personal data.
+The engine must validate all input data against the canonical schema before processing.
+Background jobs must not consume more than 20% of available CPU.
+The system must enforce HTTPS for all external communication.
+The system must emit a heartbeat signal every 60 seconds during long-running operations.
+Database connections must be pooled and must not exceed the configured maximum.
+Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.
+Session identifiers must be regenerated after privilege escalation.

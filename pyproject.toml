@@ -5,9 +5,14 @@ description = "ShieldCraft Engine - Product Security DSL"
 authors = []
 packages = [{include = "shieldcraft", from = "src"}]
 
+[tool.poetry.scripts]
+shieldcraft = "shieldcraft.main:main"
+shieldcraft-mcp = "shieldcraft.mcp_server:main"
+
 [tool.poetry.dependencies]
 python = "^3.9"
 jsonschema = "^4.21.1"
+mcp = ">=1.0.0"
 
 [tool.poetry.dev-dependencies]
 pytest = "^7.0.0"

@@ -1,0 +1,74 @@
+{
+  "requirements": [
+    {
+      "hash": "261bdb8b71ea",
+      "id": "074ff0fcc217",
+      "line": 3,
+      "norm": "pagination must be supported for all list endpoints",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Pagination must be supported for all list endpoints.",
+      "type": "MUST"
+    },
+    {
+      "hash": "3f6001e482df",
+      "id": "305be83b8bd2",
+      "line": 5,
+      "norm": "the system must provide a correlation id that links logs, traces, and metrics for a single request",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must provide a correlation ID that links logs, traces, and metrics for a single request.",
+      "type": "MUST"
+    },
+    {
+      "hash": "6100045f8e2f",
+      "id": "1d4eff4c883c",
+      "line": 7,
+      "norm": "errors in background jobs must not silently fail; they must be recorded and alerted",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Errors in background jobs must not silently fail; they must be recorded and alerted.",
+      "type": "MUST"
+    },
+    {
+      "hash": "a72c50a1e5ec",
+      "id": "6c25c052d792",
+      "line": 6,
+      "norm": "the engine must complete within the configured execution timeout",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine must complete within the configured execution timeout.",
+      "type": "MUST"
+    },
+    {
+      "hash": "b8e1f63a3db2",
+      "id": "05cc5b7a4f76",
+      "line": 1,
+      "norm": "the system must return structured error responses with a machine-readable error code",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must return structured error responses with a machine-readable error code.",
+      "type": "MUST"
+    },
+    {
+      "hash": "be30fbca3de9",
+      "id": "4b41180019eb",
+      "line": 2,
+      "norm": "privacy impact assessments must be completed before launching new data features",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Privacy impact assessments must be completed before launching new data features.",
+      "type": "MUST"
+    },
+    {
+      "hash": "de648385b432",
+      "id": "93c4babd1c62",
+      "line": 4,
+      "norm": "the engine shall reject requests that lack a valid session token",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine shall reject requests that lack a valid session token.",
+      "type": "MUST"
+    }
+  ]
+}

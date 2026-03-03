@@ -1,0 +1,5 @@
+The engine shall refuse to execute without a valid spec.
+Data subjects must be able to request deletion of their data within 30 days.
+Structured logs must be emitted in JSON format for machine parsing.
+The system must expose a /metrics endpoint in Prometheus exposition format.
+API responses must include a request-id header for traceability.

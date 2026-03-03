@@ -1,0 +1,7 @@
+Recovery procedures must be documented and tested for each critical error scenario.
+All mandatory requirements must be covered by checklist items.
+The system must produce a status report when any step exits with a non-zero code.
+Log levels must be configurable at runtime without a service restart.
+The system should log all events.
+The system must enforce authentication on every API request.
+The system must apply the principle of least privilege to all service accounts.

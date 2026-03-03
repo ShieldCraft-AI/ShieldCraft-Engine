@@ -1,0 +1,74 @@
+{
+  "requirements": [
+    {
+      "hash": "69b376d60e31",
+      "id": "046972df5c38",
+      "line": 6,
+      "norm": "the api must enforce rate limits and return http 429 when exceeded",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The API must enforce rate limits and return HTTP 429 when exceeded.",
+      "type": "MUST"
+    },
+    {
+      "hash": "8afb0a822631",
+      "id": "bd5d060d3df0",
+      "line": 2,
+      "norm": "health check endpoints must respond within 200 ms",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Health check endpoints must respond within 200 ms.",
+      "type": "MUST"
+    },
+    {
+      "hash": "a72c50a1e5ec",
+      "id": "6c25c052d792",
+      "line": 1,
+      "norm": "the engine must complete within the configured execution timeout",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine must complete within the configured execution timeout.",
+      "type": "MUST"
+    },
+    {
+      "hash": "ad4b3441433e",
+      "id": "c21eba0a039f",
+      "line": 4,
+      "norm": "the system must shed load gracefully when throughput exceeds capacity",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must shed load gracefully when throughput exceeds capacity.",
+      "type": "MUST"
+    },
+    {
+      "hash": "c1b924d05599",
+      "id": "93a4944c2502",
+      "line": 3,
+      "norm": "the governance module must verify the spec signature before processing",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The governance module must verify the spec signature before processing.",
+      "type": "MUST"
+    },
+    {
+      "hash": "ed770e8a155a",
+      "id": "d1fe61b53b39",
+      "line": 5,
+      "norm": "the system must emit a heartbeat signal every 60 seconds during long-running operations",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must emit a heartbeat signal every 60 seconds during long-running operations.",
+      "type": "MUST"
+    },
+    {
+      "hash": "fd71fdf7563f",
+      "id": "205f5265da19",
+      "line": 7,
+      "norm": "the system must emit a counter metric for each distinct error type",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must emit a counter metric for each distinct error type.",
+      "type": "MUST"
+    }
+  ]
+}

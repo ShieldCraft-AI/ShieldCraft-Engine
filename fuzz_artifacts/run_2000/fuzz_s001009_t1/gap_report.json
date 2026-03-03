@@ -1,0 +1,43 @@
+{
+  "complete_pct": 1.0,
+  "convergence_status": "met",
+  "gaps": [
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item '1175582061da' flagged as low-signal",
+      "gap_id": "low_signal:1175582061da",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item '1175582061da' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    },
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item '537bbcaa8fdb' flagged as low-signal",
+      "gap_id": "low_signal:537bbcaa8fdb",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item '537bbcaa8fdb' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    },
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item '703665d322dc' flagged as low-signal",
+      "gap_id": "low_signal:703665d322dc",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item '703665d322dc' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    },
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item 'd8880c55a806' flagged as low-signal",
+      "gap_id": "low_signal:d8880c55a806",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item 'd8880c55a806' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    }
+  ],
+  "outdir": "fuzz_artifacts/run_2000/fuzz_s001009_t1",
+  "quality_ratio": 1.0,
+  "readiness_grade": "A",
+  "spec_path": "fuzz_artifacts/run_2000/specs/fuzz_s001009_t1.json",
+  "total_score": 1.0
+}

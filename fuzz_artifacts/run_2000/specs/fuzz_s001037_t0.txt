@@ -1,0 +1,8 @@
+SQL queries must use parameterised statements to prevent injection attacks.
+The system must provide a human-readable explanation for every error code.
+The engine must validate all input data against the canonical schema before processing.
+All service-to-service calls must carry a signed JWT credential.
+The engine shall reject requests that lack a valid session token.
+Critical failures must be captured in a structured incident record.
+Transient errors must be retried automatically; permanent errors must be surfaced immediately.
+All checklist items must reference a requirement identifier.

@@ -1,0 +1,5 @@
+Audit logs must be retained for a minimum of 90 days.
+Data exports must include a SHA-256 integrity hash.
+Health check endpoints must respond within 200 ms.
+The system must expose a /metrics endpoint in Prometheus exposition format.
+API responses must include a request-id header for traceability.

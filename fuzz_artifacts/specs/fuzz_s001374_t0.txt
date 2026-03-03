@@ -1,0 +1,6 @@
+Cache hit rates must be monitored and must not fall below 80%.
+The system must provide a human-readable explanation for every error code.
+Input validation must be performed server-side for all user-supplied values.
+Failed authentication attempts must be rate-limited to prevent brute-force attacks.
+Policy violations must trigger an automated alert to the governance team.
+Errors must be reported with structured error codes.

@@ -1,0 +1,7 @@
+The system must comply with GDPR data minimisation principles.
+Errors must be reported with structured error codes.
+API responses must include a request-id header for traceability.
+Slow query logs must be enabled and reviewed weekly.
+Penetration testing must be performed at least once per quarter.
+The system must retry failed operations up to three times with exponential backoff.
+All checklist items must reference a requirement identifier.

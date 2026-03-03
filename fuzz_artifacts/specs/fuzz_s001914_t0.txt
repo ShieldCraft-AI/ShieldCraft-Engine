@@ -1,0 +1,4 @@
+The pipeline requires a passing sync before finalizing.
+Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.
+The system should log all events.
+The API must return HTTP 400 for malformed request bodies.

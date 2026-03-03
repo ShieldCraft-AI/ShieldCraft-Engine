@@ -1,0 +1,7 @@
+Dashboards must display real-time error rate, latency, and throughput.
+Deprecated endpoints must respond with a Deprecation header and sunset date.
+The system must produce a status report when any step exits with a non-zero code.
+Recovery procedures must be documented and tested for each critical error scenario.
+Encryption keys must be rotated on a defined schedule.
+The system must pre-warm caches on startup to avoid cold-start latency.
+Build artifacts must be reproducible from the same inputs.

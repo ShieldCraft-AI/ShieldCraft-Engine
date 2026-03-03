@@ -1,0 +1,6 @@
+Background jobs must not consume more than 20% of available CPU.
+The system should log all events.
+The engine must complete within the configured execution timeout.
+The system must distinguish between client errors (4xx) and server errors (5xx).
+The system must log the full error context including input values on validation failure.
+Batch operations must not block the main request thread.

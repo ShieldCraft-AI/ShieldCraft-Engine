@@ -1,0 +1,7 @@
+Users must authenticate using multi-factor authentication before accessing sensitive data.
+The system must generate a compliance report on every build.
+All service-to-service calls must carry a signed JWT credential.
+Every run must produce a deterministic output artifact.
+The system must enforce HTTPS for all external communication.
+Audit events must be forwarded to the SIEM platform within 60 seconds.
+Critical failures must be captured in a structured incident record.

@@ -1,0 +1,8 @@
+Anonymised data must be irreversibly de-identified.
+Session identifiers must be regenerated after privilege escalation.
+SQL queries must use parameterised statements to prevent injection attacks.
+Pagination must be supported for all list endpoints.
+API responses must include a request-id header for traceability.
+Privacy impact assessments must be completed before launching new data features.
+The system must log the full error context including input values on validation failure.
+The pipeline requires a passing sync before finalizing.

@@ -1,0 +1,7 @@
+Session identifiers must be regenerated after privilege escalation.
+The pipeline requires a passing sync before finalizing.
+The system must expose a /metrics endpoint in Prometheus exposition format.
+All API calls must be logged with timestamp, caller identity, and response code.
+Marketing communications must include an unsubscribe mechanism.
+Sensitive fields must be redacted from all log output.
+All dependencies must be scanned for known vulnerabilities before each release.

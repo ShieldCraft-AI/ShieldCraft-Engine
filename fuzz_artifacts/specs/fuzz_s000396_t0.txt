@@ -1,0 +1,8 @@
+Every change to the spec must be reviewed and approved before deployment.
+Memory usage must not exceed the configured limit under peak throughput.
+Log levels must be configurable at runtime without a service restart.
+The engine must produce canonical JSON output with sorted keys.
+The system must produce a status report when any step exits with a non-zero code.
+The system must not transfer personal data outside the approved regions.
+Every run must produce a deterministic output artifact.
+Build artifacts must be reproducible from the same inputs.

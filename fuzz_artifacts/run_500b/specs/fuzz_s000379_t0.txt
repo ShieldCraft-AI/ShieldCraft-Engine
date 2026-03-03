@@ -1,0 +1,7 @@
+Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.
+Audit events must be forwarded to the SIEM platform within 60 seconds.
+The system must retry failed operations up to three times with exponential backoff.
+Errors in background jobs must not silently fail; they must be recorded and alerted.
+Cache hit rates must be monitored and must not fall below 80%.
+The pipeline requires a passing sync before finalizing.
+Log levels must be configurable at runtime without a service restart.

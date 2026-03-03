@@ -1,0 +1,5 @@
+Build artifacts must be reproducible from the same inputs.
+The system must validate Content-Type on all POST and PUT requests.
+The API must return HTTP 400 for malformed request bodies.
+All dependencies must be scanned for known vulnerabilities before each release.
+The system must comply with GDPR data minimisation principles.

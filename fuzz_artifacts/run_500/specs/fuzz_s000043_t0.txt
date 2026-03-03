@@ -1,0 +1,8 @@
+The system must provide a correlation ID that links logs, traces, and metrics for a single request.
+The engine must produce canonical JSON output with sorted keys.
+The retention policy must automatically purge expired personal data.
+Build artifacts must be reproducible from the same inputs.
+Transient errors must be retried automatically; permanent errors must be surfaced immediately.
+Recovery procedures must be documented and tested for each critical error scenario.
+All data written to disk must be encrypted at rest using AES-256.
+Cookies must be classified and disclosed in the privacy notice.

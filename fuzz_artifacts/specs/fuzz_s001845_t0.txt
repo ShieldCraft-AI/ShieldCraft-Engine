@@ -1,0 +1,7 @@
+User consent must be recorded before collecting any personal data.
+Database connections must be pooled and must not exceed the configured maximum.
+The API must enforce rate limits and return HTTP 429 when exceeded.
+Metrics must be exported to the configured observability backend every 30 seconds.
+Recovery procedures must be documented and tested for each critical error scenario.
+All API calls must be logged with timestamp, caller identity, and response code.
+Session identifiers must be regenerated after privilege escalation.

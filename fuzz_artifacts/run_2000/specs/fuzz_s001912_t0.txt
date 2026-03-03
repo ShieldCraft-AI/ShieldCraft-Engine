@@ -1,0 +1,7 @@
+All checklist items must reference a requirement identifier.
+All unhandled exceptions must be captured and reported to the error tracking system.
+Batch operations must not block the main request thread.
+The system must revoke all sessions on password change.
+Cache hit rates must be monitored and must not fall below 80%.
+CORS headers must only allow pre-approved origins.
+Errors in background jobs must not silently fail; they must be recorded and alerted.

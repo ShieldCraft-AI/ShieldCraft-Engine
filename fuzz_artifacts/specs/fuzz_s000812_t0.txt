@@ -1,0 +1,7 @@
+Structured logs must be emitted in JSON format for machine parsing.
+The system must generate a compliance report on every build.
+Critical failures must be captured in a structured incident record.
+All unhandled exceptions must be captured and reported to the error tracking system.
+The system must provide a correlation ID that links logs, traces, and metrics for a single request.
+All checklist items must reference a requirement identifier.
+CORS headers must only allow pre-approved origins.

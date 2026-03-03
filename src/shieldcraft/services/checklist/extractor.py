@@ -142,9 +142,13 @@ class SpecExtractor:
         return sanitized
 
     def _compute_line(self, ptr):
-        """Deterministic line number computation from pointer."""
-        # Use hash for deterministic but stable line number
-        return (hash(ptr) % 10000) + 1
+        """Deterministic line number computation from pointer.
+
+        Uses SHA-256 so the result is identical regardless of PYTHONHASHSEED.
+        (The built-in hash() is randomised per-process by default.)
+        """
+        import hashlib
+        return int(hashlib.sha256(ptr.encode()).hexdigest()[:8], 16) % 10000 + 1
 
 
 # Backwards-compatible alias

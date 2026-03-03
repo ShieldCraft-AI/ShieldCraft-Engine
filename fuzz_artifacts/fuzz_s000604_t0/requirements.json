@@ -1,0 +1,64 @@
+{
+  "requirements": [
+    {
+      "hash": "373d76ffaaae",
+      "id": "f74b62ac15dc",
+      "line": 5,
+      "norm": "the system must produce a status report when any step exits with a non-zero code",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must produce a status report when any step exits with a non-zero code.",
+      "type": "MUST"
+    },
+    {
+      "hash": "6100045f8e2f",
+      "id": "1d4eff4c883c",
+      "line": 3,
+      "norm": "errors in background jobs must not silently fail; they must be recorded and alerted",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Errors in background jobs must not silently fail; they must be recorded and alerted.",
+      "type": "MUST"
+    },
+    {
+      "hash": "811df3d8db7b",
+      "id": "f68e97dd597a",
+      "line": 1,
+      "norm": "audit events must be forwarded to the siem platform within 60 seconds",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "type": "MUST"
+    },
+    {
+      "hash": "880a2d8b62eb",
+      "id": "8e2fec61767a",
+      "line": 6,
+      "norm": "dashboards must display real-time error rate, latency, and throughput",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Dashboards must display real-time error rate, latency, and throughput.",
+      "type": "MUST"
+    },
+    {
+      "hash": "a72c50a1e5ec",
+      "id": "6c25c052d792",
+      "line": 2,
+      "norm": "the engine must complete within the configured execution timeout",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine must complete within the configured execution timeout.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bae82ae5b064",
+      "id": "cc9d66fa71a1",
+      "line": 4,
+      "norm": "batch operations must not block the main request thread",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Batch operations must not block the main request thread.",
+      "type": "MUST"
+    }
+  ]
+}

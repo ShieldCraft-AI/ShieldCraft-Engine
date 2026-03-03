@@ -1,0 +1,64 @@
+{
+  "requirements": [
+    {
+      "hash": "4700ba4bd880",
+      "id": "fd5bdb1b0597",
+      "line": 4,
+      "norm": "data exports must include a sha-256 integrity hash",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Data exports must include a SHA-256 integrity hash.",
+      "type": "MUST"
+    },
+    {
+      "hash": "59eb7be940c3",
+      "id": "2fed5db57b61",
+      "line": 3,
+      "norm": "errors must be reported with structured error codes",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Errors must be reported with structured error codes.",
+      "type": "MUST"
+    },
+    {
+      "hash": "681e7dfd7832",
+      "id": "bcb841619225",
+      "line": 1,
+      "norm": "anonymised data must be irreversibly de-identified",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Anonymised data must be irreversibly de-identified.",
+      "type": "MUST"
+    },
+    {
+      "hash": "785a6989e481",
+      "id": "bc2b67110a46",
+      "line": 2,
+      "norm": "the system must detect and block requests containing common attack payloads",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must detect and block requests containing common attack payloads.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bae82ae5b064",
+      "id": "cc9d66fa71a1",
+      "line": 6,
+      "norm": "batch operations must not block the main request thread",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Batch operations must not block the main request thread.",
+      "type": "MUST"
+    },
+    {
+      "hash": "c8e47c5748bb",
+      "id": "cd724c09f283",
+      "line": 5,
+      "norm": "the output must never contain personally identifiable information",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The output must never contain personally identifiable information.",
+      "type": "MUST"
+    }
+  ]
+}

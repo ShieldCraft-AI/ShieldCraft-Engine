@@ -1,0 +1,44 @@
+{
+  "requirements": [
+    {
+      "hash": "793d5c2b883f",
+      "id": "4c56f26f794e",
+      "line": 3,
+      "norm": "the system should log all events",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system should log all events.",
+      "type": "SHOULD"
+    },
+    {
+      "hash": "811df3d8db7b",
+      "id": "f68e97dd597a",
+      "line": 2,
+      "norm": "audit events must be forwarded to the siem platform within 60 seconds",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "type": "MUST"
+    },
+    {
+      "hash": "cc2fd3e21af0",
+      "id": "9f2b35c4bf29",
+      "line": 1,
+      "norm": "critical failures must be captured in a structured incident record",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Critical failures must be captured in a structured incident record.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f9eb91347686",
+      "id": "f7803b7e3275",
+      "line": 4,
+      "norm": "all data written to disk must be encrypted at rest using aes-256",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All data written to disk must be encrypted at rest using AES-256.",
+      "type": "MUST"
+    }
+  ]
+}

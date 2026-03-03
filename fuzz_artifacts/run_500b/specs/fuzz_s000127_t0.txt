@@ -1,0 +1,7 @@
+The system must scale horizontally to handle increased load without manual intervention.
+The engine must complete spec validation in under 2 seconds.
+All data written to disk must be encrypted at rest using AES-256.
+Authentication tokens must expire after 30 minutes of inactivity.
+Audit logs must be retained for a minimum of 90 days.
+All API calls must be logged with timestamp, caller identity, and response code.
+Data subjects must be able to request deletion of their data within 30 days.

@@ -1,0 +1,4 @@
+Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.
+Policy violations must trigger an automated alert to the governance team.
+The system must validate Content-Type on all POST and PUT requests.
+The pipeline requires a passing sync before finalizing.

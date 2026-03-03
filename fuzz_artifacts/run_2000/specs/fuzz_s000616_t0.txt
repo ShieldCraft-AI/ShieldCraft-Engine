@@ -1,0 +1,6 @@
+Penetration testing must be performed at least once per quarter.
+The system must detect and block requests containing common attack payloads.
+API responses must include a request-id header for traceability.
+Health check endpoints must respond within 200 ms.
+All database writes must be wrapped in a transaction with rollback on failure.
+All API calls must be logged with timestamp, caller identity, and response code.

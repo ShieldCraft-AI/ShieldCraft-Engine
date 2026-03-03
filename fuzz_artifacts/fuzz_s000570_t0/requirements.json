@@ -1,0 +1,34 @@
+{
+  "requirements": [
+    {
+      "hash": "1b2fbbf011e3",
+      "id": "a127a8b5d627",
+      "line": 1,
+      "norm": "the system must retry failed operations up to three times with exponential backoff",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must retry failed operations up to three times with exponential backoff.",
+      "type": "MUST"
+    },
+    {
+      "hash": "ad273ddc219d",
+      "id": "fb95de039b7b",
+      "line": 2,
+      "norm": "failed authentication attempts must be rate-limited to prevent brute-force attacks",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Failed authentication attempts must be rate-limited to prevent brute-force attacks.",
+      "type": "MUST"
+    },
+    {
+      "hash": "c6bbec9083d8",
+      "id": "096af934c3ea",
+      "line": 3,
+      "norm": "the system must enforce authentication on every api request",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must enforce authentication on every API request.",
+      "type": "MUST"
+    }
+  ]
+}

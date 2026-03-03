@@ -1,0 +1,8 @@
+Memory usage must not exceed the configured limit under peak throughput.
+The system must never store plaintext passwords.
+Critical failures must be captured in a structured incident record.
+Policy violations must trigger an automated alert to the governance team.
+The system must produce a status report when any step exits with a non-zero code.
+Batch operations must not block the main request thread.
+API responses must include a request-id header for traceability.
+Health check endpoints must respond within 200 ms.

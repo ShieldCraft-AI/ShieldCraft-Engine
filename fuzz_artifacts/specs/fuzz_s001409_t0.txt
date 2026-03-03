@@ -1,0 +1,8 @@
+Failed authentication attempts must be rate-limited to prevent brute-force attacks.
+Memory usage must not exceed the configured limit under peak throughput.
+Cache hit rates must be monitored and must not fall below 80%.
+SQL queries must use parameterised statements to prevent injection attacks.
+Secrets must never be committed to version control.
+Penetration testing must be performed at least once per quarter.
+Transient errors must be retried automatically; permanent errors must be surfaced immediately.
+User consent must be recorded before collecting any personal data.

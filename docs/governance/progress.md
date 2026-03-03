@@ -2,27 +2,43 @@
 
 ## Current Phase
 
-**foundation-alignment**
+**operational / v1-closed**
+
+SE v1 is closed and operational.  The learning loop converges at corpus_score=1.0000 (32/32 specs).  The fuzz suite passes at 100% (2000/2000 specs).
 
 ## Completed Phases
 
-None
+- foundation-alignment (DSL, schema, governance contracts)
+- Phase 13: spec/schema RFCs approved and implemented
+- Phase 14: self-hosting validation (partial; sync gate blocks full automation)
+- Phase 15: learning loop Level 1 operational (corpus_score=1.0000)
+- Fuzz infrastructure: 2000-spec fuzz suite operational (100% pass rate)
 
 ## Active Constraints
 
 - Single canonical DSL: se_dsl_v1
-- No feature implementation during foundation-alignment
-- Copilot operates as implementer only
+- No changes to governance contracts without RFC
+- Self-host full automation blocked by sync gate (`SHIELDCRAFT_SELFBUILD_ALLOW_DIRTY=1` workaround active)
 
 ## Frozen Decisions
 
-- copilot-instructions.md is the authoritative Copilot entry point
-
+- `copilot-instructions.md` is the authoritative Copilot entry point
 - All instructions must declare invariants before construction actions
 
-# Open Gaps
+## Current Status (2026-03-03)
 
-- Define formal progress/state file schema (future phase)
+| Metric | Value |
+|---|---|
+| corpus_score | 1.0000 |
+| specs_met | 32/32 |
+| fuzz pass rate | 2000/2000 (100%) |
+| engine output | `checklist_draft.json`, `refusal_report.json` |
+| learning output | `tests/generated/*.py`, `learning_artifacts/` |
+
+## Open Gaps
+
+- Pre-existing test failures classified as spec gaps (bootstrap artifacts, pointer map coverage, generator lockfile, checklist normalization) — these predate v1 closure.
+- Sync gate blocks full-automation self-host; requires `SHIELDCRAFT_SELFBUILD_ALLOW_DIRTY=1`.
 
 ## Closed / Spec-Grounded Gaps
 

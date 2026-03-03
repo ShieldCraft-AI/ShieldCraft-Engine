@@ -1,0 +1,4 @@
+OAuth 2.0 scopes must be validated on every resource access.
+Error messages must not expose internal stack traces to end users.
+Sensitive fields must be redacted from all log output.
+The system must provide a correlation ID that links logs, traces, and metrics for a single request.

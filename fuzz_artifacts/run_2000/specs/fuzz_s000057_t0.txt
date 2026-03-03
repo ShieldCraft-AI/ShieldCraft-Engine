@@ -1,0 +1,7 @@
+The system must shed load gracefully when throughput exceeds capacity.
+The engine shall reject requests that lack a valid session token.
+The API must return HTTP 400 for malformed request bodies.
+Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.
+Every build must pass all unit tests before being promoted.
+Secrets must never be committed to version control.
+The system must generate a compliance report on every build.

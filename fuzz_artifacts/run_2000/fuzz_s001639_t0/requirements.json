@@ -1,0 +1,84 @@
+{
+  "requirements": [
+    {
+      "hash": "0714e6d5982e",
+      "id": "3a33e0ea6cd7",
+      "line": 6,
+      "norm": "every change to the spec must be reviewed and approved before deployment",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Every change to the spec must be reviewed and approved before deployment.",
+      "type": "MUST"
+    },
+    {
+      "hash": "5978f5ae8a7a",
+      "id": "34c500bf0ecb",
+      "line": 3,
+      "norm": "transient errors must be retried automatically; permanent errors must be surfaced immediately",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Transient errors must be retried automatically; permanent errors must be surfaced immediately.",
+      "type": "MUST"
+    },
+    {
+      "hash": "7e3c879cf18b",
+      "id": "4a205b43c600",
+      "line": 7,
+      "norm": "governance contracts must be honoured at all times",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Governance contracts must be honoured at all times.",
+      "type": "MUST"
+    },
+    {
+      "hash": "811df3d8db7b",
+      "id": "f68e97dd597a",
+      "line": 5,
+      "norm": "audit events must be forwarded to the siem platform within 60 seconds",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Audit events must be forwarded to the SIEM platform within 60 seconds.",
+      "type": "MUST"
+    },
+    {
+      "hash": "8afb0a822631",
+      "id": "bd5d060d3df0",
+      "line": 8,
+      "norm": "health check endpoints must respond within 200 ms",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Health check endpoints must respond within 200 ms.",
+      "type": "MUST"
+    },
+    {
+      "hash": "b8e1f63a3db2",
+      "id": "05cc5b7a4f76",
+      "line": 4,
+      "norm": "the system must return structured error responses with a machine-readable error code",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must return structured error responses with a machine-readable error code.",
+      "type": "MUST"
+    },
+    {
+      "hash": "cc2fd3e21af0",
+      "id": "9f2b35c4bf29",
+      "line": 2,
+      "norm": "critical failures must be captured in a structured incident record",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Critical failures must be captured in a structured incident record.",
+      "type": "MUST"
+    },
+    {
+      "hash": "de648385b432",
+      "id": "93c4babd1c62",
+      "line": 1,
+      "norm": "the engine shall reject requests that lack a valid session token",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine shall reject requests that lack a valid session token.",
+      "type": "MUST"
+    }
+  ]
+}

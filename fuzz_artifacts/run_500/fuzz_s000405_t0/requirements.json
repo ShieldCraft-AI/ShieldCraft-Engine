@@ -1,0 +1,84 @@
+{
+  "requirements": [
+    {
+      "hash": "44ba876a9a66",
+      "id": "ec4ec03133f8",
+      "line": 2,
+      "norm": "cookies must be classified and disclosed in the privacy notice",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Cookies must be classified and disclosed in the privacy notice.",
+      "type": "MUST"
+    },
+    {
+      "hash": "5978f5ae8a7a",
+      "id": "34c500bf0ecb",
+      "line": 7,
+      "norm": "transient errors must be retried automatically; permanent errors must be surfaced immediately",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Transient errors must be retried automatically; permanent errors must be surfaced immediately.",
+      "type": "MUST"
+    },
+    {
+      "hash": "94340ba85dc1",
+      "id": "22e31c1d9d4e",
+      "line": 1,
+      "norm": "distributed traces must be propagated across all service calls",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Distributed traces must be propagated across all service calls.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bae82ae5b064",
+      "id": "cc9d66fa71a1",
+      "line": 6,
+      "norm": "batch operations must not block the main request thread",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Batch operations must not block the main request thread.",
+      "type": "MUST"
+    },
+    {
+      "hash": "e79e481751a8",
+      "id": "5d6a16a1c88f",
+      "line": 8,
+      "norm": "memory usage must not exceed the configured limit under peak throughput",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Memory usage must not exceed the configured limit under peak throughput.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f6cae926ab0c",
+      "id": "891d78140cfc",
+      "line": 5,
+      "norm": "slow query logs must be enabled and reviewed weekly",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Slow query logs must be enabled and reviewed weekly.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f9eb91347686",
+      "id": "f7803b7e3275",
+      "line": 3,
+      "norm": "all data written to disk must be encrypted at rest using aes-256",
+      "ptr": "/",
+      "scope": "/",
+      "text": "All data written to disk must be encrypted at rest using AES-256.",
+      "type": "MUST"
+    },
+    {
+      "hash": "fd71fdf7563f",
+      "id": "205f5265da19",
+      "line": 4,
+      "norm": "the system must emit a counter metric for each distinct error type",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must emit a counter metric for each distinct error type.",
+      "type": "MUST"
+    }
+  ]
+}

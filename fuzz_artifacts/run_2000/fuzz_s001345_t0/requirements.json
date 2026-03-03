@@ -1,0 +1,84 @@
+{
+  "requirements": [
+    {
+      "hash": "1b2fbbf011e3",
+      "id": "a127a8b5d627",
+      "line": 7,
+      "norm": "the system must retry failed operations up to three times with exponential backoff",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must retry failed operations up to three times with exponential backoff.",
+      "type": "MUST"
+    },
+    {
+      "hash": "73929a5e40df",
+      "id": "b2d3cb1f699c",
+      "line": 8,
+      "norm": "the engine must validate all input data against the canonical schema before processing",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine must validate all input data against the canonical schema before processing.",
+      "type": "MUST"
+    },
+    {
+      "hash": "7dcbcd3c57b5",
+      "id": "566e3a8fcafd",
+      "line": 4,
+      "norm": "the system must process 99% of requests within 500 ms under normal load",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must process 99% of requests within 500 ms under normal load.",
+      "type": "MUST"
+    },
+    {
+      "hash": "7fea9392081c",
+      "id": "8c622f6e30f0",
+      "line": 5,
+      "norm": "cors headers must only allow pre-approved origins",
+      "ptr": "/",
+      "scope": "/",
+      "text": "CORS headers must only allow pre-approved origins.",
+      "type": "MUST"
+    },
+    {
+      "hash": "892f2cfe26b3",
+      "id": "4fbd169ca74e",
+      "line": 2,
+      "norm": "penetration testing must be performed at least once per quarter",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Penetration testing must be performed at least once per quarter.",
+      "type": "MUST"
+    },
+    {
+      "hash": "919142341496",
+      "id": "26818021059f",
+      "line": 1,
+      "norm": "marketing communications must include an unsubscribe mechanism",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Marketing communications must include an unsubscribe mechanism.",
+      "type": "MUST"
+    },
+    {
+      "hash": "c9758aa02b30",
+      "id": "cd6645b955ce",
+      "line": 6,
+      "norm": "structured logs must be emitted in json format for machine parsing",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Structured logs must be emitted in JSON format for machine parsing.",
+      "type": "MUST"
+    },
+    {
+      "hash": "f4d23b671a16",
+      "id": "5e2d00514078",
+      "line": 3,
+      "norm": "the system must pre-warm caches on startup to avoid cold-start latency",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must pre-warm caches on startup to avoid cold-start latency.",
+      "type": "MUST"
+    }
+  ]
+}

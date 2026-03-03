@@ -1,0 +1,4 @@
+The system must pre-warm caches on startup to avoid cold-start latency.
+Deprecated endpoints must respond with a Deprecation header and sunset date.
+Transient errors must be retried automatically; permanent errors must be surfaced immediately.
+Anonymised data must be irreversibly de-identified.

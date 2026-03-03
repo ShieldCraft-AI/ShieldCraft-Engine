@@ -1,0 +1,84 @@
+{
+  "requirements": [
+    {
+      "hash": "0d20cc15d8cc",
+      "id": "c2f6066477f7",
+      "line": 1,
+      "norm": "the system must expose a /metrics endpoint in prometheus exposition format",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must expose a /metrics endpoint in Prometheus exposition format.",
+      "type": "MUST"
+    },
+    {
+      "hash": "4700ba4bd880",
+      "id": "fd5bdb1b0597",
+      "line": 2,
+      "norm": "data exports must include a sha-256 integrity hash",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Data exports must include a SHA-256 integrity hash.",
+      "type": "MUST"
+    },
+    {
+      "hash": "6100045f8e2f",
+      "id": "1d4eff4c883c",
+      "line": 6,
+      "norm": "errors in background jobs must not silently fail; they must be recorded and alerted",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Errors in background jobs must not silently fail; they must be recorded and alerted.",
+      "type": "MUST"
+    },
+    {
+      "hash": "7b53989b03fd",
+      "id": "632cb3522992",
+      "line": 3,
+      "norm": "the engine must produce canonical json output with sorted keys",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The engine must produce canonical JSON output with sorted keys.",
+      "type": "MUST"
+    },
+    {
+      "hash": "8afb0a822631",
+      "id": "bd5d060d3df0",
+      "line": 8,
+      "norm": "health check endpoints must respond within 200 ms",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Health check endpoints must respond within 200 ms.",
+      "type": "MUST"
+    },
+    {
+      "hash": "8c1f28b8dde6",
+      "id": "b805712b6505",
+      "line": 4,
+      "norm": "input validation must be performed server-side for all user-supplied values",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Input validation must be performed server-side for all user-supplied values.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bdcca0acf83c",
+      "id": "2df0d9dd044f",
+      "line": 5,
+      "norm": "database connections must be pooled and must not exceed the configured maximum",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Database connections must be pooled and must not exceed the configured maximum.",
+      "type": "MUST"
+    },
+    {
+      "hash": "ed770e8a155a",
+      "id": "d1fe61b53b39",
+      "line": 7,
+      "norm": "the system must emit a heartbeat signal every 60 seconds during long-running operations",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must emit a heartbeat signal every 60 seconds during long-running operations.",
+      "type": "MUST"
+    }
+  ]
+}

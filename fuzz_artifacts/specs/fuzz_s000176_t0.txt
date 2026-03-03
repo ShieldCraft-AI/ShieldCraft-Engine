@@ -1,0 +1,4 @@
+The system must expose a /metrics endpoint in Prometheus exposition format.
+Sensitive fields must be redacted from all log output.
+Database connections must be pooled and must not exceed the configured maximum.
+The system must distinguish between client errors (4xx) and server errors (5xx).

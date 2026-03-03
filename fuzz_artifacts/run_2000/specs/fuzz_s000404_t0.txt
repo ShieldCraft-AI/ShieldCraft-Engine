@@ -1,0 +1,6 @@
+The system must enforce authentication on every API request.
+Penetration testing must be performed at least once per quarter.
+The output must never contain personally identifiable information.
+Errors in background jobs must not silently fail; they must be recorded and alerted.
+Background jobs must not consume more than 20% of available CPU.
+All data written to disk must be encrypted at rest using AES-256.

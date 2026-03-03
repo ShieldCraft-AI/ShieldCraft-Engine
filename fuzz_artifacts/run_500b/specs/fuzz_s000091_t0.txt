@@ -1,0 +1,4 @@
+Errors in background jobs must not silently fail; they must be recorded and alerted.
+The system must log the full error context including input values on validation failure.
+All public API endpoints must be versioned.
+User consent must be recorded before collecting any personal data.

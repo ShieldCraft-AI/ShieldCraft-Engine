@@ -1,0 +1,5 @@
+The governance module must verify the spec signature before processing.
+The system must produce a status report when any step exits with a non-zero code.
+Data exports must include a SHA-256 integrity hash.
+The system must apply the principle of least privilege to all service accounts.
+The engine must produce canonical JSON output with sorted keys.

@@ -1,0 +1,8 @@
+Audit logs must be retained for a minimum of 90 days.
+The pipeline requires a passing sync before finalizing.
+The system must expose a /metrics endpoint in Prometheus exposition format.
+The system must enforce HTTPS for all external communication.
+The system must validate Content-Type on all POST and PUT requests.
+Privacy impact assessments must be completed before launching new data features.
+The engine must complete within the configured execution timeout.
+Memory usage must not exceed the configured limit under peak throughput.

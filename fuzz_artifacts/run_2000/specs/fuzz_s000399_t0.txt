@@ -1,0 +1,8 @@
+Slow query logs must be enabled and reviewed weekly.
+The engine shall reject requests that lack a valid session token.
+Pagination must be supported for all list endpoints.
+All data written to disk must be encrypted at rest using AES-256.
+All public API endpoints must be versioned.
+Errors in background jobs must not silently fail; they must be recorded and alerted.
+The output must never contain personally identifiable information.
+The system must detect and block requests containing common attack payloads.

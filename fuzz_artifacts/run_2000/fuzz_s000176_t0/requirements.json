@@ -1,0 +1,44 @@
+{
+  "requirements": [
+    {
+      "hash": "0d20cc15d8cc",
+      "id": "c2f6066477f7",
+      "line": 1,
+      "norm": "the system must expose a /metrics endpoint in prometheus exposition format",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must expose a /metrics endpoint in Prometheus exposition format.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bdcca0acf83c",
+      "id": "2df0d9dd044f",
+      "line": 3,
+      "norm": "database connections must be pooled and must not exceed the configured maximum",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Database connections must be pooled and must not exceed the configured maximum.",
+      "type": "MUST"
+    },
+    {
+      "hash": "ca59f9edb664",
+      "id": "8fdb78694fb2",
+      "line": 2,
+      "norm": "sensitive fields must be redacted from all log output",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Sensitive fields must be redacted from all log output.",
+      "type": "MUST"
+    },
+    {
+      "hash": "d143c7f7f6c3",
+      "id": "465a572f215f",
+      "line": 4,
+      "norm": "the system must distinguish between client errors (4xx) and server errors (5xx",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must distinguish between client errors (4xx) and server errors (5xx).",
+      "type": "MUST"
+    }
+  ]
+}

@@ -1,19 +1,56 @@
-SE Self-Build
-===============
+# SE Self-Build
 
-This document describes the SE self-build process and guarantees.
+This document describes the SE self-build (self-host) process and current status.
 
-Key points:
-- Invocation: use `Engine.run_self_build(spec_path, dry_run=False)` or the CI job `.github/workflows/selfbuild.yml`.
-- Preconditions: repository must be in sync (`repo_state_sync.json`), clean worktree, and `snapshot` authority is default.
-- Outputs: emitted under `artifacts/self_build/<fingerprint>/` and include `repo_snapshot.json`, `bootstrap_manifest.json`, and `self_build_manifest.json`.
-- Identity contract: `repo_snapshot.json` and `bootstrap_manifest.json` are treated as bitwise identity artifacts and are subject to parity checks.
-- Diff guard: `Engine.verify_self_build_output(output_dir)` checks emitted `repo_snapshot.json` matches the current repo snapshot and fails on mismatch.
-- Provenance: manifests include `previous_snapshot` and `build_depth` fields; emitted artifacts include deterministic provenance headers.
+## Overview
 
-Failure modes:
-- Missing snapshot: `selfbuild_missing_snapshot`
-- Mismatch detected: `selfbuild_mismatch`
-- Recursive invocation prevented: `selfbuild_recursive_invocation`
+The engine can run on its own spec — this is the "self-host" mode.  The production path is:
 
-See tests in `tests/selfbuild/` for concrete expected behavior.
+```
+main.run_self_host(spec_file, schema_path)
+    → _scan(spec)          # keyword sweep over all leaf nodes
+    → _dsl_items(spec)     # semantic item generation from DSL fields
+    → enrich_with_confidence_and_evidence()
+    → .selfhost_outputs/checklist_draft.json
+```
+
+## Invocation
+
+```bash
+# Self-host dry run via the learning trial runner (bypasses sync gate)
+SHIELDCRAFT_SELFBUILD_ALLOW_DIRTY=1 \
+    python scripts/run_learning_trial.py spec_trials/generated
+
+# Single-spec run (direct)
+SHIELDCRAFT_SELFBUILD_ALLOW_DIRTY=1 \
+    PYTHONPATH=src python -c "
+from shieldcraft.main import run_self_host
+run_self_host('demos/valid.json', '')
+"
+```
+
+## Sync Gate
+
+`Engine.run_self_host()` (the class method) is blocked by a repo sync gate that checks `repo_state_sync.json` and requires a clean work tree.  During development and learning trials, this gate is bypassed by setting `SHIELDCRAFT_SELFBUILD_ALLOW_DIRTY=1`, which redirects to `main.run_self_host()` instead.
+
+## Outputs
+
+All artifacts are written to `.selfhost_outputs/`:
+
+| File | Contents |
+|---|---|
+| `checklist_draft.json` | Draft checklist items with confidence and evidence |
+| `checklist_quality.json` | Quality evaluation per item |
+| `requirement_completeness.json` | Per-requirement coverage |
+| `spec_coverage.json` | Per-spec-pointer coverage |
+| `manifest.json` | Run-level manifest with readiness grade |
+
+## Failure Modes
+
+| Code | Cause |
+|---|---|
+| `sync_not_performed` | `SHIELDCRAFT_SELFBUILD_ALLOW_DIRTY` not set and repo not in sync |
+| `schema_error` | Input spec fails JSON schema validation |
+| `no_items_generated` | Spec produced zero checklist items (often an empty spec) |
+
+See also: `docs/self_hosting/self_hosting_failure_triage.md`

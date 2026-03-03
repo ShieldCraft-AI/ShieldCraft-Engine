@@ -1,0 +1,7 @@
+Errors must be reported with structured error codes.
+The engine must validate all input data against the canonical schema before processing.
+The system must detect and block requests containing common attack payloads.
+The system must produce a status report when any step exits with a non-zero code.
+The system must enforce authentication on every API request.
+Encryption keys must be rotated on a defined schedule.
+Security headers (CSP, HSTS, X-Frame-Options) must be set on all HTTP responses.

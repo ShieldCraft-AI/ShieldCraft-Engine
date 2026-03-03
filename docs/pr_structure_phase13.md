@@ -1,3 +1,5 @@
+> **ARCHIVED** — This document records the Phase 13 PR structure decision and is preserved for historical reference.
+
 # Phase 13 PR Structure
 
 This document defines the non-interactive, deterministic PR structure for implementing each approved RFC during Phase 13.

@@ -1,0 +1,84 @@
+{
+  "requirements": [
+    {
+      "hash": "373d76ffaaae",
+      "id": "f74b62ac15dc",
+      "line": 5,
+      "norm": "the system must produce a status report when any step exits with a non-zero code",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must produce a status report when any step exits with a non-zero code.",
+      "type": "MUST"
+    },
+    {
+      "hash": "6f8d6eebb1bd",
+      "id": "92b1f9b73a0a",
+      "line": 2,
+      "norm": "the system must never store plaintext passwords",
+      "ptr": "/",
+      "scope": "/",
+      "text": "The system must never store plaintext passwords.",
+      "type": "MUST"
+    },
+    {
+      "hash": "8afb0a822631",
+      "id": "bd5d060d3df0",
+      "line": 8,
+      "norm": "health check endpoints must respond within 200 ms",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Health check endpoints must respond within 200 ms.",
+      "type": "MUST"
+    },
+    {
+      "hash": "8ca82a65dc1b",
+      "id": "9811dc40fe89",
+      "line": 4,
+      "norm": "policy violations must trigger an automated alert to the governance team",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Policy violations must trigger an automated alert to the governance team.",
+      "type": "MUST"
+    },
+    {
+      "hash": "a116f169477f",
+      "id": "6cdde9a7a294",
+      "line": 7,
+      "norm": "api responses must include a request-id header for traceability",
+      "ptr": "/",
+      "scope": "/",
+      "text": "API responses must include a request-id header for traceability.",
+      "type": "MUST"
+    },
+    {
+      "hash": "bae82ae5b064",
+      "id": "cc9d66fa71a1",
+      "line": 6,
+      "norm": "batch operations must not block the main request thread",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Batch operations must not block the main request thread.",
+      "type": "MUST"
+    },
+    {
+      "hash": "cc2fd3e21af0",
+      "id": "9f2b35c4bf29",
+      "line": 3,
+      "norm": "critical failures must be captured in a structured incident record",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Critical failures must be captured in a structured incident record.",
+      "type": "MUST"
+    },
+    {
+      "hash": "e79e481751a8",
+      "id": "5d6a16a1c88f",
+      "line": 1,
+      "norm": "memory usage must not exceed the configured limit under peak throughput",
+      "ptr": "/",
+      "scope": "/",
+      "text": "Memory usage must not exceed the configured limit under peak throughput.",
+      "type": "MUST"
+    }
+  ]
+}

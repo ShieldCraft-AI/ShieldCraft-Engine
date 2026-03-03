@@ -1,0 +1,59 @@
+{
+  "complete_pct": 1.0,
+  "convergence_status": "met",
+  "gaps": [
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item '01e04e13ad38' flagged as low-signal",
+      "gap_id": "low_signal:01e04e13ad38",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item '01e04e13ad38' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    },
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item '152c2f8db3b9' flagged as low-signal",
+      "gap_id": "low_signal:152c2f8db3b9",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item '152c2f8db3b9' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    },
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item '2e0e13e26d0c' flagged as low-signal",
+      "gap_id": "low_signal:2e0e13e26d0c",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item '2e0e13e26d0c' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    },
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item '7e6d34e98d60' flagged as low-signal",
+      "gap_id": "low_signal:7e6d34e98d60",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item '7e6d34e98d60' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    },
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item 'd90f35b1eabe' flagged as low-signal",
+      "gap_id": "low_signal:d90f35b1eabe",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item 'd90f35b1eabe' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    },
+    {
+      "engine_function": "evaluate_quality",
+      "engine_module": "shieldcraft.checklist.quality",
+      "evidence": "Item 'e88867df245b' flagged as low-signal",
+      "gap_id": "low_signal:e88867df245b",
+      "gap_type": "LOW_SIGNAL_ITEM",
+      "suggested_action": "Review why item 'e88867df245b' is low-signal. Potential causes: no artifact reference (no_artifact_and_no_execution), prose restatement without obligation (prose_restatement_low_conf), or missing requirement coverage pointer/hash."
+    }
+  ],
+  "outdir": "fuzz_artifacts/run_500b/fuzz_s000164_t0",
+  "quality_ratio": 1.0,
+  "readiness_grade": "A",
+  "spec_path": "fuzz_artifacts/run_500b/specs/fuzz_s000164_t0.txt",
+  "total_score": 1.0
+}

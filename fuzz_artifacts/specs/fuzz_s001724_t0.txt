@@ -1,0 +1,6 @@
+All unhandled exceptions must be captured and reported to the error tracking system.
+The engine shall reject requests that lack a valid session token.
+Batch operations must not block the main request thread.
+Governance contracts must be honoured at all times.
+Pagination must be supported for all list endpoints.
+Input validation must be performed server-side for all user-supplied values.

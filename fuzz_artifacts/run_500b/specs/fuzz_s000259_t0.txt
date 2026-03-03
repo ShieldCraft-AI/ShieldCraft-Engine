@@ -1,0 +1,7 @@
+The output must never contain personally identifiable information.
+Anonymised data must be irreversibly de-identified.
+Background jobs must not consume more than 20% of available CPU.
+SQL queries must use parameterised statements to prevent injection attacks.
+Error messages must not expose internal stack traces to end users.
+The system must emit an alert when error rate exceeds 1% over a 5-minute window.
+Governance contracts must be honoured at all times.

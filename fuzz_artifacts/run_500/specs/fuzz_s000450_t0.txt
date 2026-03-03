@@ -1,0 +1,8 @@
+The engine must produce canonical JSON output with sorted keys.
+The system must comply with GDPR data minimisation principles.
+The system must revoke all sessions on password change.
+Sensitive fields must be redacted from all log output.
+Cache hit rates must be monitored and must not fall below 80%.
+SQL queries must use parameterised statements to prevent injection attacks.
+Failed authentication attempts must be rate-limited to prevent brute-force attacks.
+Recovery procedures must be documented and tested for each critical error scenario.
